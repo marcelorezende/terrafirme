@@ -35,6 +35,7 @@ terrafirme-website/
 ├── about.dc.html                       Vision & objectives
 ├── methodology.dc.html                 Priority-node methodology
 ├── contact.dc.html                     Contact
+├── librarian.dc.html                   The AI-Librarian (agent profile + skill tree)
 ├── The Grove - Network Channels.dc.html  Interactive species-interaction graph
 ├── base_code.html                      Self-contained build of the graph (offline)
 ├── TFFF Patreon Post.dc.html           Paid-post package mock-up
