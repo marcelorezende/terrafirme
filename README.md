@@ -76,3 +76,5 @@ See `LICENSE`.
 ## Links
 
 - Community: https://www.patreon.com/cw/thefuturefarmer
+
+<!-- Last published: 2026-12-14 -->
