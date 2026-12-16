@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biodiversity Monitoring | TerraFirme</title>
+<meta name="description" content="Biodiversity monitoring at the TerraFirme field station in Portugal: live iNaturalist observations, the species interaction network, the monitoring protocol and open statistics.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#FFFFFF;font-family:Inter,system-ui,sans-serif;color:#14231A}
+a{color:inherit;text-decoration:none}
+a:hover{color:#1F5C3A}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+section{padding:72px 0;scroll-margin-top:72px}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#4F6355;margin:0 0 10px}
+h1,h2,h3.serif{font-family:'Source Serif 4',Georgia,serif;font-weight:500;margin:0}
+h1{font-size:clamp(38px,5vw,60px);line-height:1.05}
+h2{font-size:clamp(28px,3.4vw,40px);line-height:1.12;margin-bottom:14px}
+.lead{font-size:18px;line-height:1.65;color:#4F6355;max-width:680px;margin:18px 0 0}
+.muted{color:#4F6355}
+.card{background:#FFFFFF;border:1px solid #E1E7DF;border-radius:16px}
+.btn{display:inline-block;padding:12px 20px;border-radius:999px;font-weight:600;font-size:15px;border:1.5px solid #1F5C3A;color:#1F5C3A;background:#fff;cursor:pointer;font-family:inherit}
+.btn.p{background:#1F5C3A;color:#fff}
+.btn:hover{background:#16452B;color:#fff}
+.tl{font-weight:600;font-size:15px;color:#1F5C3A;border-bottom:1.5px solid #1F5C3A33;padding:6px 0}
+.subnav a{padding:10px 0}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:14px;margin-top:32px}
+.stat{padding:20px}
+.stat b{display:block;font-family:'Source Serif 4',Georgia,serif;font-weight:500;font-size:38px;line-height:1;color:#1F5C3A}
+.stat span{display:block;font-size:13px;color:#4F6355;margin-top:8px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:20px}
+.chart{padding:22px}
+.chart h3{font-size:16px;font-weight:600;margin:0 0 4px}
+.chart p{font-size:13px;color:#4F6355;margin:0 0 14px}
+.bar{display:grid;grid-template-columns:140px 1fr 40px;align-items:center;gap:10px;font-size:13px;margin:6px 0}
+.bar i{display:block;height:12px;border-radius:6px}
+.bar em{font-style:normal;font-family:'IBM Plex Mono',monospace;color:#4F6355;text-align:right}
+#net{position:relative;background:#F7F9F5;border:1px solid #E1E7DF;border-radius:20px;overflow:hidden;height:min(82vh,820px);min-height:520px}
+#net:fullscreen{border-radius:0;height:100vh}
+#net svg{display:block;width:100%;height:100%}
+#net .tools{position:absolute;top:14px;right:14px;display:flex;gap:8px;z-index:2}
+#net .tools button{font-size:13px;padding:8px 14px}
+#net .legend{position:absolute;left:14px;bottom:14px;background:rgba(255,255,255,.92);border:1px solid #E1E7DF;border-radius:12px;padding:10px 12px;font-size:12px;display:flex;flex-wrap:wrap;gap:4px 14px;max-width:min(560px,calc(100% - 28px));z-index:2}
+#net .legend span{display:inline-flex;align-items:center;gap:6px}
+#net .legend i{width:10px;height:10px;border-radius:50%;display:inline-block}
+#info{position:absolute;top:14px;left:14px;width:min(320px,calc(100% - 28px));background:#fff;border:1px solid #E1E7DF;border-radius:12px;padding:14px 16px;font-size:13px;line-height:1.55;z-index:2;display:none}
+#info h4{margin:0 0 4px;font-size:15px}
+.node text{font-size:10px;fill:#14231A;pointer-events:none}
+.node{cursor:pointer}
+.dim{opacity:.12}
+.obs{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px;margin-top:24px}
+.obs a{display:block;border:1px solid #E1E7DF;border-radius:12px;overflow:hidden;background:#fff}
+.obs img{display:block;width:100%;aspect-ratio:1;object-fit:cover;background:#EEF2EC}
+.obs div{padding:8px 10px;font-size:12px;line-height:1.4}
+.obs small{color:#4F6355}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px;margin-top:28px;padding:0;list-style:none}
+.steps li{counter-increment:s;padding:22px 22px 22px 70px;position:relative}
+.steps li:before{content:counter(s,decimal-leading-zero);position:absolute;left:22px;top:20px;font-family:'IBM Plex Mono',monospace;font-size:15px;color:#1F5C3A}
+.steps h3{font-size:16px;font-weight:600;margin:0 0 6px}
+.steps p{font-size:14px;line-height:1.6;color:#4F6355;margin:0}
+table{border-collapse:collapse;width:100%;font-size:14px}
+td,th{text-align:left;padding:10px 12px;border-bottom:1px solid #E1E7DF;vertical-align:top}
+th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#4F6355;font-weight:600}
+.pill{display:inline-block;border-radius:999px;padding:3px 10px;font-size:12px;font-weight:600}
+#hist{display:flex;align-items:flex-end;gap:3px;height:0;padding-top:10px}
+#hist i{flex:1;background:#1F5C3A;border-radius:3px 3px 0 0;min-height:2px;position:relative}
+#hist i:hover{background:#C4842A}
+.note{font-size:12px;color:#4F6355}
+</style>
+</head>
+<body>
+<header style="position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);border-bottom:1px solid #E1E7DF">
+  <nav class="wrap" style="display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between;align-items:center;padding-top:10px;padding-bottom:10px">
+    <a href="../index.html" style="font-family:'Source Serif 4',Georgia,serif;font-size:20px;font-weight:600;color:#1F5C3A">TerraFirme</a>
+    <div class="subnav" style="display:flex;flex-wrap:wrap;gap:4px 24px;font-size:15px;font-weight:500;color:#4F6355">
+      <a href="#observations">Observations</a><a href="#camera">Camera</a><a href="#network">Network</a><a href="#protocol">Protocol</a><a href="#statistics">Statistics</a><a href="../index.html#projects">All projects</a>
+    </div>
+  </nav>
+</header>
+
+<section style="padding-top:64px;padding-bottom:40px">
+  <div class="wrap">
+    <p class="eyebrow">Open data · Field station, Portugal</p>
+    <h1>Biodiversity Monitoring</h1>
+    <p class="lead">Every species we record at the field station goes to iNaturalist, where the community confirms the identification. We then link species through their ecological interactions, and each link is validated the same way, so the network grows from evidence anyone can check.</p>
+    <div class="stats" id="kpis">
+      <div class="card stat"><b id="k-obs">273</b><span>Observations</span></div>
+      <div class="card stat"><b id="k-sp">175</b><span>Taxa recorded</span></div>
+      <div class="card stat"><b id="k-rg">–</b><span>Research-grade observations</span></div>
+      <div class="card stat"><b id="k-ob">–</b><span>Observers</span></div>
+      <div class="card stat"><b id="k-ch">57</b><span>Interaction channels</span></div>
+    </div>
+    <p class="note" id="k-src" style="margin-top:10px">Figures from the last data snapshot. Live figures load from iNaturalist when available.</p>
+  </div>
+</section>
+
+<section id="observations" style="background:#F7F9F5;border-top:1px solid #E1E7DF;border-bottom:1px solid #E1E7DF">
+  <div class="wrap">
+    <p class="eyebrow">Live from iNaturalist</p>
+    <h2>Latest observations</h2>
+    <p class="muted" style="max-width:680px;line-height:1.65;margin:0">The field station's iNaturalist project collects every record. Click an observation to see it, add an identification or comment on iNaturalist.</p>
+    <div class="obs" id="obs"><p class="note" style="grid-column:1/-1">Loading observations…</p></div>
+    <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:24px">
+      <a class="btn p" href="https://www.inaturalist.org/projects/thegrove" target="_blank" rel="noopener">Open the project on iNaturalist</a>
+      <a class="btn" href="https://www.inaturalist.org/projects/thegrove/join" target="_blank" rel="noopener">Join and contribute</a>
+    </div>
+  </div>
+</section>
+
+<section id="camera">
+  <div class="wrap">
+    <p class="eyebrow">Wildlife camera</p>
+    <h2>From the camera traps</h2>
+    <p class="muted" style="max-width:680px;line-height:1.65;margin:0 0 24px">Footage from the wildlife cameras at the field station. Mammals and ground birds recorded this way are uploaded to iNaturalist like any other observation.</p>
+    <div class="card" style="overflow:hidden;max-width:960px">
+      <div style="position:relative;aspect-ratio:16/9;background:#14231A">
+        <iframe src="https://www.youtube-nocookie.com/embed/UOOJ20hhdK8?rel=0" title="Wildlife camera footage from the field station" style="position:absolute;inset:0;width:100%;height:100%;border:0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
+      </div>
+    </div>
+    <p class="note" style="margin-top:10px"><a class="tl" href="https://www.youtube.com/watch?v=UOOJ20hhdK8" target="_blank" rel="noopener">Watch on YouTube →</a></p>
+  </div>
+</section>
+
+<section id="network">
+  <div class="wrap">
+    <p class="eyebrow">Species interaction network</p>
+    <h2>The network</h2>
+    <p class="muted" style="max-width:720px;line-height:1.65;margin:0 0 24px">Each circle is a species recorded at the station, sized by observations and coloured by group. Each line is an interaction channel, coloured by type. Solid lines are research grade, dashed lines still need review. Click a species to see its links, or open the full screen view.</p>
+  </div>
+  <div style="max-width:1400px;margin:0 auto;padding:0 24px">
+    <div id="net">
+      <div class="tools"><button class="btn" id="reset">Reset</button><button class="btn p" id="fs">Full screen</button></div>
+      <div id="info"></div>
+      <svg id="svg" role="img" aria-label="Species interaction network"></svg>
+      <div class="legend" id="legend"></div>
+    </div>
+  </div>
+</section>
+
+<section id="protocol" style="background:#F7F9F5;border-top:1px solid #E1E7DF;border-bottom:1px solid #E1E7DF">
+  <div class="wrap">
+    <p class="eyebrow">Monitoring protocol</p>
+    <h2>How we monitor</h2>
+    <p class="muted" style="max-width:720px;line-height:1.65;margin:0">A simple, repeatable protocol so that records from different people and seasons can be compared. Anyone visiting the station can follow it.</p>
+    <ol class="steps">
+      <li class="card"><h3>Walk the fixed routes</h3><p>Survey the same transects across the slope once a month, at a steady pace, recording every plant, animal and fungus you can photograph. Note the date, time and weather.</p></li>
+      <li class="card"><h3>Run the camera traps</h3><p>Keep wildlife cameras at fixed points for mammals and ground birds. Check them monthly and upload one clear frame per detection.</p></li>
+      <li class="card"><h3>Photograph for identification</h3><p>Take several photos of each organism: whole body, key features, and for plants the leaves, flowers or fruit. Keep the location precise.</p></li>
+      <li class="card"><h3>Upload to the project</h3><p>Add every record to the field station's iNaturalist project. Write in the notes what the organism was doing and on which plant or animal.</p></li>
+      <li class="card"><h3>Reach research grade</h3><p>The iNaturalist community identifies each record. Only research-grade species enter the analysis with full weight.</p></li>
+      <li class="card"><h3>Propose and validate channels</h3><p>When a record shows an interaction, such as feeding, pollination or a gall, it is proposed as a channel between two species and reviewed by the community.</p></li>
+    </ol>
+    <div class="card" style="margin-top:28px;padding:8px 8px 4px;overflow-x:auto">
+      <table>
+        <tr><th>Channel status</th><th>Rule</th><th>Meaning</th></tr>
+        <tr><td><span class="pill" style="background:#1F5C3A;color:#fff">Research grade</span></td><td>At least 4 agreeing reviews, and at least two thirds of all reviews agree</td><td>Used in the network analysis with full weight</td></tr>
+        <tr><td><span class="pill" style="background:#F3E4C8;color:#7A4E12">Needs review</span></td><td>At least 2 agreeing reviews, and at least half of all reviews agree</td><td>Shown in the network as a dashed line</td></tr>
+        <tr><td><span class="pill" style="background:#EEF2EC;color:#4F6355">Proposed</span></td><td>Anything below that</td><td>Waiting for evidence and reviews</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="statistics">
+  <div class="wrap">
+    <p class="eyebrow">Charts and statistics</p>
+    <h2>What the data shows</h2>
+    <div class="card chart" style="margin:24px 0 20px">
+      <h3>Observations per month</h3>
+      <p id="hist-note">Loading from iNaturalist…</p>
+      <div id="hist"></div>
+      <div id="hist-axis" style="display:flex;justify-content:space-between;font-size:12px;color:#4F6355;margin-top:6px"></div>
+    </div>
+    <div class="grid2">
+      <div class="card chart"><h3>Species in the network by group</h3><p>Species linked by at least one channel.</p><div id="c-taxa"></div></div>
+      <div class="card chart"><h3>Channels by interaction type</h3><p>All 57 interaction channels.</p><div id="c-type"></div></div>
+      <div class="card chart"><h3>Channel validation</h3><p>How far each channel is through community review.</p><div id="c-grade"></div></div>
+      <div class="card chart"><h3>Most connected species</h3><p>Species with the most interaction channels.</p><div id="c-deg"></div></div>
+    </div>
+    <p class="note" style="margin-top:20px">Biodiversity data from <a class="tl" href="https://www.inaturalist.org/projects/thegrove" target="_blank" rel="noopener">iNaturalist</a>. Network data released openly; see the <a class="tl" href="../methodology.dc.html">methodology</a>.</p>
+  </div>
+</section>
+
+<footer style="background:#14231A;color:#C9D4CC">
+  <div class="wrap" style="padding-top:40px;padding-bottom:32px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:13px">
+    <a href="../index.html" style="color:#fff">← Back to TerraFirme</a><span>© 2026 TerraFirme · Viseu, Portugal</span>
+  </div>
+</footer>
+
+<script src="../grove-network.js"></script>
+<script>
+(function(){
+var G=window.GROVE, NS='http://www.w3.org/2000/svg';
+var TAXON_C={Plantae:'#2F6B3A',Insecta:'#C48428',Arachnida:'#8A6CC4',Amphibia:'#2A9A8E',Aves:'#28688C',Mammalia:'#D2553A',Mollusca:'#9C8A2E',Animalia:'#7D8F86'};
+var TYPE_C={pollination:'#9BBF2A',herbivory:'#4C9A4F',predation:'#D2553A',gall:'#8A6CC4',frugivory:'#28688C',detritus:'#9C8A2E',mutualism:'#2A9A8E',mining:'#C48428',management:'#14231A'};
+var GRADE_C={research:'#1F5C3A',review:'#C48428',proposed:'#9AA79E'};
+function el(t,a){var e=document.createElementNS(NS,t);for(var k in a)e.setAttribute(k,a[k]);return e}
+function bars(id,rows,color){var max=Math.max.apply(null,rows.map(function(r){return r[1]}));
+  document.getElementById(id).innerHTML=rows.map(function(r){return '<div class="bar"><span>'+r[0]+'</span><i style="width:'+Math.max(3,r[1]/max*100)+'%;background:'+(r[2]||color)+'"></i><em>'+r[1]+'</em></div>'}).join('')}
+function count(a,f){var m={};a.forEach(function(x){var k=f(x);m[k]=(m[k]||0)+1});return m}
+
+/* ---------- network ---------- */
+var byId={};G.species.forEach(function(s){byId[s.id]=s});
+var nodes=G.species.map(function(s){return {s:s,x:0,y:0,vx:0,vy:0,deg:0}});
+var nIdx={};nodes.forEach(function(n,i){nIdx[n.s.id]=n});
+var links=G.channels.filter(function(c){return nIdx[c.a]&&nIdx[c.b]}).map(function(c){nIdx[c.a].deg++;nIdx[c.b].deg++;return {c:c,a:nIdx[c.a],b:nIdx[c.b],g:G.gradeOf(c)}});
+var groups=[];nodes.forEach(function(n){if(groups.indexOf(n.s.group)<0)groups.push(n.s.group)});
+var svg=document.getElementById('svg'),box=document.getElementById('net');
+var W=1200,H=800;svg.setAttribute('viewBox','0 0 '+W+' '+H);
+nodes.forEach(function(n){var gi=groups.indexOf(n.s.group),ang=gi/groups.length*Math.PI*2;var r=n.s.group==='plant'?120:300;
+  n.x=W/2+Math.cos(ang)*r+(Math.random()-.5)*80;n.y=H/2+Math.sin(ang)*r*.7+(Math.random()-.5)*80;n.r=6+Math.sqrt(n.s.n||1)*2.6+n.deg*.6});
+for(var it=0;it<420;it++){var alpha=1-it/420;
+  for(var i=0;i<nodes.length;i++)for(var j=i+1;j<nodes.length;j++){var p=nodes[i],q=nodes[j],dx=q.x-p.x,dy=q.y-p.y,d2=dx*dx+dy*dy+.01,d=Math.sqrt(d2),f=2600/d2;if(d<p.r+q.r+26)f+=.6;dx/=d;dy/=d;p.vx-=dx*f;p.vy-=dy*f;q.vx+=dx*f;q.vy+=dy*f}
+  links.forEach(function(l){var dx=l.b.x-l.a.x,dy=l.b.y-l.a.y,d=Math.sqrt(dx*dx+dy*dy)+.01,f=(d-120)*.02;dx/=d;dy/=d;l.a.vx+=dx*f;l.a.vy+=dy*f;l.b.vx-=dx*f;l.b.vy-=dy*f});
+  nodes.forEach(function(n){n.vx+=(W/2-n.x)*.004;n.vy+=(H/2-n.y)*.006;n.x+=n.vx*alpha;n.y+=n.vy*alpha;n.vx*=.6;n.vy*=.6;n.x=Math.max(40,Math.min(W-40,n.x));n.y=Math.max(40,Math.min(H-90,n.y))})}
+var gl=el('g',{}),gn=el('g',{});svg.appendChild(gl);svg.appendChild(gn);
+links.forEach(function(l){l.e=el('line',{x1:l.a.x,y1:l.a.y,x2:l.b.x,y2:l.b.y,stroke:TYPE_C[l.c.type]||'#888','stroke-width':l.g==='research'?2.2:1.5,'stroke-opacity':.7,'stroke-dasharray':l.g==='research'?'':'5 4'});gl.appendChild(l.e)});
+nodes.forEach(function(n){var g=el('g',{class:'node',transform:'translate('+n.x+','+n.y+')',tabindex:0});
+  g.appendChild(el('circle',{r:n.r,fill:TAXON_C[n.s.taxon]||'#888',stroke:'#fff','stroke-width':2}));
+  var t=el('text',{y:n.r+12,'text-anchor':'middle'});t.textContent=n.s.common||n.s.sci;g.appendChild(t);
+  g.addEventListener('click',function(ev){ev.stopPropagation();focus(n)});n.e=g;gn.appendChild(g)});
+var info=document.getElementById('info');
+function focus(n){var mine=links.filter(function(l){return l.a===n||l.b===n}),nb=[n];mine.forEach(function(l){nb.push(l.a===n?l.b:l.a)});
+  nodes.forEach(function(m){m.e.classList.toggle('dim',nb.indexOf(m)<0)});links.forEach(function(l){l.e.classList.toggle('dim',mine.indexOf(l)<0)});
+  info.style.display='block';
+  info.innerHTML='<h4>'+(n.s.common||n.s.sci)+'</h4><div class="muted"><i>'+n.s.sci+'</i> · '+(G.TAXON[n.s.taxon]?G.TAXON[n.s.taxon].label:n.s.taxon)+' · '+(n.s.n||0)+' obs</div>'+
+   '<ul style="padding-left:18px;margin:10px 0 0">'+mine.map(function(l){var o=l.a===n?l.b:l.a;return '<li style="margin-bottom:6px"><b style="color:'+(TYPE_C[l.c.type])+'">'+G.TYPES[l.c.type].label+'</b> with '+(o.s.common||o.s.sci)+(l.g==='research'?'':' <span class="muted">(needs review)</span>')+'<br><span class="muted">'+l.c.desc+'</span></li>'}).join('')+'</ul>'}
+function reset(){nodes.forEach(function(m){m.e.classList.remove('dim')});links.forEach(function(l){l.e.classList.remove('dim')});info.style.display='none'}
+svg.addEventListener('click',reset);document.getElementById('reset').onclick=reset;
+document.getElementById('fs').onclick=function(){if(document.fullscreenElement)document.exitFullscreen();else if(box.requestFullscreen)box.requestFullscreen()};
+var taxaUsed={};nodes.forEach(function(n){taxaUsed[n.s.taxon]=1});
+document.getElementById('legend').innerHTML=Object.keys(taxaUsed).map(function(k){return '<span><i style="background:'+TAXON_C[k]+'"></i>'+G.TAXON[k].label+'</span>'}).join('')+
+ '<span style="flex-basis:100%;height:0"></span>'+Object.keys(G.TYPES).map(function(k){return '<span><i style="border-radius:2px;height:3px;width:14px;background:'+TYPE_C[k]+'"></i>'+G.TYPES[k].label+'</span>'}).join('');
+
+/* ---------- static charts ---------- */
+var tx=count(nodes,function(n){return n.s.taxon});
+bars('c-taxa',Object.keys(tx).sort(function(a,b){return tx[b]-tx[a]}).map(function(k){return [G.TAXON[k].label,tx[k],TAXON_C[k]]}));
+var ty=count(links,function(l){return l.c.type});
+bars('c-type',Object.keys(ty).sort(function(a,b){return ty[b]-ty[a]}).map(function(k){return [G.TYPES[k].label,ty[k],TYPE_C[k]]}));
+var gr=count(links,function(l){return l.g});
+bars('c-grade',['research','review','proposed'].map(function(k){return [G.GRADE[k].label,gr[k]||0,GRADE_C[k]]}));
+bars('c-deg',nodes.slice().sort(function(a,b){return b.deg-a.deg}).slice(0,8).map(function(n){return [n.s.common||n.s.sci,n.deg,TAXON_C[n.s.taxon]]}));
+document.getElementById('k-ch').textContent=links.length;
+
+/* ---------- live iNaturalist ---------- */
+var API='https://api.inaturalist.org/v1',P='project_id=thegrove';
+function api(u){return fetch(API+u).then(function(r){if(!r.ok)throw r;return r.json()})}
+var live=0;function mark(){if(++live===1)document.getElementById('k-src').textContent='Live figures from iNaturalist.'}
+api('/observations?'+P+'&per_page=0').then(function(d){document.getElementById('k-obs').textContent=d.total_results;mark()}).catch(function(){});
+api('/observations?'+P+'&quality_grade=research&per_page=0').then(function(d){document.getElementById('k-rg').textContent=d.total_results;mark()}).catch(function(){});
+api('/observations/species_counts?'+P+'&per_page=0').then(function(d){document.getElementById('k-sp').textContent=d.total_results;mark()}).catch(function(){});
+api('/observations/observers?'+P+'&per_page=0').then(function(d){document.getElementById('k-ob').textContent=d.total_results;mark()}).catch(function(){});
+api('/observations?'+P+'&per_page=18&order_by=created_at&order=desc&photos=true').then(function(d){
+  document.getElementById('obs').innerHTML=d.results.map(function(o){var ph=o.photos&&o.photos[0]?o.photos[0].url.replace('square','medium'):'';var t=o.taxon||{};
+   return '<a href="https://www.inaturalist.org/observations/'+o.id+'" target="_blank" rel="noopener"><img loading="lazy" src="'+ph+'" alt="'+(t.preferred_common_name||t.name||'Observation')+'"><div><b>'+(t.preferred_common_name||t.name||'Unknown')+'</b><br><small>'+(o.observed_on||'')+(o.quality_grade==='research'?' · Research grade':'')+'</small></div></a>'}).join('')
+}).catch(function(){document.getElementById('obs').innerHTML='<p class="note" style="grid-column:1/-1">Observations could not be loaded here. <a class="tl" href="https://www.inaturalist.org/projects/thegrove" target="_blank" rel="noopener">See them on iNaturalist →</a></p>'});
+api('/observations/histogram?'+P+'&date_field=observed&interval=month').then(function(d){var m=d.results.month,ks=Object.keys(m).sort();
+  while(ks.length&&!m[ks[0]])ks.shift();var max=Math.max.apply(null,ks.map(function(k){return m[k]}))||1;
+  document.getElementById('hist').style.height='170px';document.getElementById('hist').innerHTML=ks.map(function(k){return '<i title="'+k.slice(0,7)+': '+m[k]+'" style="height:'+(m[k]/max*100)+'%"></i>'}).join('');
+  document.getElementById('hist-axis').innerHTML='<span>'+(ks[0]||'').slice(0,7)+'</span><span>'+(ks[ks.length-1]||'').slice(0,7)+'</span>';
+  document.getElementById('hist-note').textContent='Observation date, all records in the project. Peak month: '+max+' observations.'
+}).catch(function(){document.getElementById('hist-note').innerHTML='Monthly figures load live from iNaturalist and could not be reached here.'});
+})();
+</script>
+</body>
+</html>
