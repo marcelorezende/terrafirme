@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to write a forest management plan | TerraFirme Field Notes</title>
+<meta name="description" content="A practical guide to writing a forest management plan in Portugal: when a PGF is mandatory, what it must contain, and how we use one to plan native forest restoration at the TerraFirme field station.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#FFFFFF;font-family:Inter,system-ui,sans-serif;color:#14231A}
+a{color:inherit;text-decoration:none}
+a:hover{color:#1F5C3A}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#4F6355;margin:0 0 10px}
+h1,h2,h3{font-family:'Source Serif 4',Georgia,serif;font-weight:500;margin:0}
+h1{font-size:clamp(36px,5vw,56px);line-height:1.06;letter-spacing:-.01em}
+.lead{font-size:20px;line-height:1.6;color:#4F6355;margin:20px 0 0}
+.meta{font-size:14px;color:#4F6355;margin-top:22px;display:flex;flex-wrap:wrap;gap:6px 18px}
+.subnav a{padding:10px 0}
+.tl{font-weight:600;font-size:15px;color:#1F5C3A;border-bottom:1.5px solid #1F5C3A33;padding:6px 0}
+.article{max-width:720px;margin:0 auto;padding:0 24px}
+.article h2{font-size:clamp(26px,3vw,34px);line-height:1.15;margin:56px 0 14px;scroll-margin-top:80px}
+.article h3{font-family:Inter,system-ui,sans-serif;font-size:18px;font-weight:600;margin:32px 0 8px}
+.article p,.article li{font-family:'Source Serif 4',Georgia,serif;font-size:19px;line-height:1.7;color:#22352A}
+.article p{margin:0 0 18px}
+.article ul,.article ol{padding-left:1.2em;margin:0 0 18px}
+.article li{margin:0 0 8px}
+.article a{color:#1F5C3A;border-bottom:1px solid #1F5C3A55}
+.article strong{font-weight:600;color:#14231A}
+figure{margin:36px 0}
+figure img{display:block;width:100%;height:auto;border-radius:16px;object-fit:cover;background:#EEF2EC}
+figcaption{font-size:13px;color:#4F6355;margin-top:10px;line-height:1.5}
+.box{background:#F4F6F2;border:1px solid #E1E7DF;border-radius:16px;padding:22px 24px;margin:28px 0}
+.box p,.box li{font-family:Inter,system-ui,sans-serif;font-size:15px;line-height:1.65;color:#22352A}
+.box p:last-child,.box ul:last-child{margin-bottom:0}
+.box .eyebrow{color:#1F5C3A}
+.toc{border-top:1px solid #E1E7DF;border-bottom:1px solid #E1E7DF;padding:18px 0;margin:36px 0 0}
+.toc ol{margin:0;padding-left:1.2em;columns:2;column-gap:32px}
+.toc li{font-family:Inter,system-ui,sans-serif;font-size:15px;line-height:1.5;margin:0 0 6px;break-inside:avoid}
+.toc a{border:0;color:#14231A}
+.steps{counter-reset:s;list-style:none;padding:0!important;margin:24px 0}
+.steps>li{counter-increment:s;position:relative;padding:0 0 0 56px;margin:0 0 26px}
+.steps>li:before{content:counter(s,decimal-leading-zero);position:absolute;left:0;top:4px;font-family:'IBM Plex Mono',monospace;font-size:15px;color:#1F5C3A;border:1px solid #E1E7DF;border-radius:999px;padding:4px 8px;background:#fff}
+.steps>li b{display:block;font-family:Inter,system-ui,sans-serif;font-size:17px;font-weight:600;margin-bottom:4px}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:8px 0 24px}
+td,th{text-align:left;padding:10px 12px;border-bottom:1px solid #E1E7DF;vertical-align:top;line-height:1.5}
+th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#4F6355;font-weight:600}
+.tablewrap{overflow-x:auto;border:1px solid #E1E7DF;border-radius:16px;padding:6px 8px 0;margin:24px 0}
+.sources li{font-family:Inter,system-ui,sans-serif;font-size:14px;line-height:1.55;color:#4F6355}
+.next{display:block;border:1px solid #E1E7DF;border-radius:16px;padding:22px 24px;margin:48px 0 0;background:#fff}
+.next:hover{border-color:#1F5C3A}
+.next span{display:block;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#4F6355;margin-bottom:6px}
+.next b{font-family:'Source Serif 4',Georgia,serif;font-weight:500;font-size:22px;color:#14231A}
+@media(max-width:640px){.toc ol{columns:1}.article p,.article li{font-size:18px}}
+</style>
+</head>
+<body>
+<header style="position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);border-bottom:1px solid #E1E7DF">
+  <nav class="wrap" style="display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between;align-items:center;padding-top:10px;padding-bottom:10px">
+    <a href="../index.html" style="font-family:'Source Serif 4',Georgia,serif;font-size:20px;font-weight:600;color:#1F5C3A">TerraFirme</a>
+    <div class="subnav" style="display:flex;flex-wrap:wrap;gap:4px 24px;font-size:15px;font-weight:500;color:#4F6355">
+      <a href="../index.html#field-notes">Field notes</a><a href="biodiversity-monitoring.html">Monitoring</a><a href="../index.html#projects">All projects</a>
+    </div>
+  </nav>
+</header>
+
+<article>
+  <div class="article" style="padding-top:64px">
+    <p class="eyebrow">Field notes · Forest planning</p>
+    <h1>How to write a forest management plan</h1>
+    <p class="lead">A forest management plan turns good intentions into a map, a calendar and a budget. Here is how the Portuguese plan works, what goes into it, and how we use it to plan a native forest rather than a timber crop.</p>
+    <div class="meta"><span>Marcelo Rezende, PhD · Forest engineer</span><span>December 2026</span><span>12 min read</span></div>
+    <nav class="toc" aria-label="Contents">
+      <ol>
+        <li><a href="#why">Why write a plan at all</a></li>
+        <li><a href="#need">Do you need one in Portugal?</a></li>
+        <li><a href="#structure">What the plan contains</a></li>
+        <li><a href="#steps">Writing it, step by step</a></li>
+        <li><a href="#restoration">A plan for restoration</a></li>
+        <li><a href="#checklist">Checklist</a></li>
+        <li><a href="#sources">Sources</a></li>
+      </ol>
+    </nav>
+  </div>
+
+  <div class="article">
+    <figure>
+      <img src="../images/grove-gallery/grove-01-aerial.jpg" alt="Aerial view of the field station, a hillside of young forest and pasture in Matela, Portugal" width="1200" height="675" style="aspect-ratio:16/9">
+      <figcaption>The TerraFirme field station in Matela. Before 2020 the slope was a pine monoculture; the plan describes how it becomes a mixed native forest.</figcaption>
+    </figure>
+
+    <h2 id="why">Why write a plan at all</h2>
+    <p>Most forests in Portugal are not badly managed. They are simply not managed. Holdings are small, owners live far away, and decisions are made one emergency at a time: after a fire, after a storm, after a buyer knocks on the door. A forest management plan replaces that with a sequence of decisions made in advance, at a desk, with a map in front of you.</p>
+    <p>A good plan answers four questions: <strong>what is there now</strong>, <strong>what you want it to become</strong>, <strong>what you will do, where and when</strong>, and <strong>how you will know if it is working</strong>. Everything else is detail. The detail matters, because it is what lets a contractor, a funder, a neighbour or your future self pick up the plan and act on it.</p>
+
+    <h2 id="need">Do you need one in Portugal?</h2>
+    <p>In Portugal the forest management plan is the <em>Plano de Gestão Florestal</em> (PGF). Its legal regime is Decree-Law 16/2009, republished by Decree-Law 65/2017. It sits under a regional programme, the <em>Programa Regional de Ordenamento Florestal</em> (PROF), which sets the functions, species and silvicultural models for each part of the country.</p>
+    <p>A PGF is mandatory for:</p>
+    <ul>
+      <li><strong>Public and community land</strong>, including national forests and <em>baldios</em>.</li>
+      <li><strong>Private holdings above the size set by their PROF.</strong> In PROF Centro Litoral, which covers the whole of Viseu Dão Lafões, and in PROF Centro Interior, the threshold is 25 ha. In PROF Alentejo it is 100 ha.</li>
+      <li><strong>Projects that apply for national or EU funding.</strong> The plan must be prepared and approved before, or at the same time as, the funded project.</li>
+    </ul>
+    <p>Private holdings inside a forest intervention zone (<em>Zona de Intervenção Florestal</em>, ZIF) are covered by the ZIF's own plan. Holdings below the threshold and outside a ZIF still have rules: they must follow the PROF's minimum standards, which are the preventive silviculture norms, the general silviculture norms and the silvicultural models for their sub-region.</p>
+    <div class="box">
+      <p class="eyebrow">Our case</p>
+      <p>The field station covers 10 ha in Matela, in the PROF Centro Litoral region. It is below the 25 ha threshold, so a PGF is not mandatory. We write one anyway, in the PGF format, because it is the format ICNF, funders and forest technicians already read, and because it would be needed the day we apply for restoration funding.</p>
+    </div>
+    <p>The plan is prepared by the owner or forest producer, usually with a forest engineer or technician, and submitted to ICNF, the national forest authority. The owner remains responsible for carrying it out.</p>
+
+    <h2 id="structure">What the plan contains</h2>
+    <p>The law and ICNF's technical standards divide a PGF into three parts. The standards were written as guidance: the technician decides how much detail each part needs for a given property.</p>
+    <div class="tablewrap">
+      <table>
+        <tr><th>Part</th><th>What goes in it</th></tr>
+        <tr><td><strong>A. Assessment</strong><br><span style="color:#4F6355">Documento de avaliação</span></td><td>Owner and manager, location and access, author of the plan. Relief, climate, soils, fauna, flora and habitats, pests and diseases, fire and other risks. Legal constraints: PROF, municipal plans, Natura 2000, public easements, existing contracts. Roads, firebreaks, water points, and the history of the property.</td></tr>
+        <tr><td><strong>B. Management model</strong><br><span style="color:#4F6355">Modelo de exploração</span></td><td>The division into compartments (<em>talhões</em>) and plots (<em>parcelas</em>) with a description of each stand. Objectives, and how they fit the PROF. Operational programmes: biodiversity (mandatory in classified areas), timber, non-timber products and services, infrastructure and fire defence, minimum silvicultural operations, and a schedule of interventions.</td></tr>
+        <tr><td><strong>C. Maps</strong><br><span style="color:#4F6355">Peças gráficas</span></td><td>Digital vector maps, normally at 1:10,000 or finer, in the national coordinate system (ETRS89 / PT-TM06): location, compartments, stands, infrastructure, constraints and planned operations.</td></tr>
+      </table>
+    </div>
+    <p>The schedule can be presented in five-year periods, and the plan cannot run longer than the PROF it depends on.</p>
+
+    <h2 id="steps">Writing it, step by step</h2>
+    <p>This is the order we work in. It is not the order of the final document: you write the assessment first, but you cannot finish it until you know what the objectives need it to say.</p>
+    <ol class="steps">
+      <li><b>Start with the owner, not the trees</b><p>Write down what the owner wants from the land in twenty years, what they can spend, how much time they have, and what they will not accept. Income from cork or timber, a lower fire risk, water, biodiversity and a place to walk are all valid objectives, but they lead to different plans. If there are several owners, get this agreed in writing first.</p></li>
+      <li><b>Collect the rules that apply</b><p>Find the PROF region and sub-region, and read its priority functions, species lists and silvicultural models. Check the municipal plan (PDM) for agricultural and ecological reserves (RAN and REN), any Natura 2000 site, and the municipal fire plan for fuel management strips along roads and around buildings. This step decides what is allowed before you decide what is wise.</p></li>
+      <li><b>Map the property and divide it</b><p>Get the cadastral boundaries right, then draw compartments that make sense on the ground: follow roads, streams and ridges, not straight lines. Within each compartment, separate plots that differ in stand, slope or soil. Every later decision is attached to one of these units, so the map is the backbone of the plan.</p></li>
+      <li><b>Inventory what is there</b><p>For each plot, record the species, age or size classes, density, regeneration, shrub cover and soil condition. Note invasive species, such as acacias, which have their own legal obligations, and pests and diseases. Record wildlife and habitats too. We use photographs uploaded to iNaturalist so the species list can be checked by others.</p></li>
+      <li><b>Set objectives for each compartment</b><p>Translate the owner's goals into a target for each compartment: a mixed oak stand, a fuel break with grazing, a riparian strip, a cork oak montado. Check each target against the PROF functions for the sub-region, and pick the silvicultural model that matches.</p></li>
+      <li><b>Write the operations programme</b><p>List the operations for each plot, year by year for the first five years and in five-year blocks after that: site preparation, planting or assisted regeneration, protection, weeding, thinning, pruning, fuel management, road maintenance and harvests. Give each operation a cost and a season. This table is what contractors and funders will actually read.</p></li>
+      <li><b>Plan for fire</b><p>In Portugal this is not optional. Show the fuel management strips, access for fire crews, water points and the discontinuities you will create between stands. Mixed broadleaf stands, grazed understoreys and well-kept edges all lower the risk; say where each one goes.</p></li>
+      <li><b>Decide how you will measure progress</b><p>Choose a few indicators you can actually collect: survival of planted trees, canopy cover, natural regeneration counts, fuel load, species recorded. Fix plots or routes to measure them, and a date to review the plan. A plan that is never checked against the land is a wish list.</p></li>
+      <li><b>Submit, then keep it alive</b><p>Submit the plan to ICNF with the maps, and keep a working copy that records what was actually done each year. Revise it when something big changes: a fire, a new owner, a funding opportunity or a monitoring result that shows the plan is not working.</p></li>
+    </ol>
+
+    <figure>
+      <img src="../images/grove-gallery/grove-06-drilling.jpg" alt="Planting holes being drilled on the slope at the field station" width="900" height="1200" style="aspect-ratio:4/3">
+      <figcaption>Site preparation at the field station. Each operation in the plan gets a plot, a season and a cost.</figcaption>
+    </figure>
+
+    <h2 id="restoration">A plan for restoration</h2>
+    <p>The PGF format was designed around production forestry, but nothing stops you from using it for restoration. The PROF species lists for central Portugal include native trees such as pedunculate oak (<em>Quercus robur</em>), Pyrenean oak (<em>Quercus pyrenaica</em>), cork oak (<em>Quercus suber</em>), strawberry tree (<em>Arbutus unedo</em>), chestnut and wild cherry. They also include eucalyptus and maritime pine. The plan is where you choose.</p>
+    <p>At the field station, the restoration plan differs from a production plan in four ways:</p>
+    <ul>
+      <li><strong>The objective is a functioning forest, not a volume of wood.</strong> The biodiversity programme, optional on land outside classified areas, becomes the main programme.</li>
+      <li><strong>Species are chosen for their connections.</strong> We plant the species that support the most interactions first: the oaks that feed insects, birds and jays, the shrubs that flower when nothing else does. Our <a href="../methodology.dc.html">priority-node methodology</a> scores which ones matter most.</li>
+      <li><strong>Natural regeneration comes before planting.</strong> Where oaks are sprouting on their own, the operation is to protect them, not to plant next to them.</li>
+      <li><strong>Monitoring is part of the plan, not an afterthought.</strong> Every species and interaction we record is published on our <a href="biodiversity-monitoring.html">biodiversity monitoring</a> page, so the plan can be checked against the evidence.</li>
+    </ul>
+    <p>The result is a document that a forest technician recognises, that ICNF can approve if needed, and that still says clearly that the goal is a native forest.</p>
+
+    <h2 id="checklist">Checklist</h2>
+    <div class="box">
+      <ul>
+        <li>Owner's objectives, budget and time, agreed in writing</li>
+        <li>PROF region and sub-region identified; functions, species lists and models read</li>
+        <li>PDM, RAN, REN, Natura 2000 and municipal fire plan checked</li>
+        <li>Cadastral boundaries confirmed; compartments and plots mapped</li>
+        <li>Inventory of stands, soils, regeneration, invasives, pests and wildlife</li>
+        <li>Target and silvicultural model for each compartment</li>
+        <li>Operations programme with plot, year, season and cost</li>
+        <li>Fire defence: fuel strips, access, water, discontinuities</li>
+        <li>Indicators, monitoring plots and a review date</li>
+        <li>Maps at 1:10,000 or finer in ETRS89 / PT-TM06; submission to ICNF</li>
+      </ul>
+    </div>
+    <p>If you manage a small holding in central Portugal and want to compare notes, or to see the field station's plan, <a href="../contact.dc.html">get in touch</a>.</p>
+
+    <h2 id="sources">Sources</h2>
+    <ol class="sources">
+      <li>Decree-Law 16/2009, of 14 January, republished by Decree-Law 65/2017, of 12 June: legal regime for forest planning, management and intervention plans (articles 14 and 15 on who prepares a PGF and what it contains).</li>
+      <li>Ordinance 56/2019, of 11 February: PROF Centro Litoral (article 37 on holdings subject to a PGF; article 38 on minimum standards).</li>
+      <li>Ordinance 55/2019, of 11 February: PROF Centro Interior (article 29). Ordinance 54/2019: PROF Alentejo (article 37).</li>
+      <li>ICNF (formerly AFN), <em>Normas técnicas de elaboração dos Planos de Gestão Florestal</em>, 2009.</li>
+    </ol>
+    <p style="font-family:Inter,system-ui,sans-serif;font-size:13px;color:#4F6355">This article is a practical guide, not legal advice. Thresholds and procedures can change: check the current PROF for your region and ICNF's guidance before you submit a plan.</p>
+
+    <a class="next" href="restoration-steps-portugal.html"><span>Next in Field notes</span><b>Steps to restoration: a case from Portugal →</b></a>
+  </div>
+</article>
+
+<footer style="background:#14231A;color:#C9D4CC;margin-top:80px">
+  <div class="wrap" style="padding-top:40px;padding-bottom:32px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:13px">
+    <a href="../index.html" style="color:#fff">← Back to TerraFirme</a><span>© 2026 TerraFirme · Viseu, Portugal</span>
+  </div>
+</footer>
+</body>
+</html>

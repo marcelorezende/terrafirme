@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Steps to restoration: a case from Portugal | TerraFirme Field Notes</title>
+<meta name="description" content="The steps we follow to restore a native forest on a former pine plantation in central Portugal: reading the land, removing pressures, natural regeneration, planting, rebuilding species interactions and open monitoring.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#FFFFFF;font-family:Inter,system-ui,sans-serif;color:#14231A}
+a{color:inherit;text-decoration:none}
+a:hover{color:#1F5C3A}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#4F6355;margin:0 0 10px}
+h1,h2,h3{font-family:'Source Serif 4',Georgia,serif;font-weight:500;margin:0}
+h1{font-size:clamp(36px,5vw,56px);line-height:1.06;letter-spacing:-.01em}
+.lead{font-size:20px;line-height:1.6;color:#4F6355;margin:20px 0 0}
+.meta{font-size:14px;color:#4F6355;margin-top:22px;display:flex;flex-wrap:wrap;gap:6px 18px}
+.subnav a{padding:10px 0}
+.tl{font-weight:600;font-size:15px;color:#1F5C3A;border-bottom:1.5px solid #1F5C3A33;padding:6px 0}
+.article{max-width:720px;margin:0 auto;padding:0 24px}
+.article h2{font-size:clamp(26px,3vw,34px);line-height:1.15;margin:56px 0 14px;scroll-margin-top:80px}
+.article h3{font-family:Inter,system-ui,sans-serif;font-size:18px;font-weight:600;margin:32px 0 8px}
+.article p,.article li{font-family:'Source Serif 4',Georgia,serif;font-size:19px;line-height:1.7;color:#22352A}
+.article p{margin:0 0 18px}
+.article ul,.article ol{padding-left:1.2em;margin:0 0 18px}
+.article li{margin:0 0 8px}
+.article a{color:#1F5C3A;border-bottom:1px solid #1F5C3A55}
+.article strong{font-weight:600;color:#14231A}
+figure{margin:36px 0}
+figure img{display:block;width:100%;height:auto;border-radius:16px;object-fit:cover;background:#EEF2EC}
+figcaption{font-size:13px;color:#4F6355;margin-top:10px;line-height:1.5}
+.box{background:#F4F6F2;border:1px solid #E1E7DF;border-radius:16px;padding:22px 24px;margin:28px 0}
+.box p,.box li{font-family:Inter,system-ui,sans-serif;font-size:15px;line-height:1.65;color:#22352A}
+.box p:last-child,.box ul:last-child{margin-bottom:0}
+.box .eyebrow{color:#1F5C3A}
+.toc{border-top:1px solid #E1E7DF;border-bottom:1px solid #E1E7DF;padding:18px 0;margin:36px 0 0}
+.toc ol{margin:0;padding-left:1.2em;columns:2;column-gap:32px}
+.toc li{font-family:Inter,system-ui,sans-serif;font-size:15px;line-height:1.5;margin:0 0 6px;break-inside:avoid}
+.toc a{border:0;color:#14231A}
+.steps{counter-reset:s;list-style:none;padding:0!important;margin:24px 0}
+.steps>li{counter-increment:s;position:relative;padding:0 0 0 56px;margin:0 0 26px}
+.steps>li:before{content:counter(s,decimal-leading-zero);position:absolute;left:0;top:4px;font-family:'IBM Plex Mono',monospace;font-size:15px;color:#1F5C3A;border:1px solid #E1E7DF;border-radius:999px;padding:4px 8px;background:#fff}
+.steps>li b{display:block;font-family:Inter,system-ui,sans-serif;font-size:17px;font-weight:600;margin-bottom:4px}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:8px 0 24px}
+td,th{text-align:left;padding:10px 12px;border-bottom:1px solid #E1E7DF;vertical-align:top;line-height:1.5}
+th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#4F6355;font-weight:600}
+.tablewrap{overflow-x:auto;border:1px solid #E1E7DF;border-radius:16px;padding:6px 8px 0;margin:24px 0}
+.sources li{font-family:Inter,system-ui,sans-serif;font-size:14px;line-height:1.55;color:#4F6355}
+.next{display:block;border:1px solid #E1E7DF;border-radius:16px;padding:22px 24px;margin:48px 0 0;background:#fff}
+.next:hover{border-color:#1F5C3A}
+.next span{display:block;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#4F6355;margin-bottom:6px}
+.next b{font-family:'Source Serif 4',Georgia,serif;font-weight:500;font-size:22px;color:#14231A}
+@media(max-width:640px){.toc ol{columns:1}.article p,.article li{font-size:18px}}
+</style>
+</head>
+<body>
+<header style="position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);border-bottom:1px solid #E1E7DF">
+  <nav class="wrap" style="display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between;align-items:center;padding-top:10px;padding-bottom:10px">
+    <a href="../index.html" style="font-family:'Source Serif 4',Georgia,serif;font-size:20px;font-weight:600;color:#1F5C3A">TerraFirme</a>
+    <div class="subnav" style="display:flex;flex-wrap:wrap;gap:4px 24px;font-size:15px;font-weight:500;color:#4F6355">
+      <a href="../index.html#field-notes">Field notes</a><a href="biodiversity-monitoring.html">Monitoring</a><a href="../index.html#projects">All projects</a>
+    </div>
+  </nav>
+</header>
+
+<article>
+  <div class="article" style="padding-top:64px">
+    <p class="eyebrow">Field notes · Restoration</p>
+    <h1>Steps to restoration: a case from Portugal</h1>
+    <p class="lead">Restoring a forest is less about planting trees than about the order in which you do things. These are the steps we follow at the TerraFirme field station, a 10-hectare former pine plantation in central Portugal, and why each one comes where it does.</p>
+    <div class="meta"><span>Marcelo Rezende, PhD · Forest engineer</span><span>December 2026</span><span>12 min read</span></div>
+    <nav class="toc" aria-label="Contents">
+      <ol>
+        <li><a href="#context">The Portuguese context</a></li>
+        <li><a href="#s1">Read the land and its history</a></li>
+        <li><a href="#s2">Choose a reference</a></li>
+        <li><a href="#s3">Remove the pressures first</a></li>
+        <li><a href="#s4">Let nature do what it can</a></li>
+        <li><a href="#s5">Plant what is missing</a></li>
+        <li><a href="#s6">Rebuild the connections</a></li>
+        <li><a href="#s7">Monitor, publish, adapt</a></li>
+        <li><a href="#s8">Make it last</a></li>
+        <li><a href="#sources">Sources</a></li>
+      </ol>
+    </nav>
+  </div>
+
+  <div class="article">
+    <figure>
+      <img src="../images/grove-gallery/grove-03-team.jpg" alt="Two people planting saplings with tree guards on a dry hillside" width="1200" height="900" style="aspect-ratio:4/3">
+      <figcaption>A planting day at the field station in Matela, Viseu Dão Lafões.</figcaption>
+    </figure>
+
+    <h2 id="context">The Portuguese context</h2>
+    <p>Mainland Portugal has about 3.2 million hectares of forest. According to the sixth National Forest Inventory, eucalyptus covers about 26% of it, cork oak and maritime pine about 22% each, and holm oak about 11%. The deciduous oaks that once dominated the north and centre, pedunculate and Pyrenean oak, now cover only around 3%.</p>
+    <p>Most of this forest is in small private holdings, many of them abandoned as people left the countryside. Unmanaged pine and eucalyptus stands, with shrubs growing unchecked beneath them, carry fire from one property to the next. In 2017 about half a million hectares burned and more than 120 people died, a turning point for forest policy in the country.</p>
+    <p>Restoration is now also a legal obligation. The EU Nature Restoration Regulation (2024/1991) requires member states to put restoration measures in place on at least 20% of the EU's land and sea by 2030. Portugal submitted its draft national restoration plan on time, by the 1 September 2026 deadline. The plans are national, but the work happens one slope at a time.</p>
+
+    <div class="box">
+      <p class="eyebrow">The field station</p>
+      <ul>
+        <li><strong>Where:</strong> Matela, Penalva do Castelo, in the PROF Centro Litoral region</li>
+        <li><strong>Size:</strong> 10 ha of steep, rocky, dry slope</li>
+        <li><strong>Before:</strong> a maritime pine monoculture with thin soil and little understorey</li>
+        <li><strong>Since 2020:</strong> 5,855 trees planted of more than 21 native species, monitored with volunteers and published as open data</li>
+      </ul>
+    </div>
+
+    <h2 id="s1">1. Read the land and its history</h2>
+    <p>Before deciding anything, find out why the land looks the way it does. Old aerial photographs, the land registry, neighbours and the soil itself all tell part of the story: when it was cleared, what was grown, when it last burned, where water runs after rain.</p>
+    <p>At the field station the answer was a pine monoculture, planted row after row for timber and little else. That explained the thin soil, the sparse undergrowth and the few species living there. It also told us that the problem was not a lack of trees, but a lack of the right ones and the life that depends on them.</p>
+
+    <h2 id="s2">2. Choose a reference</h2>
+    <p>Restoration needs a target that is more specific than "native forest". We use two. The first is the regional reference: the forest types and species that the regional forest programme (PROF) lists for the area, and the remaining patches of oak woodland nearby. The second is ecological: which species interacted with which before farming, so we know which links are missing.</p>
+    <p>That second reference is still a work in progress. We are reconstructing a <a href="../index.html#ongoing">pre-agriculture baseline network</a> to compare against what we record on the site today.</p>
+
+    <h2 id="s3">3. Remove the pressures first</h2>
+    <p>Planting into a site that will burn, be browsed or be overrun by invasive species wastes years. The first operations are defensive: fuel management along roads and boundaries, removing invasive acacias before they spread, and protecting young plants from browsing.</p>
+    <p>Grazing is a tool here, not only a threat. Sheep keep the shrub layer low between rows of protected seedlings, which lowers fuel load without machinery. The trick is timing and fencing, so the animals eat the grass and gorse, not the oaks.</p>
+    <figure>
+      <img src="../images/grove-gallery/grove-10-sheep.jpg" alt="Sheep grazing among tree guards at the field station" width="1200" height="900" style="aspect-ratio:4/3">
+      <figcaption>Sheep among the tree guards keep the understorey short and the fire risk down.</figcaption>
+    </figure>
+
+    <h2 id="s4">4. Let nature do what it can</h2>
+    <p>The cheapest tree is the one that grows by itself. Walk the site and mark every oak, strawberry tree or cherry that appears on its own. These seedlings already have their roots in the right soil. Protecting them, and opening a little light around them, often does more than planting.</p>
+    <p>Where seed trees are nearby, jays and other animals will keep bringing acorns. A restoration plan should make room for that: leave perches, keep some open ground, and do not clear every shrub, because shrubs shelter young trees from sun and wind.</p>
+
+    <h2 id="s5">5. Plant what is missing</h2>
+    <p>Planting fills the gaps that natural regeneration cannot close in a reasonable time. We follow a few rules:</p>
+    <ul>
+      <li><strong>Local seed.</strong> We collect acorns and seeds from nearby trees and raise them in a small nursery, so the plants are adapted to the local climate.</li>
+      <li><strong>Diversity.</strong> More than 21 species so far, including cork oak, wild cherry, strawberry tree, carob, chestnut, birch and alder, matched to each part of the slope: alder and birch where water collects, cork oak and strawberry tree on the dry ridges.</li>
+      <li><strong>The right season.</strong> We plant in late autumn and winter, after the first rains, so roots can grow before the summer drought.</li>
+      <li><strong>Protection and aftercare.</strong> Tree guards, mulch and weeding in the first years. A seedling planted and forgotten is likely to die.</li>
+      <li><strong>Enrichment, not replacement.</strong> We plant under and between existing trees rather than clearing the site first, which keeps the soil covered and shaded.</li>
+    </ul>
+    <figure>
+      <img src="../images/grove-gallery/grove-07-acorns.jpg" alt="Acorns collected for the nursery" width="900" height="1200" style="aspect-ratio:4/3">
+      <figcaption>Acorns collected near the site for the nursery.</figcaption>
+    </figure>
+
+    <h2 id="s6">6. Rebuild the connections</h2>
+    <p>A forest is not a collection of trees; it is a network of interactions between plants, insects, birds, mammals and fungi. Some species hold that network together, because many others feed on them, pollinate them or depend on them for shelter. Restoring those species first rebuilds more of the network for the same effort.</p>
+    <p>Our <a href="../methodology.dc.html">priority-node methodology</a> scores species by the interactions they support, and we use the scores to decide what to plant next. Smaller actions help too: nest boxes for birds that eat caterpillars, dead wood left on the ground for beetles and fungi, and flowering shrubs that feed pollinators in early spring.</p>
+
+    <h2 id="s7">7. Monitor, publish, adapt</h2>
+    <p>Without monitoring you cannot tell restoration from gardening. We walk fixed routes every month, run camera traps, and upload every record to iNaturalist, where the community confirms the identification. Interactions between species are reviewed the same way.</p>
+    <p>All of it is published on our <a href="biodiversity-monitoring.html">biodiversity monitoring</a> page. Publishing keeps us honest, and it means anyone can check whether the site is actually recovering. When the data shows something is not working, such as a species that dies on one slope or a pest that targets one planting, the plan changes.</p>
+
+    <h2 id="s8">8. Make it last</h2>
+    <p>Restoration takes decades, longer than most projects and funding cycles. Three things make it outlast the people who start it:</p>
+    <ul>
+      <li><strong>A written plan.</strong> We keep a forest management plan for the site in the official PGF format, so that a technician, a funder or a new manager can pick it up. See <a href="forest-management-plan.html">how to write a forest management plan</a>.</li>
+      <li><strong>People.</strong> Volunteers plant, monitor and come back to see their trees. A site that people care about is a site that gets protected.</li>
+      <li><strong>Income that pays for care.</strong> Ten percent of sales of <a href="https://thefuturefarmercardgame.com/">The Future Farmer</a> card game goes to the field station, alongside donations and, in time, payments for the ecosystem services the forest provides.</li>
+    </ul>
+    <p>None of these steps is new. What matters is doing them in order: understand, protect, let nature work, fill the gaps, rebuild the links, measure, and keep going.</p>
+
+    <h2 id="sources">Sources</h2>
+    <ol class="sources">
+      <li>ICNF, <em>6.º Inventário Florestal Nacional</em> (IFN6), main results, 2019.</li>
+      <li>Regulation (EU) 2024/1991 on nature restoration; Eunews, "Twenty EU countries are behind schedule with their national nature restoration plans", 2 September 2026.</li>
+      <li>Turco et al., "Climate drivers of the 2017 devastating fires in Portugal", <em>Scientific Reports</em> 9, 13886 (2019).</li>
+      <li>Ordinance 56/2019, of 11 February: PROF Centro Litoral.</li>
+      <li>TerraFirme field station data: <a href="https://www.inaturalist.org/projects/thegrove">iNaturalist project</a>.</li>
+    </ol>
+
+    <a class="next" href="forest-management-plan.html"><span>Also in Field notes</span><b>How to write a forest management plan →</b></a>
+  </div>
+</article>
+
+
+<footer style="background:#14231A;color:#C9D4CC;margin-top:80px">
+  <div class="wrap" style="padding-top:40px;padding-bottom:32px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:13px">
+    <a href="../index.html" style="color:#fff">← Back to TerraFirme</a><span>© 2026 TerraFirme · Viseu, Portugal</span>
+  </div>
+</footer>
+</body>
+</html>
