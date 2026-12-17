@@ -102,8 +102,6 @@ th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#4F6355;fo
       <div class="card stat"><b id="k-sp">175</b><span>Taxa recorded</span></div>
       <div class="card stat"><b id="k-ns">37</b><span>Species confirmed (research grade)</span></div>
       <div class="card stat"><b id="k-rg">–</b><span>Research-grade observations</span></div>
-      <div class="card stat"><b id="k-ob">–</b><span>Observers</span></div>
-      <div class="card stat"><b id="k-ch">57</b><span>Interaction channels</span></div>
     </div>
     <p class="note" id="k-src" style="margin-top:10px">Figures from the last data snapshot. Live figures load from iNaturalist when available.</p>
   </div>
@@ -323,7 +321,6 @@ bars('c-type',Object.keys(ty).sort(function(a,b){return ty[b]-ty[a]}).map(functi
 var gr=count(links,function(l){return l.g});
 bars('c-grade',['research','review','proposed'].map(function(k){return [G.GRADE[k].label,gr[k]||0,GRADE_C[k]]}));
 bars('c-deg',nodes.slice().sort(function(a,b){return b.deg-a.deg}).slice(0,8).map(function(n){return [n.s.common||n.s.sci,n.deg,TAXON_C[n.s.taxon]]}));
-document.getElementById('k-ch').textContent=links.length;
 
 /* ---------- live iNaturalist ---------- */
 var API='https://api.inaturalist.org/v1',P='project_id=thegrove';
@@ -333,7 +330,6 @@ api('/observations?'+P+'&per_page=0').then(function(d){document.getElementById('
 api('/observations?'+P+'&quality_grade=research&per_page=0').then(function(d){document.getElementById('k-rg').textContent=d.total_results;mark()}).catch(function(){});
 api('/observations/species_counts?'+P+'&quality_grade=research&rank=species&per_page=0').then(function(d){document.getElementById('k-ns').textContent=d.total_results;mark()}).catch(function(){});
 api('/observations/species_counts?'+P+'&per_page=0').then(function(d){document.getElementById('k-sp').textContent=d.total_results;mark()}).catch(function(){});
-api('/observations/observers?'+P+'&per_page=0').then(function(d){document.getElementById('k-ob').textContent=d.total_results;mark()}).catch(function(){});
 api('/observations?'+P+'&per_page=18&order_by=created_at&order=desc&photos=true').then(function(d){
   document.getElementById('obs').innerHTML=d.results.map(function(o){var ph=o.photos&&o.photos[0]?o.photos[0].url.replace('square','medium'):'';var t=o.taxon||{};
    return '<a href="https://www.inaturalist.org/observations/'+o.id+'" target="_blank" rel="noopener"><img loading="lazy" src="'+ph+'" alt="'+(t.preferred_common_name||t.name||'Observation')+'"><div><b>'+(t.preferred_common_name||t.name||'Unknown')+'</b><br><small>'+(o.observed_on||'')+(o.quality_grade==='research'?' · Research grade':'')+'</small></div></a>'}).join('')
