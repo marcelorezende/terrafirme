@@ -69,6 +69,17 @@ th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#4F6355;fo
 #hist i{flex:1;background:#1F5C3A;border-radius:3px 3px 0 0;min-height:2px;position:relative}
 #hist i:hover{background:#C4842A}
 .note{font-size:12px;color:#4F6355}
+#net canvas{display:block;width:100%;height:100%;cursor:grab;touch-action:none}
+#net canvas:active{cursor:grabbing}
+#net .tools{flex-wrap:wrap;justify-content:flex-end;max-width:calc(100% - 28px)}
+#net .tools input{font:inherit;font-size:13px;padding:8px 14px;border:1.5px solid #E1E7DF;border-radius:999px;background:#fff;min-width:170px}
+#net .legend label{display:inline-flex;align-items:center;gap:6px;cursor:pointer}
+#net .legend input{margin:0;accent-color:#1F5C3A}
+#net .hint{position:absolute;right:14px;bottom:14px;font-size:12px;color:#4F6355;background:rgba(255,255,255,.85);border-radius:8px;padding:6px 10px;z-index:2}
+#info{max-height:calc(100% - 28px);overflow:auto}
+#info .x{position:absolute;top:6px;right:8px;border:0;background:none;font-size:20px;cursor:pointer;color:#4F6355}
+#tip{position:absolute;display:none;pointer-events:none;background:#14231A;color:#fff;font-size:12px;line-height:1.45;padding:6px 10px;border-radius:8px;z-index:3}
+@media (max-width:760px){#net .hint{display:none}#net .legend{bottom:auto;top:64px;max-height:40%;overflow:auto}}
 </style>
 </head>
 <body>
@@ -89,9 +100,8 @@ th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#4F6355;fo
     <div class="stats" id="kpis">
       <div class="card stat"><b id="k-obs">273</b><span>Observations</span></div>
       <div class="card stat"><b id="k-sp">175</b><span>Taxa recorded</span></div>
+      <div class="card stat"><b id="k-ns">37</b><span>Species confirmed (research grade)</span></div>
       <div class="card stat"><b id="k-rg">–</b><span>Research-grade observations</span></div>
-      <div class="card stat"><b id="k-ob">–</b><span>Observers</span></div>
-      <div class="card stat"><b id="k-ch">57</b><span>Interaction channels</span></div>
     </div>
     <p class="note" id="k-src" style="margin-top:10px">Figures from the last data snapshot. Live figures load from iNaturalist when available.</p>
   </div>
@@ -128,13 +138,18 @@ th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#4F6355;fo
   <div class="wrap">
     <p class="eyebrow">Species interaction network</p>
     <h2>The network</h2>
-    <p class="muted" style="max-width:720px;line-height:1.65;margin:0 0 24px">Each circle is a species recorded at the station, sized by observations and coloured by group. Each line is an interaction channel, coloured by type. Solid lines are research grade, dashed lines still need review. Click a species to see its links, or open the full screen view.</p>
+    <p class="muted" style="max-width:720px;line-height:1.65;margin:0 0 24px">A 3D view of every species recorded at the station, sized by observations and coloured by group, joined by interaction channels coloured by type. Solid lines are research grade, dashed lines still need review. Drag to turn it, pan and zoom to explore, click a species to follow its links, and use the checkboxes to filter interaction types.</p>
   </div>
   <div style="max-width:1400px;margin:0 auto;padding:0 24px">
     <div id="net">
-      <div class="tools"><button class="btn" id="reset">Reset</button><button class="btn p" id="fs">Full screen</button></div>
-      <div id="info"></div>
-      <svg id="svg" role="img" aria-label="Species interaction network"></svg>
+      <div class="tools">
+        <input id="q" list="splist" placeholder="Find a species" aria-label="Find a species"><datalist id="splist"></datalist>
+        <button class="btn" id="zin" aria-label="Zoom in">+</button><button class="btn" id="zout" aria-label="Zoom out">−</button>
+        <button class="btn" id="spin">Rotate</button><button class="btn" id="reset">Reset</button><button class="btn p" id="fs">Full screen</button>
+      </div>
+      <div id="info"></div><div id="tip"></div>
+      <canvas id="cv" role="img" aria-label="3D species interaction network"></canvas>
+      <div class="hint">Drag to rotate · Right-drag or Shift-drag to pan · Scroll or pinch to zoom · Click a species</div>
       <div class="legend" id="legend"></div>
     </div>
   </div>
@@ -146,8 +161,8 @@ th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#4F6355;fo
     <h2>How we monitor</h2>
     <p class="muted" style="max-width:720px;line-height:1.65;margin:0">A simple, repeatable protocol so that records from different people and seasons can be compared. Anyone visiting the station can follow it.</p>
     <ol class="steps">
-      <li class="card"><h3>Walk the fixed routes</h3><p>Survey the same transects across the slope once a month, at a steady pace, recording every plant, animal and fungus you can photograph. Note the date, time and weather.</p></li>
-      <li class="card"><h3>Run the camera traps</h3><p>Keep wildlife cameras at fixed points for mammals and ground birds. Check them monthly and upload one clear frame per detection.</p></li>
+      <li class="card"><h3>Walk the fixed routes</h3><p>Survey the same transects across the slope twice a year, in October and March, at a steady pace, recording every plant, animal and fungus you can photograph. Note the date, time and weather.</p></li>
+      <li class="card"><h3>Run the camera traps</h3><p>Place the wildlife camera at a fixed point in October or November for mammals and ground birds. It stays out until the battery runs out; then upload one clear frame per detection.</p></li>
       <li class="card"><h3>Photograph for identification</h3><p>Take several photos of each organism: whole body, key features, and for plants the leaves, flowers or fruit. Keep the location precise.</p></li>
       <li class="card"><h3>Upload to the project</h3><p>Add every record to the field station's iNaturalist project. Write in the notes what the organism was doing and on which plant or animal.</p></li>
       <li class="card"><h3>Reach research grade</h3><p>The iNaturalist community identifies each record. Only research-grade species enter the analysis with full weight.</p></li>
@@ -202,38 +217,101 @@ function bars(id,rows,color){var max=Math.max.apply(null,rows.map(function(r){re
   document.getElementById(id).innerHTML=rows.map(function(r){return '<div class="bar"><span>'+r[0]+'</span><i style="width:'+Math.max(3,r[1]/max*100)+'%;background:'+(r[2]||color)+'"></i><em>'+r[1]+'</em></div>'}).join('')}
 function count(a,f){var m={};a.forEach(function(x){var k=f(x);m[k]=(m[k]||0)+1});return m}
 
-/* ---------- network ---------- */
-var byId={};G.species.forEach(function(s){byId[s.id]=s});
-var nodes=G.species.map(function(s){return {s:s,x:0,y:0,vx:0,vy:0,deg:0}});
-var nIdx={};nodes.forEach(function(n,i){nIdx[n.s.id]=n});
+/* ---------- network (3D, interactive) ---------- */
+var nodes=G.species.map(function(s){return {s:s,x:0,y:0,z:0,vx:0,vy:0,vz:0,deg:0}});
+var nIdx={};nodes.forEach(function(n){nIdx[n.s.id]=n});
 var links=G.channels.filter(function(c){return nIdx[c.a]&&nIdx[c.b]}).map(function(c){nIdx[c.a].deg++;nIdx[c.b].deg++;return {c:c,a:nIdx[c.a],b:nIdx[c.b],g:G.gradeOf(c)}});
 var groups=[];nodes.forEach(function(n){if(groups.indexOf(n.s.group)<0)groups.push(n.s.group)});
-var svg=document.getElementById('svg'),box=document.getElementById('net');
-var W=1200,H=800;svg.setAttribute('viewBox','0 0 '+W+' '+H);
-nodes.forEach(function(n){var gi=groups.indexOf(n.s.group),ang=gi/groups.length*Math.PI*2;var r=n.s.group==='plant'?120:300;
-  n.x=W/2+Math.cos(ang)*r+(Math.random()-.5)*80;n.y=H/2+Math.sin(ang)*r*.7+(Math.random()-.5)*80;n.r=6+Math.sqrt(n.s.n||1)*2.6+n.deg*.6});
-for(var it=0;it<420;it++){var alpha=1-it/420;
-  for(var i=0;i<nodes.length;i++)for(var j=i+1;j<nodes.length;j++){var p=nodes[i],q=nodes[j],dx=q.x-p.x,dy=q.y-p.y,d2=dx*dx+dy*dy+.01,d=Math.sqrt(d2),f=2600/d2;if(d<p.r+q.r+26)f+=.6;dx/=d;dy/=d;p.vx-=dx*f;p.vy-=dy*f;q.vx+=dx*f;q.vy+=dy*f}
-  links.forEach(function(l){var dx=l.b.x-l.a.x,dy=l.b.y-l.a.y,d=Math.sqrt(dx*dx+dy*dy)+.01,f=(d-120)*.02;dx/=d;dy/=d;l.a.vx+=dx*f;l.a.vy+=dy*f;l.b.vx-=dx*f;l.b.vy-=dy*f});
-  nodes.forEach(function(n){n.vx+=(W/2-n.x)*.004;n.vy+=(H/2-n.y)*.006;n.x+=n.vx*alpha;n.y+=n.vy*alpha;n.vx*=.6;n.vy*=.6;n.x=Math.max(40,Math.min(W-40,n.x));n.y=Math.max(40,Math.min(H-90,n.y))})}
-var gl=el('g',{}),gn=el('g',{});svg.appendChild(gl);svg.appendChild(gn);
-links.forEach(function(l){l.e=el('line',{x1:l.a.x,y1:l.a.y,x2:l.b.x,y2:l.b.y,stroke:TYPE_C[l.c.type]||'#888','stroke-width':l.g==='research'?2.2:1.5,'stroke-opacity':.7,'stroke-dasharray':l.g==='research'?'':'5 4'});gl.appendChild(l.e)});
-nodes.forEach(function(n){var g=el('g',{class:'node',transform:'translate('+n.x+','+n.y+')',tabindex:0});
-  g.appendChild(el('circle',{r:n.r,fill:TAXON_C[n.s.taxon]||'#888',stroke:'#fff','stroke-width':2}));
-  var t=el('text',{y:n.r+12,'text-anchor':'middle'});t.textContent=n.s.common||n.s.sci;g.appendChild(t);
-  g.addEventListener('click',function(ev){ev.stopPropagation();focus(n)});n.e=g;gn.appendChild(g)});
-var info=document.getElementById('info');
-function focus(n){var mine=links.filter(function(l){return l.a===n||l.b===n}),nb=[n];mine.forEach(function(l){nb.push(l.a===n?l.b:l.a)});
-  nodes.forEach(function(m){m.e.classList.toggle('dim',nb.indexOf(m)<0)});links.forEach(function(l){l.e.classList.toggle('dim',mine.indexOf(l)<0)});
-  info.style.display='block';
-  info.innerHTML='<h4>'+(n.s.common||n.s.sci)+'</h4><div class="muted"><i>'+n.s.sci+'</i> · '+(G.TAXON[n.s.taxon]?G.TAXON[n.s.taxon].label:n.s.taxon)+' · '+(n.s.n||0)+' obs</div>'+
-   '<ul style="padding-left:18px;margin:10px 0 0">'+mine.map(function(l){var o=l.a===n?l.b:l.a;return '<li style="margin-bottom:6px"><b style="color:'+(TYPE_C[l.c.type])+'">'+G.TYPES[l.c.type].label+'</b> with '+(o.s.common||o.s.sci)+(l.g==='research'?'':' <span class="muted">(needs review)</span>')+'<br><span class="muted">'+l.c.desc+'</span></li>'}).join('')+'</ul>'}
-function reset(){nodes.forEach(function(m){m.e.classList.remove('dim')});links.forEach(function(l){l.e.classList.remove('dim')});info.style.display='none'}
-svg.addEventListener('click',reset);document.getElementById('reset').onclick=reset;
-document.getElementById('fs').onclick=function(){if(document.fullscreenElement)document.exitFullscreen();else if(box.requestFullscreen)box.requestFullscreen()};
+/* seeded random so the layout is the same on every visit */
+var seed=7;function rnd(){seed=(seed*16807)%2147483647;return seed/2147483647}
+nodes.forEach(function(n){var gi=groups.indexOf(n.s.group),a=gi/groups.length*Math.PI*2,r=n.s.group==='plant'?60:200;
+  n.x=Math.cos(a)*r+(rnd()-.5)*60;n.y=(rnd()-.5)*200;n.z=Math.sin(a)*r+(rnd()-.5)*60;n.r=5+Math.sqrt(n.s.n||1)*2.2+n.deg*.55});
+for(var it=0;it<500;it++){var al=1-it/500;
+  for(var i=0;i<nodes.length;i++)for(var j=i+1;j<nodes.length;j++){var p=nodes[i],q=nodes[j],dx=q.x-p.x,dy=q.y-p.y,dz=q.z-p.z,d2=dx*dx+dy*dy+dz*dz+.01,d=Math.sqrt(d2),f=5200/d2;dx/=d;dy/=d;dz/=d;p.vx-=dx*f;p.vy-=dy*f;p.vz-=dz*f;q.vx+=dx*f;q.vy+=dy*f;q.vz+=dz*f}
+  links.forEach(function(l){var dx=l.b.x-l.a.x,dy=l.b.y-l.a.y,dz=l.b.z-l.a.z,d=Math.sqrt(dx*dx+dy*dy+dz*dz)+.01,f=(d-90)*.03;dx/=d;dy/=d;dz/=d;l.a.vx+=dx*f;l.a.vy+=dy*f;l.a.vz+=dz*f;l.b.vx-=dx*f;l.b.vy-=dy*f;l.b.vz-=dz*f});
+  nodes.forEach(function(n){n.vx-=n.x*.006;n.vy-=n.y*.006;n.vz-=n.z*.006;n.x+=n.vx*al;n.y+=n.vy*al;n.z+=n.vz*al;n.vx*=.55;n.vy*=.55;n.vz*=.55})}
+var cx=0,cy=0,cz=0;nodes.forEach(function(n){cx+=n.x;cy+=n.y;cz+=n.z});cx/=nodes.length;cy/=nodes.length;cz/=nodes.length;
+var R0=0;nodes.forEach(function(n){n.x-=cx;n.y-=cy;n.z-=cz;R0=Math.max(R0,Math.sqrt(n.x*n.x+n.y*n.y+n.z*n.z))});
+
+var box=document.getElementById('net'),cv=document.getElementById('cv'),ctx=cv.getContext('2d'),info=document.getElementById('info'),tip=document.getElementById('tip');
+var cam={yaw:.6,pitch:-.25,dist:R0*2.6,px:0,py:0},target=null,auto=true,sel=null,hover=null,showReview=true,typeOn={};
+Object.keys(G.TYPES).forEach(function(k){typeOn[k]=true});
+var DPR=Math.min(window.devicePixelRatio||1,2),CW=0,CH=0;
+function size(){var r=cv.getBoundingClientRect();CW=r.width;CH=r.height;cv.width=CW*DPR;cv.height=CH*DPR;ctx.setTransform(DPR,0,0,DPR,0,0);draw()}
+window.addEventListener('resize',size);document.addEventListener('fullscreenchange',function(){setTimeout(size,50)});
+function proj(n){var cy_=Math.cos(cam.yaw),sy=Math.sin(cam.yaw),cp=Math.cos(cam.pitch),sp=Math.sin(cam.pitch);
+  var x=n.x*cy_-n.z*sy,z=n.x*sy+n.z*cy_,y=n.y*cp-z*sp;z=n.y*sp+z*cp;
+  var f=Math.min(CW,CH)*1.1/(cam.dist+z);return {x:CW/2+cam.px+x*f,y:CH/2+cam.py+y*f,z:z,f:f}}
+function linkVisible(l){return typeOn[l.c.type]&&(showReview||l.g==='research')}
+function hexA(h,a){var v=parseInt(h.slice(1),16);return 'rgba('+(v>>16)+','+(v>>8&255)+','+(v&255)+','+a+')'}
+var nb=null;
+function draw(){if(!CW)return;ctx.clearRect(0,0,CW,CH);
+  nodes.forEach(function(n){n.p=proj(n)});
+  var zs=nodes.map(function(n){return n.p.z}),zmin=Math.min.apply(null,zs),zmax=Math.max.apply(null,zs);
+  function fog(z){return 1-.6*(z-zmin)/Math.max(1,zmax-zmin)}
+  links.forEach(function(l){if(!linkVisible(l))return;var on=!nb||(l.a===sel||l.b===sel);
+    var a=on?(nb?.95:.55*fog((l.a.p.z+l.b.p.z)/2)):.05;
+    ctx.strokeStyle=hexA(TYPE_C[l.c.type]||'#888888',a);ctx.lineWidth=(l.g==='research'?2.2:1.4)*(nb&&on?1.5:1);
+    ctx.setLineDash(l.g==='research'?[]:[5,4]);ctx.beginPath();ctx.moveTo(l.a.p.x,l.a.p.y);ctx.lineTo(l.b.p.x,l.b.p.y);ctx.stroke()});
+  ctx.setLineDash([]);
+  nodes.slice().sort(function(a,b){return b.p.z-a.p.z}).forEach(function(n){var on=!nb||nb.indexOf(n)>=0,fo=fog(n.p.z),r=Math.max(2,n.r*n.p.f*.9);
+    ctx.globalAlpha=on?Math.max(.35,fo):.1;ctx.beginPath();ctx.arc(n.p.x,n.p.y,r,0,7);ctx.fillStyle=TAXON_C[n.s.taxon]||'#888';ctx.fill();
+    ctx.lineWidth=n===sel||n===hover?3:1.5;ctx.strokeStyle=n===sel?'#14231A':'#fff';ctx.stroke();
+    if(on&&(nb||fo>.62||n===hover||r>9)){ctx.font=(n===sel?'600 13px':'11px')+' Inter,system-ui,sans-serif';ctx.textAlign='center';
+      ctx.lineWidth=3;ctx.strokeStyle='rgba(247,249,245,.9)';var t=n.s.common||n.s.sci;ctx.strokeText(t,n.p.x,n.p.y+r+13);ctx.fillStyle='#14231A';ctx.fillText(t,n.p.x,n.p.y+r+13)}
+    n.p.r=r});
+  ctx.globalAlpha=1}
+function pick(x,y){var best=null,bz=1e9;nodes.forEach(function(n){if(!n.p)return;var dx=n.p.x-x,dy=n.p.y-y;if(dx*dx+dy*dy<=Math.pow(n.p.r+4,2)&&n.p.z<bz){bz=n.p.z;best=n}});return best}
+function focus(n){sel=n;auto=false;var mine=links.filter(function(l){return (l.a===n||l.b===n)&&linkVisible(l)});nb=[n];mine.forEach(function(l){nb.push(l.a===n?l.b:l.a)});
+  target={x:n.x,y:n.y,z:n.z};info.style.display='block';
+  info.innerHTML='<button class="x" aria-label="Close">×</button><h4>'+(n.s.common||n.s.sci)+'</h4><div class="muted"><i>'+n.s.sci+'</i> · '+(G.TAXON[n.s.taxon]?G.TAXON[n.s.taxon].label:n.s.taxon)+' · '+(n.s.n||0)+' obs · '+mine.length+' channels</div>'+
+   '<ul style="padding-left:18px;margin:10px 0 0">'+mine.map(function(l){var o=l.a===n?l.b:l.a;return '<li style="margin-bottom:6px"><b style="color:'+TYPE_C[l.c.type]+'">'+G.TYPES[l.c.type].label+'</b> with <a href="#" data-id="'+o.s.id+'" class="tl" style="font-size:13px;padding:0">'+(o.s.common||o.s.sci)+'</a>'+(l.g==='research'?'':' <span class="muted">(needs review)</span>')+'<br><span class="muted">'+l.c.desc+'</span></li>'}).join('')+'</ul>'}
+info.addEventListener('click',function(e){var a=e.target.closest('[data-id]');if(a){e.preventDefault();focus(nIdx[a.getAttribute('data-id')])}else if(e.target.classList.contains('x'))reset()});
+function reset(){sel=null;nb=null;info.style.display='none';target={x:0,y:0,z:0};cam.px=0;cam.py=0;cam.dist=R0*2.6;auto=true}
+/* camera follows the selected node by shifting the world */
+var off={x:0,y:0,z:0};
+function step(){if(auto){cam.yaw+=.0025}
+  if(target){var k=.12;var dx=(target.x-off.x)*k,dy=(target.y-off.y)*k,dz=(target.z-off.z)*k;
+    if(Math.abs(dx)+Math.abs(dy)+Math.abs(dz)<.05){dx=target.x-off.x;dy=target.y-off.y;dz=target.z-off.z;target=null}
+    nodes.forEach(function(n){n.x-=dx;n.y-=dy;n.z-=dz});off.x+=dx;off.y+=dy;off.z+=dz}
+  draw();requestAnimationFrame(step)}
+/* pointer: drag rotates, right-drag / shift-drag / two fingers pan, wheel / pinch zooms */
+var ptrs={},drag=null,moved=0;
+cv.addEventListener('contextmenu',function(e){e.preventDefault()});
+cv.addEventListener('pointerdown',function(e){cv.setPointerCapture(e.pointerId);ptrs[e.pointerId]={x:e.clientX,y:e.clientY};moved=0;
+  drag={pan:e.button===2||e.shiftKey||Object.keys(ptrs).length>1,x:e.clientX,y:e.clientY};auto=false});
+cv.addEventListener('pointermove',function(e){var r=cv.getBoundingClientRect();
+  if(!drag){var h=pick(e.clientX-r.left,e.clientY-r.top);if(h!==hover){hover=h;cv.style.cursor=h?'pointer':'grab'}
+    if(h){tip.style.display='block';tip.style.left=(e.clientX-r.left+14)+'px';tip.style.top=(e.clientY-r.top+10)+'px';tip.innerHTML='<b>'+(h.s.common||h.s.sci)+'</b><br><i>'+h.s.sci+'</i> · '+h.deg+' channels'}else tip.style.display='none';return}
+  var ids=Object.keys(ptrs);
+  if(ids.length===2&&ptrs[e.pointerId]){var o=ptrs[ids[0]],p=ptrs[ids[1]],d0=Math.hypot(o.x-p.x,o.y-p.y);ptrs[e.pointerId]={x:e.clientX,y:e.clientY};
+    o=ptrs[ids[0]];p=ptrs[ids[1]];var d1=Math.hypot(o.x-p.x,o.y-p.y);if(d0>0)zoom(d0/d1)}
+  else ptrs[e.pointerId]={x:e.clientX,y:e.clientY};
+  var dx=e.clientX-drag.x,dy=e.clientY-drag.y;drag.x=e.clientX;drag.y=e.clientY;moved+=Math.abs(dx)+Math.abs(dy);
+  if(drag.pan||ids.length>1){cam.px+=dx/(ids.length>1?2:1);cam.py+=dy/(ids.length>1?2:1)}
+  else{cam.yaw+=dx*.008;cam.pitch=Math.max(-1.5,Math.min(1.5,cam.pitch+dy*.008))}tip.style.display='none'});
+function up(e){delete ptrs[e.pointerId];if(drag&&moved<5&&e.button!==2){var r=cv.getBoundingClientRect(),n=pick(e.clientX-r.left,e.clientY-r.top);if(n)focus(n);else if(sel)reset()}
+  drag=Object.keys(ptrs).length?{pan:true,x:e.clientX,y:e.clientY}:null}
+cv.addEventListener('pointerup',up);cv.addEventListener('pointercancel',up);
+cv.addEventListener('pointerleave',function(){if(!drag){hover=null;tip.style.display='none'}});
+function zoom(k){cam.dist=Math.max(R0*.5,Math.min(R0*8,cam.dist*k))}
+cv.addEventListener('wheel',function(e){e.preventDefault();auto=false;zoom(Math.exp(e.deltaY*.0012))},{passive:false});
+document.getElementById('zin').onclick=function(){zoom(.8)};document.getElementById('zout').onclick=function(){zoom(1.25)};
+document.getElementById('reset').onclick=reset;
+document.getElementById('spin').onclick=function(){auto=!auto};
+document.getElementById('fs').onclick=function(){if(document.fullscreenElement)document.exitFullscreen();else if(box.requestFullscreen)box.requestFullscreen();else if(box.webkitRequestFullscreen)box.webkitRequestFullscreen()};
+/* search */
+var q=document.getElementById('q'),dl=document.getElementById('splist');
+dl.innerHTML=nodes.map(function(n){return '<option value="'+(n.s.common||n.s.sci)+'">'+n.s.sci+'</option>'}).join('');
+q.addEventListener('change',function(){var v=q.value.toLowerCase();var n=nodes.filter(function(n){return (n.s.common||'').toLowerCase()===v||n.s.sci.toLowerCase()===v})[0]||nodes.filter(function(n){return ((n.s.common||'')+' '+n.s.sci).toLowerCase().indexOf(v)>=0})[0];if(n){focus(n);cam.dist=R0*1.4}});
+/* legend with type filters */
 var taxaUsed={};nodes.forEach(function(n){taxaUsed[n.s.taxon]=1});
+var typesUsed={};links.forEach(function(l){typesUsed[l.c.type]=1});
 document.getElementById('legend').innerHTML=Object.keys(taxaUsed).map(function(k){return '<span><i style="background:'+TAXON_C[k]+'"></i>'+G.TAXON[k].label+'</span>'}).join('')+
- '<span style="flex-basis:100%;height:0"></span>'+Object.keys(G.TYPES).map(function(k){return '<span><i style="border-radius:2px;height:3px;width:14px;background:'+TYPE_C[k]+'"></i>'+G.TYPES[k].label+'</span>'}).join('');
+ '<span style="flex-basis:100%;height:0"></span>'+Object.keys(G.TYPES).filter(function(k){return typesUsed[k]}).map(function(k){return '<label><input type="checkbox" checked data-t="'+k+'"><i style="border-radius:2px;height:3px;width:14px;background:'+TYPE_C[k]+'"></i>'+G.TYPES[k].label+'</label>'}).join('')+
+ '<label><input type="checkbox" checked id="rv">Show channels that need review</label>';
+document.getElementById('legend').addEventListener('change',function(e){if(e.target.id==='rv')showReview=e.target.checked;else if(e.target.dataset.t)typeOn[e.target.dataset.t]=e.target.checked;if(sel)focus(sel)});
+size();requestAnimationFrame(step);
 
 /* ---------- static charts ---------- */
 var tx=count(nodes,function(n){return n.s.taxon});
@@ -243,7 +321,6 @@ bars('c-type',Object.keys(ty).sort(function(a,b){return ty[b]-ty[a]}).map(functi
 var gr=count(links,function(l){return l.g});
 bars('c-grade',['research','review','proposed'].map(function(k){return [G.GRADE[k].label,gr[k]||0,GRADE_C[k]]}));
 bars('c-deg',nodes.slice().sort(function(a,b){return b.deg-a.deg}).slice(0,8).map(function(n){return [n.s.common||n.s.sci,n.deg,TAXON_C[n.s.taxon]]}));
-document.getElementById('k-ch').textContent=links.length;
 
 /* ---------- live iNaturalist ---------- */
 var API='https://api.inaturalist.org/v1',P='project_id=thegrove';
@@ -251,8 +328,8 @@ function api(u){return fetch(API+u).then(function(r){if(!r.ok)throw r;return r.j
 var live=0;function mark(){if(++live===1)document.getElementById('k-src').textContent='Live figures from iNaturalist.'}
 api('/observations?'+P+'&per_page=0').then(function(d){document.getElementById('k-obs').textContent=d.total_results;mark()}).catch(function(){});
 api('/observations?'+P+'&quality_grade=research&per_page=0').then(function(d){document.getElementById('k-rg').textContent=d.total_results;mark()}).catch(function(){});
+api('/observations/species_counts?'+P+'&quality_grade=research&rank=species&per_page=0').then(function(d){document.getElementById('k-ns').textContent=d.total_results;mark()}).catch(function(){});
 api('/observations/species_counts?'+P+'&per_page=0').then(function(d){document.getElementById('k-sp').textContent=d.total_results;mark()}).catch(function(){});
-api('/observations/observers?'+P+'&per_page=0').then(function(d){document.getElementById('k-ob').textContent=d.total_results;mark()}).catch(function(){});
 api('/observations?'+P+'&per_page=18&order_by=created_at&order=desc&photos=true').then(function(d){
   document.getElementById('obs').innerHTML=d.results.map(function(o){var ph=o.photos&&o.photos[0]?o.photos[0].url.replace('square','medium'):'';var t=o.taxon||{};
    return '<a href="https://www.inaturalist.org/observations/'+o.id+'" target="_blank" rel="noopener"><img loading="lazy" src="'+ph+'" alt="'+(t.preferred_common_name||t.name||'Observation')+'"><div><b>'+(t.preferred_common_name||t.name||'Unknown')+'</b><br><small>'+(o.observed_on||'')+(o.quality_grade==='research'?' · Research grade':'')+'</small></div></a>'}).join('')
