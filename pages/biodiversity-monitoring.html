@@ -100,6 +100,7 @@ th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#4F6355;fo
     <div class="stats" id="kpis">
       <div class="card stat"><b id="k-obs">273</b><span>Observations</span></div>
       <div class="card stat"><b id="k-sp">175</b><span>Taxa recorded</span></div>
+      <div class="card stat"><b id="k-ns">37</b><span>Species confirmed (research grade)</span></div>
       <div class="card stat"><b id="k-rg">–</b><span>Research-grade observations</span></div>
       <div class="card stat"><b id="k-ob">–</b><span>Observers</span></div>
       <div class="card stat"><b id="k-ch">57</b><span>Interaction channels</span></div>
@@ -330,6 +331,7 @@ function api(u){return fetch(API+u).then(function(r){if(!r.ok)throw r;return r.j
 var live=0;function mark(){if(++live===1)document.getElementById('k-src').textContent='Live figures from iNaturalist.'}
 api('/observations?'+P+'&per_page=0').then(function(d){document.getElementById('k-obs').textContent=d.total_results;mark()}).catch(function(){});
 api('/observations?'+P+'&quality_grade=research&per_page=0').then(function(d){document.getElementById('k-rg').textContent=d.total_results;mark()}).catch(function(){});
+api('/observations/species_counts?'+P+'&quality_grade=research&rank=species&per_page=0').then(function(d){document.getElementById('k-ns').textContent=d.total_results;mark()}).catch(function(){});
 api('/observations/species_counts?'+P+'&per_page=0').then(function(d){document.getElementById('k-sp').textContent=d.total_results;mark()}).catch(function(){});
 api('/observations/observers?'+P+'&per_page=0').then(function(d){document.getElementById('k-ob').textContent=d.total_results;mark()}).catch(function(){});
 api('/observations?'+P+'&per_page=18&order_by=created_at&order=desc&photos=true').then(function(d){
