@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Serious games for rural development: The Future Farmer | TerraFirme Field Notes</title>
+<meta name="description" content="How The Future Farmer card game uses play to teach sustainable land management, farm resilience and rural development, and how it supports the TerraFirme field station.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#FFFFFF;font-family:Inter,system-ui,sans-serif;color:#14231A}
+a{color:inherit;text-decoration:none}
+a:hover{color:#1F5C3A}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#4F6355;margin:0 0 10px}
+h1,h2,h3{font-family:'Source Serif 4',Georgia,serif;font-weight:500;margin:0}
+h1{font-size:clamp(36px,5vw,56px);line-height:1.06;letter-spacing:-.01em}
+.lead{font-size:20px;line-height:1.6;color:#4F6355;margin:20px 0 0}
+.meta{font-size:14px;color:#4F6355;margin-top:22px;display:flex;flex-wrap:wrap;gap:6px 18px}
+.subnav a{padding:10px 0}
+.tl{font-weight:600;font-size:15px;color:#1F5C3A;border-bottom:1.5px solid #1F5C3A33;padding:6px 0}
+.article{max-width:720px;margin:0 auto;padding:0 24px}
+.article h2{font-size:clamp(26px,3vw,34px);line-height:1.15;margin:56px 0 14px;scroll-margin-top:80px}
+.article h3{font-family:Inter,system-ui,sans-serif;font-size:18px;font-weight:600;margin:32px 0 8px}
+.article p,.article li{font-family:'Source Serif 4',Georgia,serif;font-size:19px;line-height:1.7;color:#22352A}
+.article p{margin:0 0 18px}
+.article ul,.article ol{padding-left:1.2em;margin:0 0 18px}
+.article li{margin:0 0 8px}
+.article a{color:#1F5C3A;border-bottom:1px solid #1F5C3A55}
+.article strong{font-weight:600;color:#14231A}
+figure{margin:36px 0}
+figure img{display:block;width:100%;height:auto;border-radius:16px;object-fit:cover;background:#EEF2EC}
+figcaption{font-size:13px;color:#4F6355;margin-top:10px;line-height:1.5}
+.box{background:#F4F6F2;border:1px solid #E1E7DF;border-radius:16px;padding:22px 24px;margin:28px 0}
+.box p,.box li{font-family:Inter,system-ui,sans-serif;font-size:15px;line-height:1.65;color:#22352A}
+.box p:last-child,.box ul:last-child{margin-bottom:0}
+.box .eyebrow{color:#1F5C3A}
+.toc{border-top:1px solid #E1E7DF;border-bottom:1px solid #E1E7DF;padding:18px 0;margin:36px 0 0}
+.toc ol{margin:0;padding-left:1.2em;columns:2;column-gap:32px}
+.toc li{font-family:Inter,system-ui,sans-serif;font-size:15px;line-height:1.5;margin:0 0 6px;break-inside:avoid}
+.toc a{border:0;color:#14231A}
+.steps{counter-reset:s;list-style:none;padding:0!important;margin:24px 0}
+.steps>li{counter-increment:s;position:relative;padding:0 0 0 56px;margin:0 0 26px}
+.steps>li:before{content:counter(s,decimal-leading-zero);position:absolute;left:0;top:4px;font-family:'IBM Plex Mono',monospace;font-size:15px;color:#1F5C3A;border:1px solid #E1E7DF;border-radius:999px;padding:4px 8px;background:#fff}
+.steps>li b{display:block;font-family:Inter,system-ui,sans-serif;font-size:17px;font-weight:600;margin-bottom:4px}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:8px 0 24px}
+td,th{text-align:left;padding:10px 12px;border-bottom:1px solid #E1E7DF;vertical-align:top;line-height:1.5}
+th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#4F6355;font-weight:600}
+.tablewrap{overflow-x:auto;border:1px solid #E1E7DF;border-radius:16px;padding:6px 8px 0;margin:24px 0}
+.sources li{font-family:Inter,system-ui,sans-serif;font-size:14px;line-height:1.55;color:#4F6355}
+.next{display:block;border:1px solid #E1E7DF;border-radius:16px;padding:22px 24px;margin:48px 0 0;background:#fff}
+.next:hover{border-color:#1F5C3A}
+.next span{display:block;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#4F6355;margin-bottom:6px}
+.next b{font-family:'Source Serif 4',Georgia,serif;font-weight:500;font-size:22px;color:#14231A}
+@media(max-width:640px){.toc ol{columns:1}.article p,.article li{font-size:18px}}
+</style>
+</head>
+<body>
+<header style="position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);border-bottom:1px solid #E1E7DF">
+  <nav class="wrap" style="display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between;align-items:center;padding-top:10px;padding-bottom:10px">
+    <a href="../index.html" style="font-family:'Source Serif 4',Georgia,serif;font-size:20px;font-weight:600;color:#1F5C3A">TerraFirme</a>
+    <div class="subnav" style="display:flex;flex-wrap:wrap;gap:4px 24px;font-size:15px;font-weight:500;color:#4F6355">
+      <a href="../index.html#field-notes">Field notes</a><a href="biodiversity-monitoring.html">Monitoring</a><a href="../index.html#projects">All projects</a>
+    </div>
+  </nav>
+</header>
+
+<article>
+  <div class="article" style="padding-top:64px">
+    <p class="eyebrow">Field notes · Serious games</p>
+    <h1>Serious games for rural development: The Future Farmer</h1>
+    <p class="lead">Explaining why a farm needs hedgerows, water harvesting and diverse income is hard. Letting someone lose their harvest to a drought they could have prepared for is much more convincing. The Future Farmer is a card game we designed to do exactly that.</p>
+    <div class="meta"><span>Marcelo Rezende, PhD · Forest engineer</span><span>December 2026</span><span>6 min read</span></div>
+    <nav class="toc" aria-label="Contents">
+      <ol>
+        <li><a href="#serious">What a serious game is</a></li>
+        <li><a href="#game">How The Future Farmer works</a></li>
+        <li><a href="#learn">What players learn</a></li>
+        <li><a href="#use">Where it is used</a></li>
+        <li><a href="#station">How it supports the field station</a></li>
+        <li><a href="#sources">Sources</a></li>
+      </ol>
+    </nav>
+  </div>
+
+  <div class="article">
+    <figure>
+      <img src="../images/grove-gallery/grove-15-acornjar.jpg" alt="A jar of acorns collected at the field station" width="1200" height="900" style="aspect-ratio:4/3">
+      <figcaption>Acorns collected for planting. Many of the practices in the game come from work at the field station.</figcaption>
+    </figure>
+
+    <h2 id="serious">What a serious game is</h2>
+    <p>A serious game is a game designed for a purpose beyond entertainment: to teach, to explore a problem or to start a conversation. In rural development and natural resource management, games have long been used to help farmers, students and decision makers experience trade-offs that are hard to grasp in a lecture: short-term income against long-term resilience, individual gain against shared risk.</p>
+    <p>A good serious game is still a good game. If nobody wants to play it twice, it teaches nothing.</p>
+
+    <h2 id="game">How The Future Farmer works</h2>
+    <p>The Future Farmer is a 60-card game for 2 to 4 players aged 9 and up, playing in 20 to 30 minutes. Each player builds a farm. There are three kinds of cards:</p>
+    <ul>
+      <li><strong>Farm Modules</strong> (25 cards), such as agroforestry, food forest, beekeeping, rice and fish, or orchard, which earn points;</li>
+      <li><strong>Innovations</strong> (21 cards), such as water harvesting, tree protectors, cover crops or insurance, which protect and improve the farm;</li>
+      <li><strong>Challenges</strong> (14 cards), such as drought, wildfire, flood, pests or recession, which players can throw at each other's farms.</li>
+    </ul>
+    <p>The first player to reach 15 points wins. A farm built for quick points falls to the first drought; a farm built for resilience survives to win.</p>
+
+    <h2 id="learn">What players learn</h2>
+    <ul>
+      <li>Real sustainable land management practices, by name, and what each one protects against.</li>
+      <li>That diversity spreads risk: a farm with several modules and the right innovations recovers from shocks.</li>
+      <li>That climate and market shocks are not rare events to ignore but something to plan for.</li>
+      <li>That farming is a business, an ecosystem and a community at the same time.</li>
+    </ul>
+    <p>Many cards come straight from our own work. <a href="wocat-tree-protectors.html">Tree protectors</a> and <a href="water-energy.html">water harvesting</a>, for example, are practices we use at the field station.</p>
+
+    <h2 id="use">Where it is used</h2>
+    <p>The game works at home and in classrooms, and as an icebreaker in workshops on rural development, where it gets people who have never farmed talking about risk and resilience within minutes. We offer it to teachers through our <a href="for-schools.html">for schools</a> programme.</p>
+
+    <h2 id="station">How it supports the field station</h2>
+    <p>Ten percent of sales go to the TerraFirme field station, where they pay for trees, protectors and monitoring. Players are, in a small way, restoring a forest. Find out more and order the game at <a href="https://thefuturefarmercardgame.com/">thefuturefarmercardgame.com</a>.</p>
+
+    <h2 id="sources">Sources</h2>
+    <ol class="sources">
+      <li>The Future Farmer card game, <a href="https://thefuturefarmercardgame.com/">thefuturefarmercardgame.com</a>.</li>
+      <li>Abt, C. C., <em>Serious Games</em>, Viking Press, 1970.</li>
+      <li>Copyright registration, IGAC (Portugal), 2023.</li>
+    </ol>
+
+    <a class="next" href="wocat-tree-protectors.html"><span>Also in Field notes</span><b>Tree protectors against livestock and wildlife →</b></a>
+  </div>
+</article>
+
+
+<footer style="background:#14231A;color:#C9D4CC;margin-top:80px">
+  <div class="wrap" style="padding-top:40px;padding-bottom:32px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:13px">
+    <a href="../index.html" style="color:#fff">← Back to TerraFirme</a><span>© 2026 TerraFirme · Viseu, Portugal</span>
+  </div>
+</footer>
+</body>
+</html>
