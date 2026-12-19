@@ -81,16 +81,31 @@ th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#4F6355;fo
 #tip{position:absolute;display:none;pointer-events:none;background:#14231A;color:#fff;font-size:12px;line-height:1.45;padding:6px 10px;border-radius:8px;z-index:3}
 @media (max-width:760px){#net .hint{display:none}#net .legend{bottom:auto;top:64px;max-height:40%;overflow:auto}}
 </style>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/site-chrome.css">
 </head>
 <body>
-<header style="position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);border-bottom:1px solid #E1E7DF">
-  <nav class="wrap" style="display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between;align-items:center;padding-top:10px;padding-bottom:10px">
-    <a href="../index.html" style="font-family:'Source Serif 4',Georgia,serif;font-size:20px;font-weight:600;color:#1F5C3A">TerraFirme</a>
+<header class="tf-header">
+  <nav class="tf-nav" aria-label="Main">
+    <a href="../index.html" class="tf-logo"><svg width="30" height="30" viewBox="0 0 120 120" aria-hidden="true"><g stroke="#1F5C3A" stroke-width="4" opacity=".7"><line x1="30" y1="34" x2="60" y2="26"></line><line x1="60" y1="26" x2="90" y2="36"></line><line x1="60" y1="26" x2="60" y2="54"></line><line x1="60" y1="54" x2="40" y2="76"></line><line x1="60" y1="54" x2="80" y2="78"></line></g><g fill="#1F5C3A"><circle cx="30" cy="34" r="8"></circle><circle cx="90" cy="36" r="8"></circle><circle cx="40" cy="76" r="8"></circle><circle cx="80" cy="78" r="8"></circle></g><circle cx="60" cy="54" r="12" fill="#C6F25A" stroke="#1F5C3A" stroke-width="3"></circle></svg><span>terrafirme</span></a>
+    <button class="tf-burger" type="button" aria-label="Menu" onclick="this.nextElementSibling.classList.toggle('open')">Menu</button>
+    <div class="tf-links">
+      <a href="../index.html#projects">Projects</a>
+      <div class="tf-drop"><a tabindex="0">Field station</a><div class="tf-drop-menu"><a href="the-grove.html">Field station</a><a href="biodiversity-monitoring.html" aria-current="page">Biodiversity monitoring</a><a href="the-forest-wall.html">The Forest Wall</a><a href="future-farm-fund.html">Future Farm Fund</a></div></div>
+      <div class="tf-drop"><a tabindex="0">The Future Farmer</a><div class="tf-drop-menu"><a href="the-game.html">The game</a><a href="for-schools.html">For schools</a><a href="expansions.html">Expansions</a><a href="card-creators.html">Card creators</a><a href="about.html">Behind the game</a><a href="shop.html">Shop</a></div></div>
+      <a href="blog.html">Field notes</a>
+      <a href="../index.html#developer">Meet the Forester</a>
+      <a class="tf-cta" href="../index.html#contact">Get in touch</a>
+    </div>
+  </nav>
+</header>
+<div style="border-bottom:1px solid #E1E7DF;background:#F4F6F2">
+  <nav class="wrap" aria-label="On this page" style="display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center;padding-top:4px;padding-bottom:4px">
     <div class="subnav" style="display:flex;flex-wrap:wrap;gap:4px 24px;font-size:15px;font-weight:500;color:#4F6355">
       <a href="#observations">Observations</a><a href="#camera">Camera</a><a href="#network">Network</a><a href="#protocol">Protocol</a><a href="#statistics">Statistics</a><a href="../index.html#projects">All projects</a>
     </div>
   </nav>
-</header>
+</div>
 
 <section style="padding-top:64px;padding-bottom:40px">
   <div class="wrap">
@@ -199,9 +214,18 @@ th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#4F6355;fo
   </div>
 </section>
 
-<footer style="background:#14231A;color:#C9D4CC">
-  <div class="wrap" style="padding-top:40px;padding-bottom:32px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:13px">
-    <a href="../index.html" style="color:#fff">← Back to TerraFirme</a><span>© 2026 TerraFirme · Viseu, Portugal</span>
+<footer class="tf-footer">
+  <div class="tf-footer-in">
+    <div class="tf-footer-top">
+      <div class="tf-footer-brand">
+        <a href="../index.html" class="tf-logo" style="color:#fff"><svg width="30" height="30" viewBox="0 0 120 120" aria-hidden="true"><g stroke="#FFFFFF" stroke-width="4" opacity=".7"><line x1="30" y1="34" x2="60" y2="26"></line><line x1="60" y1="26" x2="90" y2="36"></line><line x1="60" y1="26" x2="60" y2="54"></line><line x1="60" y1="54" x2="40" y2="76"></line><line x1="60" y1="54" x2="80" y2="78"></line></g><g fill="#FFFFFF"><circle cx="30" cy="34" r="8"></circle><circle cx="90" cy="36" r="8"></circle><circle cx="40" cy="76" r="8"></circle><circle cx="80" cy="78" r="8"></circle></g><circle cx="60" cy="54" r="12" fill="#C6F25A" stroke="#14231A" stroke-width="3"></circle></svg><span>terrafirme</span></a>
+        <p>Restoring forests by restoring their connections. Home of The Future Farmer card game.</p>
+      </div>
+      <div><h4>Field station</h4><ul><li><a href="the-grove.html">Field station</a></li><li><a href="biodiversity-monitoring.html">Biodiversity monitoring</a></li><li><a href="the-forest-wall.html">The Forest Wall</a></li><li><a href="future-farm-fund.html">Future Farm Fund</a></li></ul></div>
+      <div><h4>The Future Farmer</h4><ul><li><a href="the-game.html">The game</a></li><li><a href="for-schools.html">For schools</a></li><li><a href="expansions.html">Expansions</a></li><li><a href="card-creators.html">Card creators</a></li><li><a href="about.html">Behind the game</a></li><li><a href="shop.html">Shop</a></li></ul></div>
+      <div><h4>TerraFirme</h4><ul><li><a href="../index.html">Home</a></li><li><a href="../index.html#projects">Projects</a></li><li><a href="blog.html">Field notes</a></li><li><a href="../index.html#developer">Meet the Forester</a></li><li><a href="../index.html#contact">Contact</a></li><li><a href="https://www.patreon.com/cw/thefuturefarmer">Patreon</a></li></ul></div>
+    </div>
+    <div class="tf-footer-bot"><span>&copy; 2026 TerraFirme &middot; Viseu, Portugal</span><span>Assess &middot; Monitor &middot; Manage &middot; Replicate &middot; Report</span></div>
   </div>
 </footer>
 
