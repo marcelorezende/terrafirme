@@ -57,11 +57,11 @@
     <div class="tier-grid">
 
       <!-- TIER 1 -->
-      <label class="tier-card" data-tier="deck" data-price="15" data-name="Single Deck">
+      <label class="tier-card" data-tier="deck" data-price="20" data-name="Single Deck">
         <input type="radio" name="tier" value="deck" checked>
         <div class="tier-icon">&#127793;</div>
         <h3>Single Deck</h3>
-        <div class="tier-price"><span class="tier-currency">&euro;</span><span class="tier-amt">15</span></div>
+        <div class="tier-price"><span class="tier-currency">&euro;</span><span class="tier-amt">20</span></div>
         <div class="tier-save">Launch price</div>
         <ul class="tier-feat">
           <li>60 game cards</li>
@@ -99,8 +99,8 @@
             <button type="button" onclick="changeQty(1)" aria-label="Increase">+</button>
           </div>
         </div>
-        <div class="sum-row"><span>Unit price</span><span id="sum-unit">&euro;15</span></div>
-        <div class="sum-row sum-total"><span>Reserve total</span><span id="sum-total">&euro;15</span></div>
+        <div class="sum-row"><span>Unit price</span><span id="sum-unit">&euro;20</span></div>
+        <div class="sum-row sum-total"><span>Reserve total</span><span id="sum-total">&euro;20</span></div>
         <div class="sum-note">
           <span class="dot"></span>
           <span>Charged only when Kickstarter launches. Cancel anytime.</span>
@@ -230,7 +230,7 @@
 
 <script>
 const TIERS = {
-  deck:   {name:'Single Deck', price:15, trees:1}
+  deck:   {name:'Single Deck', price:20, trees:1}
 };
 let currentTier = 'deck';
 let currentQty = 1;
