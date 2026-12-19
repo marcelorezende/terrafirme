@@ -3,11 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>The Future Farm Fund &mdash; The Future Farmer Card Game</title>
+<title>The Future Farm Fund | TerraFirme</title>
 <meta name="description" content="See exactly where your money goes. 10% plants trees, 20% funds farming education for schools and farmers, 70% makes the game. Full transparency.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Space+Grotesk:wght@600&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../css/shared.css">
 <style>
 /* ── Revenue split donut ── */
@@ -38,7 +38,7 @@
   z-index: 1;
 }
 .fff-donut-center span:first-child {
-  font-family: var(--fh); font-weight: 900; font-size: 1.5rem;
+  font-family: var(--fh); font-weight:500; font-size: 1.5rem;
   color: var(--fg);
 }
 .fff-donut-center span:last-child {
@@ -57,11 +57,11 @@
   width: 14px; height: 14px; border-radius: 3px; flex-shrink: 0;
 }
 .fff-legend-label {
-  font-family: var(--fh); font-weight: 900; font-size: .68rem;
-  letter-spacing: .08em; text-transform: uppercase; color: var(--ink);
+  font-family: var(--fb); font-weight:600; font-size: .68rem;
+  letter-spacing:.08em; text-transform: uppercase; color: var(--ink);
 }
 .fff-legend-pct {
-  font-family: var(--fh); font-weight: 900; font-size: .68rem;
+  font-family: var(--fh); font-weight:500; font-size: .68rem;
   color: var(--inks); opacity: .4;
 }
 
@@ -72,10 +72,10 @@
 }
 .fff-pillar {
   background: var(--wh); border-radius: var(--r);
-  border: 1.5px solid rgba(30,58,40,.06);
+  border: 1.5px solid rgba(20,35,26,.06);
   overflow: hidden; transition: transform .2s, box-shadow .2s;
 }
-.fff-pillar:hover { transform: translateY(-3px); box-shadow: 0 8px 24px rgba(30,58,40,.1); }
+.fff-pillar:hover { transform: translateY(-3px); box-shadow: 0 8px 24px rgba(20,35,26,.1); }
 .fff-pillar-bar { height: 4px; }
 .fff-pillar-bar.trees { background: var(--fg); }
 .fff-pillar-bar.edu { background: var(--terra); }
@@ -83,14 +83,14 @@
 .fff-pillar-body { padding: 1.5rem; }
 .fff-pillar-icon { font-size: 2rem; margin-bottom: .75rem; }
 .fff-pillar-pct {
-  font-family: var(--fh); font-weight: 900; font-size: 2rem;
+  font-family: var(--fh); font-weight:500; font-size: 2rem;
   color: var(--fg); line-height: 1; margin-bottom: .25rem;
 }
 .fff-pillar.edu .fff-pillar-pct { color: var(--terra); }
 .fff-pillar.game .fff-pillar-pct { color: var(--inks); opacity: .5; }
 .fff-pillar h3 {
-  font-family: var(--fh); font-weight: 900; font-size: .72rem;
-  letter-spacing: .1em; text-transform: uppercase;
+  font-family: var(--fb); font-weight:600; font-size: .72rem;
+  letter-spacing:.08em; text-transform: uppercase;
   color: var(--fg); margin-bottom: .5rem;
 }
 .fff-pillar p {
@@ -100,19 +100,19 @@
 
 /* ── Promise banner ── */
 .fff-promise {
-  background: var(--fg); color: var(--cream); padding: 3.5rem 0;
+  background: #14231A; color: var(--cream); padding: 3.5rem 0;
   text-align: center;
 }
 .fff-promise-in {
   max-width: 680px; margin: 0 auto; padding: 0 2rem;
 }
 .fff-promise h2 {
-  font-family: var(--fh); font-weight: 900; font-size: 1.3rem;
-  letter-spacing: .04em; color: var(--cream); margin-bottom: 1rem;
+  font-family: var(--fh); font-weight:500; font-size: 1.3rem;
+  letter-spacing:-.01em; color: var(--cream); margin-bottom: 1rem;
 }
 .fff-promise p {
-  font-family: var(--fs); font-style: italic; font-size: 1rem;
-  line-height: 1.8; color: rgba(245,228,208,.55);
+  font-family: var(--fb); font-size: 1rem;
+  line-height: 1.8; color: rgba(255,255,255,.55);
 }
 
 /* ── How each pillar works ── */
@@ -123,7 +123,7 @@
 .fff-detail-reverse { direction: rtl; }
 .fff-detail-reverse > * { direction: ltr; }
 .fff-detail-text h2 {
-  font-family: var(--fh); font-weight: 900; font-size: 1.2rem;
+  font-family: var(--fh); font-weight:500; font-size: 1.2rem;
   color: var(--fg); margin-bottom: .75rem;
 }
 .fff-detail-text p {
@@ -136,10 +136,10 @@
   padding: 3rem 2rem;
   border-radius: var(--r);
 }
-.fff-detail-visual.trees { background: rgba(30,58,40,.06); }
+.fff-detail-visual.trees { background: rgba(20,35,26,.06); }
 .fff-detail-visual.edu { background: var(--tp); }
 .fff-detail-bignum {
-  font-family: var(--fh); font-weight: 900; font-size: 3.5rem;
+  font-family: var(--fh); font-weight:500; font-size: 3.5rem;
   line-height: 1; margin-bottom: .25rem;
 }
 .fff-detail-visual.trees .fff-detail-bignum { color: var(--fg); }
@@ -155,22 +155,22 @@
 }
 .fff-story {
   background: var(--wh); border-radius: var(--r);
-  border: 1.5px solid rgba(30,58,40,.06);
+  border: 1.5px solid rgba(20,35,26,.06);
   padding: 1.5rem; text-align: center;
 }
 .fff-story-icon { font-size: 2.5rem; margin-bottom: .75rem; }
 .fff-story h3 {
-  font-family: var(--fh); font-weight: 900; font-size: .72rem;
-  letter-spacing: .1em; text-transform: uppercase;
+  font-family: var(--fb); font-weight:600; font-size: .72rem;
+  letter-spacing:.08em; text-transform: uppercase;
   color: var(--fg); margin-bottom: .4rem;
 }
 .fff-story p {
-  font-family: var(--fs); font-style: italic; font-size: .85rem;
+  font-family: var(--fb); font-size: .85rem;
   line-height: 1.6; color: var(--inks);
 }
 .fff-story-coming {
-  font-family: var(--fh); font-weight: 900; font-size: .6rem;
-  letter-spacing: .12em; text-transform: uppercase;
+  font-family: var(--fb); font-weight:600; font-size: .6rem;
+  letter-spacing:.08em; text-transform: uppercase;
   color: var(--terra); margin-top: .75rem;
 }
 
@@ -186,48 +186,27 @@
 </head>
 <body>
 
-<nav>
-  <a href="../index.html" class="nav-logo">The Future Farmer <span>Card Game</span></a>
-  <button class="nav-hamburger" onclick="document.querySelector('.nav-links').classList.toggle('open')">&#9776;</button>
-  <ul class="nav-links">
-    <li><a href="../index.html">Home</a></li>
-    <li><a href="the-game.html">The Game</a></li>
-    <li><a href="for-schools.html">For Schools</a></li>
-    <li class="nav-dropdown">
-      <a>Our Impact</a>
-      <div class="nav-dropdown-menu">
-        <a href="the-grove.html">The Grove</a>
-        <a href="the-forest-wall.html">The Forest Wall</a>
-        <a href="future-farm-fund.html">The Future Farm Fund</a>
-      </div>
-    </li>
-    <li class="nav-dropdown">
-      <a>Community</a>
-      <div class="nav-dropdown-menu">
-        <a href="card-creators.html">Card Creators</a>
-        <a href="expansions.html">Expansions</a>
-        <a href="blog.html">Field Notes</a>
-      </div>
-    </li>
-    <li><a href="about.html">About</a></li>
-    <li><a href="shop.html">Shop</a></li>
-  </ul>
-  <div class="nav-right">
-    <div class="lang-sw">
-      <button class="lb on" onclick="L('en')">EN</button>
-      <button class="lb" onclick="L('pt')">PT</button>
-      <button class="lb" onclick="L('es')">ES</button>
+<header class="tf-header">
+  <nav class="tf-nav" aria-label="Main">
+    <a href="../index.html" class="tf-logo"><svg width="30" height="30" viewBox="0 0 120 120" aria-hidden="true"><g stroke="#1F5C3A" stroke-width="4" opacity=".7"><line x1="30" y1="34" x2="60" y2="26"></line><line x1="60" y1="26" x2="90" y2="36"></line><line x1="60" y1="26" x2="60" y2="54"></line><line x1="60" y1="54" x2="40" y2="76"></line><line x1="60" y1="54" x2="80" y2="78"></line></g><g fill="#1F5C3A"><circle cx="30" cy="34" r="8"></circle><circle cx="90" cy="36" r="8"></circle><circle cx="40" cy="76" r="8"></circle><circle cx="80" cy="78" r="8"></circle></g><circle cx="60" cy="54" r="12" fill="#C6F25A" stroke="#1F5C3A" stroke-width="3"></circle></svg><span>terrafirme</span></a>
+    <button class="tf-burger" type="button" aria-label="Menu" onclick="document.querySelector('.tf-links').classList.toggle('open')">Menu</button>
+    <div class="tf-links">
+      <a href="../index.html#projects">Projects</a>
+      <div class="tf-drop"><a tabindex="0">The Future Farmer</a><div class="tf-drop-menu"><a href="the-game.html">The game</a><a href="for-schools.html">For schools</a><a href="expansions.html">Expansions</a><a href="card-creators.html">Card creators</a><a href="shop.html">Shop</a></div></div>
+      <div class="tf-drop"><a tabindex="0">Field station</a><div class="tf-drop-menu"><a href="the-grove.html">Field station</a><a href="biodiversity-monitoring.html">Biodiversity monitoring</a><a href="the-forest-wall.html">The Forest Wall</a><a href="future-farm-fund.html" aria-current="page">Future Farm Fund</a></div></div>
+      <a href="blog.html">Field notes</a>
+      <a href="about.html">About</a>
+      <a class="tf-cta" href="../index.html#contact">Get in touch</a>
     </div>
-    <a href="shop.html" class="nav-cta">Shop</a>
-  </div>
-</nav>
+  </nav>
+</header>
 
 <!-- PAGE HERO -->
 <div class="page-hero">
+  <div class="breadcrumb"><a href="../index.html">Home</a> &rsaquo; The Future Farm Fund</div>
   <span class="sec-lbl">Where Your Money Goes</span>
   <h1>The Future<br>Farm Fund.</h1>
   <p>Full transparency. Every cent from every game sale is accounted for &mdash; and 30% goes directly to trees, schools, and farming education.</p>
-  <div class="breadcrumb"><a href="../index.html">Home</a> &rsaquo; The Future Farm Fund</div>
 </div>
 
 <!-- REVENUE SPLIT -->
@@ -310,7 +289,7 @@
         <h2>&#127795; Tree Planting &amp; Care</h2>
         <p>10% of every game sale funds native tree planting and long-term land care at The Grove &mdash; a 10-hectare degraded dryland slope in central Portugal being restored one tree at a time.</p>
         <p>This is not a carbon-offset scheme. It is a hands-on restoration project. Funds go towards planting and replanting native seedlings, pruning to encourage healthy growth, removal of invasive species that threaten native ecosystems, fire break maintenance to protect the land, and ongoing monitoring and evaluation to track survival rates and ecological recovery. Every action is documented and published to all backers.</p>
-        <a href="the-grove.html" style="font-family:var(--fh);font-weight:900;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--terra);text-decoration:none">See The Grove &rarr;</a>
+        <a href="the-grove.html" style="font-family:var(--fb);font-weight:600;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--terra);text-decoration:none">See The Grove &rarr;</a>
       </div>
       <div class="fff-detail-visual trees">
         <div class="fff-detail-bignum">10%</div>
@@ -394,46 +373,18 @@
   <a href="shop.html" class="btn btn-o">Support on Kickstarter</a>
 </div>
 
-<footer>
-  <div class="ft-in">
-    <div class="ft-top">
-      <div class="ft-brand">
-        <span class="ft-brand-nm">The Future Farmer <span>Card Game</span></span>
-        <p>A playful card game about resilient farming. Designed in the EU. Shared with the World.</p>
-        <p style="margin-top:.75rem;font-size:.72rem;color:rgba(255,255,255,.15)">&copy; Marcelo Rezende. All rights reserved.</p>
+<footer class="tf-footer">
+  <div class="tf-footer-in">
+    <div class="tf-footer-top">
+      <div class="tf-footer-brand">
+        <a href="../index.html" class="tf-logo" style="color:#fff"><svg width="30" height="30" viewBox="0 0 120 120" aria-hidden="true"><g stroke="#FFFFFF" stroke-width="4" opacity=".7"><line x1="30" y1="34" x2="60" y2="26"></line><line x1="60" y1="26" x2="90" y2="36"></line><line x1="60" y1="26" x2="60" y2="54"></line><line x1="60" y1="54" x2="40" y2="76"></line><line x1="60" y1="54" x2="80" y2="78"></line></g><g fill="#FFFFFF"><circle cx="30" cy="34" r="8"></circle><circle cx="90" cy="36" r="8"></circle><circle cx="40" cy="76" r="8"></circle><circle cx="80" cy="78" r="8"></circle></g><circle cx="60" cy="54" r="12" fill="#C6F25A" stroke="#14231A" stroke-width="3"></circle></svg><span>terrafirme</span></a>
+        <p>Restoring forests by restoring their connections. Home of The Future Farmer card game.</p>
       </div>
-      <div class="ft-col">
-        <h4>The Game</h4>
-        <ul>
-          <li><a href="the-game.html">About the Game</a></li>
-          <li><a href="for-schools.html">For Schools</a></li>
-          <li><a href="expansions.html">Expansions</a></li>
-          <li><a href="shop.html">Shop</a></li>
-        </ul>
-      </div>
-      <div class="ft-col">
-        <h4>Our Impact</h4>
-        <ul>
-          <li><a href="the-grove.html">The Grove</a></li>
-          <li><a href="the-forest-wall.html">The Forest Wall</a></li>
-          <li><a href="future-farm-fund.html">The Future Farm Fund</a></li>
-          <li><a href="card-creators.html">Card Creators</a></li>
-        </ul>
-      </div>
-      <div class="ft-col">
-        <h4>Info</h4>
-        <ul>
-          <li><a href="about.html">About</a></li>
-          <li><a href="blog.html">Field Notes</a></li>
-          <li><a href="#">Privacy Policy</a></li>
-          <li><a href="#">Contact</a></li>
-        </ul>
-      </div>
+      <div><h4>The Future Farmer</h4><ul><li><a href="the-game.html">The game</a></li><li><a href="for-schools.html">For schools</a></li><li><a href="expansions.html">Expansions</a></li><li><a href="card-creators.html">Card creators</a></li><li><a href="shop.html">Shop</a></li></ul></div>
+      <div><h4>Field station</h4><ul><li><a href="the-grove.html">Field station</a></li><li><a href="biodiversity-monitoring.html">Biodiversity monitoring</a></li><li><a href="the-forest-wall.html">The Forest Wall</a></li><li><a href="future-farm-fund.html">Future Farm Fund</a></li></ul></div>
+      <div><h4>TerraFirme</h4><ul><li><a href="../index.html">Home</a></li><li><a href="../index.html#projects">Projects</a></li><li><a href="blog.html">Field notes</a></li><li><a href="about.html">About</a></li><li><a href="../index.html#contact">Contact</a></li><li><a href="https://www.patreon.com/cw/thefuturefarmer">Patreon</a></li></ul></div>
     </div>
-    <div class="ft-bot">
-      <span>The Future Farmer Card Game</span>
-      <span>&#127807; Your purchase supports native tree planting</span>
-    </div>
+    <div class="tf-footer-bot"><span>&copy; 2026 TerraFirme &middot; Viseu, Portugal</span><span>Assess &middot; Monitor &middot; Manage &middot; Replicate &middot; Report</span></div>
   </div>
 </footer>
 

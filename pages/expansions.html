@@ -3,11 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Expansions &mdash; The Future Farmer Card Game</title>
+<title>Expansions | TerraFirme</title>
 <meta name="description" content="New biomes, new challenges, new strategies. Community-driven expansion packs coming soon to The Future Farmer Card Game.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Space+Grotesk:wght@600&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../css/shared.css">
 <style>
 /* ── Expansion pack cards ── */
@@ -15,16 +15,16 @@
 .exp-pack {
   border-radius: 12px; overflow: hidden;
   background: var(--wh); position: relative;
-  border: 1.5px solid rgba(30,58,40,.06);
+  border: 1.5px solid rgba(20,35,26,.06);
   transition: transform .25s, box-shadow .25s;
 }
-.exp-pack:hover { transform: translateY(-5px); box-shadow: 0 16px 48px rgba(30,58,40,.14); }
+.exp-pack:hover { transform: translateY(-5px); box-shadow: 0 16px 48px rgba(20,35,26,.14); }
 .exp-pack-visual {
   height: 200px; display: flex; align-items: center; justify-content: center;
   position: relative; overflow: hidden;
 }
 .exp-pack-visual.biome {
-  background: linear-gradient(135deg, #2d5238 0%, #4a7a52 40%, #c87248 100%);
+  background: linear-gradient(135deg, #16452B 0%, #4a7a52 40%, #C2553A 100%);
 }
 .exp-pack-visual.challenges {
   background: linear-gradient(135deg, #8b4513 0%, #d4763a 50%, #f5c16c 100%);
@@ -42,8 +42,8 @@
 }
 .exp-badge {
   position: absolute; top: 1rem; right: 1rem; z-index: 2;
-  font-family: var(--fh); font-weight: 900; font-size: .55rem;
-  letter-spacing: .14em; text-transform: uppercase;
+  font-family: var(--fb); font-weight:600; font-size: .55rem;
+  letter-spacing:.08em; text-transform: uppercase;
   padding: .35rem .75rem; border-radius: 20px;
   color: var(--wh);
 }
@@ -53,12 +53,12 @@
 
 .exp-pack-body { padding: 1.5rem; }
 .exp-pack-num {
-  font-family: var(--fh); font-weight: 900; font-size: .6rem;
-  letter-spacing: .18em; text-transform: uppercase;
+  font-family: var(--fb); font-weight:600; font-size: .6rem;
+  letter-spacing:.08em; text-transform: uppercase;
   color: var(--inks); opacity: .3; margin-bottom: .3rem;
 }
 .exp-pack-name {
-  font-family: var(--fh); font-weight: 900; font-size: 1.1rem;
+  font-family: var(--fh); font-weight:500; font-size: 1.1rem;
   color: var(--ink); margin-bottom: .5rem;
 }
 .exp-pack-desc {
@@ -72,7 +72,7 @@
   font-family: var(--fc); font-weight: 600; font-size: .62rem;
   letter-spacing: .04em; text-transform: uppercase;
   padding: .25rem .6rem; border-radius: 3px;
-  background: rgba(30,58,40,.06); color: var(--fg);
+  background: rgba(20,35,26,.06); color: var(--fg);
 }
 
 /* ── What's inside an expansion ── */
@@ -83,12 +83,12 @@
 .exp-inside-item {
   text-align: center; padding: 1.5rem 1rem;
   background: var(--wh); border-radius: var(--r);
-  border: 1.5px solid rgba(30,58,40,.06);
+  border: 1.5px solid rgba(20,35,26,.06);
 }
 .exp-inside-icon { font-size: 2rem; margin-bottom: .6rem; }
 .exp-inside-item h3 {
-  font-family: var(--fh); font-weight: 900; font-size: .68rem;
-  letter-spacing: .1em; text-transform: uppercase;
+  font-family: var(--fb); font-weight:600; font-size: .68rem;
+  letter-spacing:.08em; text-transform: uppercase;
   color: var(--fg); margin-bottom: .3rem;
 }
 .exp-inside-item p {
@@ -100,7 +100,7 @@
 .exp-timeline { position: relative; padding-left: 2.5rem; margin-top: 2rem; }
 .exp-timeline::before {
   content: ''; position: absolute; left: 8px; top: 0; bottom: 0;
-  width: 2px; background: linear-gradient(to bottom, var(--fg), var(--terra), rgba(30,58,40,.1));
+  width: 2px; background: linear-gradient(to bottom, var(--fg), var(--terra), rgba(20,35,26,.1));
 }
 .exp-tl-item { position: relative; margin-bottom: 2.5rem; }
 .exp-tl-item:last-child { margin-bottom: 0; }
@@ -111,7 +111,7 @@
   background: var(--fg);
 }
 .exp-tl-item.future .exp-tl-dot {
-  background: var(--wh); box-shadow: 0 0 0 2px rgba(30,58,40,.2);
+  background: var(--wh); box-shadow: 0 0 0 2px rgba(20,35,26,.2);
 }
 .exp-tl-item.active .exp-tl-dot {
   background: var(--terra); box-shadow: 0 0 0 2px var(--terra);
@@ -119,16 +119,16 @@
 }
 @keyframes pulse {
   0%, 100% { box-shadow: 0 0 0 2px var(--terra); }
-  50% { box-shadow: 0 0 0 6px rgba(200,114,72,.2); }
+  50% { box-shadow: 0 0 0 6px rgba(194,85,58,.2); }
 }
 .exp-tl-date {
-  font-family: var(--fh); font-weight: 900; font-size: .62rem;
-  letter-spacing: .14em; text-transform: uppercase;
+  font-family: var(--fb); font-weight:600; font-size: .62rem;
+  letter-spacing:.08em; text-transform: uppercase;
   color: var(--terra); margin-bottom: .25rem;
 }
 .exp-tl-item.future .exp-tl-date { color: var(--inks); opacity: .3; }
 .exp-tl-title {
-  font-family: var(--fh); font-weight: 900; font-size: .92rem;
+  font-family: var(--fh); font-weight:500; font-size: .92rem;
   color: var(--fg); margin-bottom: .3rem;
 }
 .exp-tl-desc {
@@ -138,19 +138,19 @@
 
 /* ── Community-driven banner ── */
 .exp-community {
-  background: var(--fg); color: var(--cream); padding: 3.5rem 0;
+  background: #14231A; color: var(--cream); padding: 3.5rem 0;
   text-align: center;
 }
 .exp-community-in {
   max-width: 680px; margin: 0 auto; padding: 0 2rem;
 }
 .exp-community h2 {
-  font-family: var(--fh); font-weight: 900; font-size: 1.3rem;
-  letter-spacing: .04em; color: var(--cream); margin-bottom: 1rem;
+  font-family: var(--fh); font-weight:500; font-size: 1.3rem;
+  letter-spacing:-.01em; color: var(--cream); margin-bottom: 1rem;
 }
 .exp-community p {
-  font-family: var(--fs); font-style: italic; font-size: 1rem;
-  line-height: 1.8; color: rgba(245,228,208,.55); margin-bottom: 1.5rem;
+  font-family: var(--fb); font-size: 1rem;
+  line-height: 1.8; color: rgba(255,255,255,.55); margin-bottom: 1.5rem;
 }
 .exp-community .btn { margin: 0 .35rem; }
 
@@ -161,24 +161,24 @@
 }
 .exp-vote-card {
   background: var(--wh); border-radius: var(--r); padding: 1.5rem;
-  border: 1.5px solid rgba(30,58,40,.06); text-align: center;
+  border: 1.5px solid rgba(20,35,26,.06); text-align: center;
   transition: border-color .2s;
 }
 .exp-vote-card:hover { border-color: var(--terra); }
 .exp-vote-icon { font-size: 2.5rem; margin-bottom: .75rem; }
 .exp-vote-card h3 {
-  font-family: var(--fh); font-weight: 900; font-size: .72rem;
-  letter-spacing: .1em; text-transform: uppercase;
+  font-family: var(--fb); font-weight:600; font-size: .72rem;
+  letter-spacing:.08em; text-transform: uppercase;
   color: var(--fg); margin-bottom: .4rem;
 }
 .exp-vote-card p {
-  font-family: var(--fs); font-style: italic; font-size: .85rem;
+  font-family: var(--fb); font-size: .85rem;
   line-height: 1.6; color: var(--inks);
 }
 .exp-vote-bar-wrap { margin-top: 1.25rem; }
 .exp-vote-bar-bg {
   width: 100%; height: 8px; border-radius: 4px;
-  background: rgba(30,58,40,.08); overflow: hidden;
+  background: rgba(20,35,26,.08); overflow: hidden;
 }
 .exp-vote-bar-fill {
   height: 100%; border-radius: 4px;
@@ -186,14 +186,14 @@
 }
 .exp-vote-pct {
   display: inline-block; margin-top: .5rem;
-  font-family: var(--fh); font-weight: 900; font-size: 1.1rem;
+  font-family: var(--fh); font-weight:500; font-size: 1.1rem;
   color: var(--fg);
   filter: blur(5px); user-select: none; pointer-events: none;
 }
 .exp-vote-lock {
   margin-top: .75rem;
-  font-family: var(--fh); font-weight: 700; font-size: .6rem;
-  letter-spacing: .1em; text-transform: uppercase;
+  font-family: var(--fb); font-weight: 700; font-size: .6rem;
+  letter-spacing:.08em; text-transform: uppercase;
   color: var(--terra);
 }
 .exp-vote-lock a { color: var(--terra); text-decoration: underline; }
@@ -204,14 +204,14 @@
 }
 .exp-notify input {
   flex: 1; font-family: var(--fb); font-size: .85rem;
-  padding: .7rem 1rem; border: 1.5px solid rgba(30,58,40,.15);
+  padding: .7rem 1rem; border: 1.5px solid rgba(20,35,26,.15);
   border-radius: var(--r); background: var(--wh); outline: none;
   transition: border-color .2s;
 }
 .exp-notify input:focus { border-color: var(--fg); }
 .exp-notify button {
-  font-family: var(--fh); font-weight: 900; font-size: .68rem;
-  letter-spacing: .1em; text-transform: uppercase;
+  font-family: var(--fb); font-weight:600; font-size: .68rem;
+  letter-spacing:.08em; text-transform: uppercase;
   padding: .7rem 1.5rem; background: var(--terra); color: var(--wh);
   border: none; border-radius: var(--r); cursor: pointer;
   transition: background .2s; white-space: nowrap;
@@ -232,48 +232,27 @@
 </head>
 <body>
 
-<nav>
-  <a href="../index.html" class="nav-logo">The Future Farmer <span>Card Game</span></a>
-  <button class="nav-hamburger" onclick="document.querySelector('.nav-links').classList.toggle('open')">&#9776;</button>
-  <ul class="nav-links">
-    <li><a href="../index.html">Home</a></li>
-    <li><a href="the-game.html">The Game</a></li>
-    <li><a href="for-schools.html">For Schools</a></li>
-    <li class="nav-dropdown">
-      <a>Our Impact</a>
-      <div class="nav-dropdown-menu">
-        <a href="the-grove.html">The Grove</a>
-        <a href="the-forest-wall.html">The Forest Wall</a>
-        <a href="future-farm-fund.html">The Future Farm Fund</a>
-      </div>
-    </li>
-    <li class="nav-dropdown">
-      <a>Community</a>
-      <div class="nav-dropdown-menu">
-        <a href="card-creators.html">Card Creators</a>
-        <a href="expansions.html">Expansions</a>
-        <a href="blog.html">Field Notes</a>
-      </div>
-    </li>
-    <li><a href="about.html">About</a></li>
-    <li><a href="shop.html">Shop</a></li>
-  </ul>
-  <div class="nav-right">
-    <div class="lang-sw">
-      <button class="lb on" onclick="L('en')">EN</button>
-      <button class="lb" onclick="L('pt')">PT</button>
-      <button class="lb" onclick="L('es')">ES</button>
+<header class="tf-header">
+  <nav class="tf-nav" aria-label="Main">
+    <a href="../index.html" class="tf-logo"><svg width="30" height="30" viewBox="0 0 120 120" aria-hidden="true"><g stroke="#1F5C3A" stroke-width="4" opacity=".7"><line x1="30" y1="34" x2="60" y2="26"></line><line x1="60" y1="26" x2="90" y2="36"></line><line x1="60" y1="26" x2="60" y2="54"></line><line x1="60" y1="54" x2="40" y2="76"></line><line x1="60" y1="54" x2="80" y2="78"></line></g><g fill="#1F5C3A"><circle cx="30" cy="34" r="8"></circle><circle cx="90" cy="36" r="8"></circle><circle cx="40" cy="76" r="8"></circle><circle cx="80" cy="78" r="8"></circle></g><circle cx="60" cy="54" r="12" fill="#C6F25A" stroke="#1F5C3A" stroke-width="3"></circle></svg><span>terrafirme</span></a>
+    <button class="tf-burger" type="button" aria-label="Menu" onclick="document.querySelector('.tf-links').classList.toggle('open')">Menu</button>
+    <div class="tf-links">
+      <a href="../index.html#projects">Projects</a>
+      <div class="tf-drop"><a tabindex="0">The Future Farmer</a><div class="tf-drop-menu"><a href="the-game.html">The game</a><a href="for-schools.html">For schools</a><a href="expansions.html" aria-current="page">Expansions</a><a href="card-creators.html">Card creators</a><a href="shop.html">Shop</a></div></div>
+      <div class="tf-drop"><a tabindex="0">Field station</a><div class="tf-drop-menu"><a href="the-grove.html">Field station</a><a href="biodiversity-monitoring.html">Biodiversity monitoring</a><a href="the-forest-wall.html">The Forest Wall</a><a href="future-farm-fund.html">Future Farm Fund</a></div></div>
+      <a href="blog.html">Field notes</a>
+      <a href="about.html">About</a>
+      <a class="tf-cta" href="../index.html#contact">Get in touch</a>
     </div>
-    <a href="shop.html" class="nav-cta">Shop</a>
-  </div>
-</nav>
+  </nav>
+</header>
 
 <!-- PAGE HERO -->
 <div class="page-hero">
+  <div class="breadcrumb"><a href="../index.html">Home</a> &rsaquo; Expansions</div>
   <span class="sec-lbl">Expansions</span>
   <h1>The Game<br>Keeps Growing.</h1>
   <p>New biomes. New challenges. New strategies. Every expansion is community-funded, community-driven, and reviewed by the forester for scientific accuracy.</p>
-  <div class="breadcrumb"><a href="../index.html">Home</a> &rsaquo; Expansions</div>
 </div>
 
 <!-- EXPANSION PACKS -->
@@ -464,7 +443,7 @@
       </div>
     </div>
     <div style="margin-top:1.75rem;display:flex;align-items:center;justify-content:center;gap:1rem;flex-wrap:wrap;padding:.85rem 1.5rem;background:var(--fg);border-radius:var(--r)">
-      <span style="font-family:var(--fh);font-weight:900;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:rgba(245,228,208,.55)">&#128274; Full results exclusive to backers</span>
+      <span style="font-family:var(--fb);font-weight:600;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.55)">&#128274; Full results exclusive to backers</span>
       <a href="shop.html" class="btn btn-o" style="font-size:.65rem;padding:.5rem 1.4rem;margin:0">Support on Kickstarter to Vote</a>
     </div>
   </div>
@@ -490,46 +469,18 @@
   <a href="shop.html" class="btn btn-o">Support on Kickstarter</a>
 </div>
 
-<footer>
-  <div class="ft-in">
-    <div class="ft-top">
-      <div class="ft-brand">
-        <span class="ft-brand-nm">The Future Farmer <span>Card Game</span></span>
-        <p>A playful card game about resilient farming. Designed in the EU. Shared with the World.</p>
-        <p style="margin-top:.75rem;font-size:.72rem;color:rgba(255,255,255,.15)">&copy; Marcelo Rezende. All rights reserved.</p>
+<footer class="tf-footer">
+  <div class="tf-footer-in">
+    <div class="tf-footer-top">
+      <div class="tf-footer-brand">
+        <a href="../index.html" class="tf-logo" style="color:#fff"><svg width="30" height="30" viewBox="0 0 120 120" aria-hidden="true"><g stroke="#FFFFFF" stroke-width="4" opacity=".7"><line x1="30" y1="34" x2="60" y2="26"></line><line x1="60" y1="26" x2="90" y2="36"></line><line x1="60" y1="26" x2="60" y2="54"></line><line x1="60" y1="54" x2="40" y2="76"></line><line x1="60" y1="54" x2="80" y2="78"></line></g><g fill="#FFFFFF"><circle cx="30" cy="34" r="8"></circle><circle cx="90" cy="36" r="8"></circle><circle cx="40" cy="76" r="8"></circle><circle cx="80" cy="78" r="8"></circle></g><circle cx="60" cy="54" r="12" fill="#C6F25A" stroke="#14231A" stroke-width="3"></circle></svg><span>terrafirme</span></a>
+        <p>Restoring forests by restoring their connections. Home of The Future Farmer card game.</p>
       </div>
-      <div class="ft-col">
-        <h4>The Game</h4>
-        <ul>
-          <li><a href="the-game.html">About the Game</a></li>
-          <li><a href="for-schools.html">For Schools</a></li>
-          <li><a href="expansions.html">Expansions</a></li>
-          <li><a href="shop.html">Shop</a></li>
-        </ul>
-      </div>
-      <div class="ft-col">
-        <h4>Our Impact</h4>
-        <ul>
-          <li><a href="the-grove.html">The Grove</a></li>
-          <li><a href="the-forest-wall.html">The Forest Wall</a></li>
-          <li><a href="future-farm-fund.html">The Future Farm Fund</a></li>
-          <li><a href="card-creators.html">Card Creators</a></li>
-        </ul>
-      </div>
-      <div class="ft-col">
-        <h4>Info</h4>
-        <ul>
-          <li><a href="about.html">About</a></li>
-          <li><a href="blog.html">Field Notes</a></li>
-          <li><a href="#">Privacy Policy</a></li>
-          <li><a href="#">Contact</a></li>
-        </ul>
-      </div>
+      <div><h4>The Future Farmer</h4><ul><li><a href="the-game.html">The game</a></li><li><a href="for-schools.html">For schools</a></li><li><a href="expansions.html">Expansions</a></li><li><a href="card-creators.html">Card creators</a></li><li><a href="shop.html">Shop</a></li></ul></div>
+      <div><h4>Field station</h4><ul><li><a href="the-grove.html">Field station</a></li><li><a href="biodiversity-monitoring.html">Biodiversity monitoring</a></li><li><a href="the-forest-wall.html">The Forest Wall</a></li><li><a href="future-farm-fund.html">Future Farm Fund</a></li></ul></div>
+      <div><h4>TerraFirme</h4><ul><li><a href="../index.html">Home</a></li><li><a href="../index.html#projects">Projects</a></li><li><a href="blog.html">Field notes</a></li><li><a href="about.html">About</a></li><li><a href="../index.html#contact">Contact</a></li><li><a href="https://www.patreon.com/cw/thefuturefarmer">Patreon</a></li></ul></div>
     </div>
-    <div class="ft-bot">
-      <span>The Future Farmer Card Game</span>
-      <span>&#127807; Your purchase supports native tree planting</span>
-    </div>
+    <div class="tf-footer-bot"><span>&copy; 2026 TerraFirme &middot; Viseu, Portugal</span><span>Assess &middot; Monitor &middot; Manage &middot; Replicate &middot; Report</span></div>
   </div>
 </footer>
 
