@@ -3,11 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>The Grove &mdash; The Future Farmer Card Game</title>
+<title>The field station | TerraFirme</title>
 <meta name="description" content="The Grove &mdash; a 10-hectare degraded dryland slope being restored one tree at a time. Every game sold plants a tree.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Space+Grotesk:wght@600&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../css/shared.css">
 <style>
 /* Grove-specific styles */
@@ -31,7 +31,7 @@
 .grove-hero-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(to top, rgba(30,58,40,.85) 0%, rgba(30,58,40,.3) 50%, transparent 100%);
+  background: linear-gradient(to top, rgba(20,35,26,.85) 0%, rgba(20,35,26,.3) 50%, transparent 100%);
   z-index: 1;
 }
 .grove-hero-content {
@@ -52,7 +52,6 @@
 }
 .grove-hero-content p {
   font-family: var(--fs);
-  font-style: italic;
   font-size: clamp(1.05rem, 2vw, 1.3rem);
   color: rgba(255,255,255,.85);
   line-height: 1.6;
@@ -93,7 +92,7 @@
 .grove-stat-num {
   font-family: var(--fh);
   font-size: clamp(2rem, 4vw, 3rem);
-  font-weight: 900;
+  font-weight:500;
   color: var(--fg);
   display: block;
   line-height: 1;
@@ -121,7 +120,7 @@
 
 /* Drone video embed */
 .grove-video {
-  background: var(--fg);
+  background: #14231A;
   padding: 3rem 5%;
 }
 .grove-video-wrap {
@@ -144,10 +143,9 @@
 .grove-video-cap {
   max-width: var(--max);
   margin: 1.2rem auto 0;
-  font-family: var(--fs);
-  font-style: italic;
+  font-family: var(--fb);
   font-size: 0.9rem;
-  color: rgba(245,228,208,.6);
+  color: rgba(255,255,255,.6);
   text-align: center;
 }
 
@@ -181,7 +179,7 @@
   left: 0;
   right: 0;
   padding: 2rem 1rem 0.8rem;
-  background: linear-gradient(to top, rgba(30,58,40,.85) 0%, transparent 100%);
+  background: linear-gradient(to top, rgba(20,35,26,.85) 0%, transparent 100%);
   font-family: var(--fc);
   font-size: 0.75rem;
   letter-spacing: 0.04em;
@@ -211,7 +209,7 @@
 
 /* Photo gallery masonry */
 .grove-pg {
-  background: var(--fg);
+  background: #14231A;
   padding: 3.5rem 5%;
 }
 .grove-pg-hd {
@@ -225,10 +223,9 @@
   margin-bottom: .4rem;
 }
 .grove-pg-hd p {
-  font-family: var(--fs);
-  font-style: italic;
+  font-family: var(--fb);
   font-size: .92rem;
-  color: rgba(245,228,208,.55);
+  color: rgba(255,255,255,.55);
 }
 .grove-pg-grid {
   columns: 4;
@@ -256,7 +253,7 @@
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(to top, rgba(30,58,40,.5) 0%, transparent 40%);
+  background: linear-gradient(to top, rgba(20,35,26,.5) 0%, transparent 40%);
   opacity: 0;
   transition: opacity .3s;
   pointer-events: none;
@@ -288,10 +285,9 @@
   object-fit: contain;
 }
 .grove-lb-cap {
-  font-family: var(--fs);
-  font-style: italic;
+  font-family: var(--fb);
   font-size: .88rem;
-  color: rgba(245,228,208,.7);
+  color: rgba(255,255,255,.7);
   margin-top: 1rem;
   text-align: center;
 }
@@ -354,14 +350,14 @@
 }
 .inat-stat {
   flex: 1; min-width: 140px; background: var(--wh);
-  border: 1.5px solid rgba(30,58,40,.08); border-radius: var(--r);
+  border: 1.5px solid rgba(20,35,26,.08); border-radius: var(--r);
   padding: 1.5rem; text-align: center;
 }
 .inat-stat-num {
-  font-family: var(--fh); font-weight: 900; font-size: 2rem;
+  font-family: var(--fh); font-weight:500; font-size: 2rem;
   color: var(--fg); line-height: 1; margin-bottom: .35rem;
 }
-.inat-stat-num.loading { color: rgba(30,58,40,.15); }
+.inat-stat-num.loading { color: rgba(20,35,26,.15); }
 .inat-stat-label {
   font-family: var(--fb); font-weight: 600; font-size: .72rem;
   letter-spacing: .1em; text-transform: uppercase; color: var(--inks); opacity: .5;
@@ -372,17 +368,17 @@
   flex-wrap: wrap; gap: 1rem; margin-bottom: 1.25rem;
 }
 .inat-gallery-hd h3 {
-  font-family: var(--fh); font-weight: 900; font-size: .85rem;
-  letter-spacing: .08em; text-transform: uppercase; color: var(--fg);
+  font-family: var(--fb); font-weight:600; font-size: .85rem;
+  letter-spacing:.08em; text-transform: uppercase; color: var(--fg);
 }
 .inat-filters {
   display: flex; gap: 4px;
 }
 .inat-filter {
-  font-family: var(--fh); font-weight: 700; font-size: .62rem;
-  letter-spacing: .08em; text-transform: uppercase;
+  font-family: var(--fb); font-weight: 700; font-size: .62rem;
+  letter-spacing:.08em; text-transform: uppercase;
   padding: .4rem .9rem; border-radius: 20px; cursor: pointer;
-  border: 1.5px solid rgba(30,58,40,.15); background: transparent;
+  border: 1.5px solid rgba(20,35,26,.15); background: transparent;
   color: var(--inks); transition: all .2s;
 }
 .inat-filter:hover { border-color: var(--fg); color: var(--fg); }
@@ -393,18 +389,18 @@
 }
 .inat-card {
   background: var(--wh); border-radius: var(--r); overflow: hidden;
-  border: 1.5px solid rgba(30,58,40,.06);
+  border: 1.5px solid rgba(20,35,26,.06);
   transition: transform .2s, box-shadow .2s; cursor: pointer;
   text-decoration: none; display: block;
 }
-.inat-card:hover { transform: translateY(-3px); box-shadow: 0 8px 24px rgba(30,58,40,.1); }
+.inat-card:hover { transform: translateY(-3px); box-shadow: 0 8px 24px rgba(20,35,26,.1); }
 .inat-card-img {
   width: 100%; aspect-ratio: 1; object-fit: cover; display: block;
   background: var(--parch);
 }
 .inat-card-body { padding: .75rem .85rem; }
 .inat-card-latin {
-  font-family: var(--fs); font-style: italic; font-size: .82rem;
+  font-family: var(--fb); font-size: .82rem;
   color: var(--fg); line-height: 1.3; margin-bottom: .2rem;
   white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
 }
@@ -415,8 +411,8 @@
 }
 .inat-card-badge {
   display: inline-block; margin-top: .4rem;
-  font-family: var(--fh); font-weight: 900; font-size: .55rem;
-  letter-spacing: .08em; text-transform: uppercase;
+  font-family: var(--fb); font-weight:600; font-size: .55rem;
+  letter-spacing:.08em; text-transform: uppercase;
   padding: .2rem .5rem; border-radius: 3px;
   background: var(--terra); color: var(--wh);
 }
@@ -424,8 +420,8 @@
 /* Recent sightings feed */
 .inat-feed { margin-top: 3rem; }
 .inat-feed h3 {
-  font-family: var(--fh); font-weight: 900; font-size: .85rem;
-  letter-spacing: .08em; text-transform: uppercase; color: var(--fg);
+  font-family: var(--fb); font-weight:600; font-size: .85rem;
+  letter-spacing:.08em; text-transform: uppercase; color: var(--fg);
   margin-bottom: 1.25rem;
 }
 .inat-feed-list {
@@ -434,17 +430,17 @@
 .inat-feed-item {
   display: flex; align-items: center; gap: .85rem;
   background: var(--wh); border-radius: var(--r); padding: .75rem;
-  border: 1.5px solid rgba(30,58,40,.06); text-decoration: none;
+  border: 1.5px solid rgba(20,35,26,.06); text-decoration: none;
   transition: border-color .2s;
 }
-.inat-feed-item:hover { border-color: rgba(30,58,40,.18); }
+.inat-feed-item:hover { border-color: rgba(20,35,26,.18); }
 .inat-feed-thumb {
   width: 52px; height: 52px; border-radius: 50%; object-fit: cover;
   flex-shrink: 0; background: var(--parch);
 }
 .inat-feed-info {}
 .inat-feed-species {
-  font-family: var(--fs); font-style: italic; font-size: .82rem;
+  font-family: var(--fb); font-size: .82rem;
   color: var(--fg); line-height: 1.3;
 }
 .inat-feed-date {
@@ -456,17 +452,17 @@
 .inat-cta-row {
   display: flex; align-items: center; justify-content: center;
   gap: 1.5rem; margin-top: 2.5rem; flex-wrap: wrap;
-  padding-top: 2rem; border-top: 1px solid rgba(30,58,40,.08);
+  padding-top: 2rem; border-top: 1px solid rgba(20,35,26,.08);
 }
 .inat-cta-text {
-  font-family: var(--fs); font-style: italic; font-size: .88rem;
+  font-family: var(--fb); font-size: .88rem;
   color: var(--inks); line-height: 1.6; text-align: center; max-width: 420px;
 }
 .inat-cta-btns { display: flex; gap: .75rem; flex-wrap: wrap; justify-content: center; }
 
 .inat-loading {
   text-align: center; padding: 3rem 0;
-  font-family: var(--fs); font-style: italic; color: var(--inks); opacity: .4;
+  font-family: var(--fs); color: var(--inks); opacity: .4;
 }
 .inat-error {
   text-align: center; padding: 2rem;
@@ -483,8 +479,8 @@
 /* Species timeline */
 .inat-timeline { margin: 2.5rem 0 3rem; }
 .inat-timeline h3 {
-  font-family: var(--fh); font-weight: 900; font-size: .85rem;
-  letter-spacing: .08em; text-transform: uppercase; color: var(--fg);
+  font-family: var(--fb); font-weight:600; font-size: .85rem;
+  letter-spacing:.08em; text-transform: uppercase; color: var(--fg);
   margin-bottom: 1.25rem;
 }
 .timeline-chart { display: flex; flex-direction: column; gap: .75rem; }
@@ -493,22 +489,22 @@
   align-items: center;
 }
 .timeline-year-label {
-  font-family: var(--fh); font-weight: 700; font-size: .82rem;
+  font-family: var(--fh); font-weight:500; font-size: .82rem;
   color: var(--fg); text-align: right;
 }
 .timeline-bar-track {
-  height: 28px; background: rgba(30,58,40,.04); border-radius: 6px;
+  height: 28px; background: rgba(20,35,26,.04); border-radius: 6px;
   overflow: hidden; display: flex; position: relative;
 }
 .timeline-bar-seg {
   height: 100%; transition: width .6s ease;
   display: flex; align-items: center; justify-content: center;
-  font-family: var(--fh); font-size: .58rem; font-weight: 700;
-  color: rgba(255,255,255,.9); letter-spacing: .03em;
+  font-family: var(--fh); font-size: .58rem; font-weight:500;
+  color: rgba(255,255,255,.9); letter-spacing:-.01em;
   min-width: 0; overflow: hidden; white-space: nowrap;
 }
 .timeline-year-total {
-  font-family: var(--fh); font-weight: 900; font-size: .85rem;
+  font-family: var(--fh); font-weight:500; font-size: .85rem;
   color: var(--fg);
 }
 .timeline-legend {
@@ -524,20 +520,20 @@
 }
 .timeline-loading {
   text-align: center; padding: 2rem 0;
-  font-family: var(--fs); font-style: italic; color: var(--inks); opacity: .4;
+  font-family: var(--fs); color: var(--inks); opacity: .4;
 }
 
 /* Ecosystem food web */
 .food-web { margin-top: 3rem; }
 .food-web h3 {
-  font-family: var(--fh); font-weight: 900; font-size: .85rem;
-  letter-spacing: .08em; text-transform: uppercase; color: var(--fg);
+  font-family: var(--fb); font-weight:600; font-size: .85rem;
+  letter-spacing:.08em; text-transform: uppercase; color: var(--fg);
   margin-bottom: .5rem;
 }
 .food-web-frame {
   border-radius: var(--r); overflow: hidden;
   box-shadow: 0 8px 40px rgba(0,0,0,.12);
-  border: 1.5px solid rgba(30,58,40,.08);
+  border: 1.5px solid rgba(20,35,26,.08);
   height: 80vh;
   min-height: 600px;
   max-height: 900px;
@@ -553,41 +549,20 @@
 </head>
 <body>
 
-<nav>
-  <a href="../index.html" class="nav-logo">The Future Farmer <span>Card Game</span></a>
-  <button class="nav-hamburger" onclick="document.querySelector('.nav-links').classList.toggle('open')">&#9776;</button>
-  <ul class="nav-links">
-    <li><a href="../index.html">Home</a></li>
-    <li><a href="the-game.html">The Game</a></li>
-    <li><a href="for-schools.html">For Schools</a></li>
-    <li class="nav-dropdown">
-      <a>Our Impact</a>
-      <div class="nav-dropdown-menu">
-        <a href="the-grove.html">The Grove</a>
-        <a href="the-forest-wall.html">The Forest Wall</a>
-        <a href="future-farm-fund.html">The Future Farm Fund</a>
-      </div>
-    </li>
-    <li class="nav-dropdown">
-      <a>Community</a>
-      <div class="nav-dropdown-menu">
-        <a href="card-creators.html">Card Creators</a>
-        <a href="expansions.html">Expansions</a>
-        <a href="blog.html">Field Notes</a>
-      </div>
-    </li>
-    <li><a href="about.html">About</a></li>
-    <li><a href="shop.html">Shop</a></li>
-  </ul>
-  <div class="nav-right">
-    <div class="lang-sw">
-      <button class="lb on" onclick="L('en')">EN</button>
-      <button class="lb" onclick="L('pt')">PT</button>
-      <button class="lb" onclick="L('es')">ES</button>
+<header class="tf-header">
+  <nav class="tf-nav" aria-label="Main">
+    <a href="../index.html" class="tf-logo"><svg width="30" height="30" viewBox="0 0 120 120" aria-hidden="true"><g stroke="#1F5C3A" stroke-width="4" opacity=".7"><line x1="30" y1="34" x2="60" y2="26"></line><line x1="60" y1="26" x2="90" y2="36"></line><line x1="60" y1="26" x2="60" y2="54"></line><line x1="60" y1="54" x2="40" y2="76"></line><line x1="60" y1="54" x2="80" y2="78"></line></g><g fill="#1F5C3A"><circle cx="30" cy="34" r="8"></circle><circle cx="90" cy="36" r="8"></circle><circle cx="40" cy="76" r="8"></circle><circle cx="80" cy="78" r="8"></circle></g><circle cx="60" cy="54" r="12" fill="#C6F25A" stroke="#1F5C3A" stroke-width="3"></circle></svg><span>terrafirme</span></a>
+    <button class="tf-burger" type="button" aria-label="Menu" onclick="document.querySelector('.tf-links').classList.toggle('open')">Menu</button>
+    <div class="tf-links">
+      <a href="../index.html#projects">Projects</a>
+      <div class="tf-drop"><a tabindex="0">The Future Farmer</a><div class="tf-drop-menu"><a href="the-game.html">The game</a><a href="for-schools.html">For schools</a><a href="expansions.html">Expansions</a><a href="card-creators.html">Card creators</a><a href="shop.html">Shop</a></div></div>
+      <div class="tf-drop"><a tabindex="0">Field station</a><div class="tf-drop-menu"><a href="the-grove.html" aria-current="page">Field station</a><a href="biodiversity-monitoring.html">Biodiversity monitoring</a><a href="the-forest-wall.html">The Forest Wall</a><a href="future-farm-fund.html">Future Farm Fund</a></div></div>
+      <a href="blog.html">Field notes</a>
+      <a href="about.html">About</a>
+      <a class="tf-cta" href="../index.html#contact">Get in touch</a>
     </div>
-    <a href="shop.html" class="nav-cta">Shop</a>
-  </div>
-</nav>
+  </nav>
+</header>
 
 <!-- HERO: Drone aerial photo -->
 <div class="grove-hero">
@@ -779,7 +754,7 @@
     <!-- Ecosystem food web -->
     <div class="food-web">
       <h3>The Grove &mdash; Ecosystem Web</h3>
-      <p style="font-family:var(--fs);font-style:italic;font-size:.9rem;color:var(--inks);margin-bottom:1rem;max-width:680px">210 species. Hundreds of feeding relationships. Click on any node to explore how life connects on this hillside.</p>
+      <p style="font-family:var(--fb);font-size:.9rem;color:var(--inks);margin-bottom:1rem;max-width:680px">210 species. Hundreds of feeding relationships. Click on any node to explore how life connects on this hillside.</p>
       <div class="food-web-frame">
         <iframe src="food-web.html" title="The Grove — Ecosystem Web" loading="lazy"></iframe>
       </div>
@@ -1022,49 +997,18 @@
   <a href="shop.html" class="btn btn-o">Support on Kickstarter</a>
 </div>
 
-<footer>
-  <div class="ft-in">
-    <div class="ft-top">
-      <div class="ft-brand" style="display:flex;gap:1.2rem;align-items:flex-start">
-        <img src="../img/card-back.jpg" alt="" style="width:48px;border-radius:4px;opacity:.6;flex-shrink:0;margin-top:.15rem">
-        <div>
-        <span class="ft-brand-nm">The Future Farmer <span>Card Game</span></span>
-        <p>A playful card game about resilient farming. Designed in the EU. Shared with the World.</p>
-        <p style="margin-top:.75rem;font-size:.72rem;color:rgba(255,255,255,.15)">&copy; Marcelo Rezende. All rights reserved.</p>
-        </div>
+<footer class="tf-footer">
+  <div class="tf-footer-in">
+    <div class="tf-footer-top">
+      <div class="tf-footer-brand">
+        <a href="../index.html" class="tf-logo" style="color:#fff"><svg width="30" height="30" viewBox="0 0 120 120" aria-hidden="true"><g stroke="#FFFFFF" stroke-width="4" opacity=".7"><line x1="30" y1="34" x2="60" y2="26"></line><line x1="60" y1="26" x2="90" y2="36"></line><line x1="60" y1="26" x2="60" y2="54"></line><line x1="60" y1="54" x2="40" y2="76"></line><line x1="60" y1="54" x2="80" y2="78"></line></g><g fill="#FFFFFF"><circle cx="30" cy="34" r="8"></circle><circle cx="90" cy="36" r="8"></circle><circle cx="40" cy="76" r="8"></circle><circle cx="80" cy="78" r="8"></circle></g><circle cx="60" cy="54" r="12" fill="#C6F25A" stroke="#14231A" stroke-width="3"></circle></svg><span>terrafirme</span></a>
+        <p>Restoring forests by restoring their connections. Home of The Future Farmer card game.</p>
       </div>
-      <div class="ft-col">
-        <h4>The Game</h4>
-        <ul>
-          <li><a href="the-game.html">About the Game</a></li>
-          <li><a href="for-schools.html">For Schools</a></li>
-          <li><a href="expansions.html">Expansions</a></li>
-          <li><a href="shop.html">Shop</a></li>
-        </ul>
-      </div>
-      <div class="ft-col">
-        <h4>Our Impact</h4>
-        <ul>
-          <li><a href="the-grove.html">The Grove</a></li>
-          <li><a href="the-forest-wall.html">The Forest Wall</a></li>
-          <li><a href="future-farm-fund.html">The Future Farm Fund</a></li>
-          <li><a href="card-creators.html">Card Creators</a></li>
-        </ul>
-      </div>
-      <div class="ft-col">
-        <h4>Info</h4>
-        <ul>
-          <li><a href="about.html">About</a></li>
-          <li><a href="blog.html">Field Notes</a></li>
-          <li><a href="#">Privacy Policy</a></li>
-          <li><a href="#">Contact</a></li>
-        </ul>
-      </div>
+      <div><h4>The Future Farmer</h4><ul><li><a href="the-game.html">The game</a></li><li><a href="for-schools.html">For schools</a></li><li><a href="expansions.html">Expansions</a></li><li><a href="card-creators.html">Card creators</a></li><li><a href="shop.html">Shop</a></li></ul></div>
+      <div><h4>Field station</h4><ul><li><a href="the-grove.html">Field station</a></li><li><a href="biodiversity-monitoring.html">Biodiversity monitoring</a></li><li><a href="the-forest-wall.html">The Forest Wall</a></li><li><a href="future-farm-fund.html">Future Farm Fund</a></li></ul></div>
+      <div><h4>TerraFirme</h4><ul><li><a href="../index.html">Home</a></li><li><a href="../index.html#projects">Projects</a></li><li><a href="blog.html">Field notes</a></li><li><a href="about.html">About</a></li><li><a href="../index.html#contact">Contact</a></li><li><a href="https://www.patreon.com/cw/thefuturefarmer">Patreon</a></li></ul></div>
     </div>
-    <div class="ft-bot">
-      <span>The Future Farmer Card Game</span>
-      <span>&#127807; Your purchase supports native tree planting</span>
-    </div>
+    <div class="tf-footer-bot"><span>&copy; 2026 TerraFirme &middot; Viseu, Portugal</span><span>Assess &middot; Monitor &middot; Manage &middot; Replicate &middot; Report</span></div>
   </div>
 </footer>
 

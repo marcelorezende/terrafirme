@@ -3,20 +3,23 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>The Grove — Ecosystem Web</title>
+<title>Field station ecosystem web | TerraFirme</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Source+Serif+4:opsz,wght@8..60,500&amp;display=swap" rel="stylesheet">
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
-  body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: #0a1628; color: #e0e8f0; overflow: hidden; }
+  body { font-family: Inter, system-ui, -apple-system, sans-serif; background: #0F1B14; color: #E8EEE9; overflow: hidden; }
   #container { width: 100vw; height: 100vh; position: relative; }
   svg { width: 100%; height: 100%; }
   .link { stroke-opacity: 0.18; fill: none; }
   .link.highlighted { stroke-opacity: 0.75; stroke-width: 2.5px !important; }
   .link.dimmed { stroke-opacity: 0.02; }
-  .node circle { stroke: #0e1e36; stroke-width: 1.5px; cursor: pointer; }
+  .node circle { stroke: #14231A; stroke-width: 1.5px; cursor: pointer; }
   .node circle:hover { stroke: #fff; stroke-width: 2px; }
   .node.dimmed circle { opacity: 0.1; }
   .node.highlighted circle { stroke: #fff; stroke-width: 2.5px; }
-  .node-label { font-size: 9px; fill: #b8c8d8; pointer-events: none; opacity: 0; transition: opacity 0.15s; }
+  .node-label { font-size: 9px; fill: #C9D4CC; pointer-events: none; opacity: 0; transition: opacity 0.15s; }
   .node.highlighted .node-label, .node:hover .node-label { opacity: 1; }
   .show-labels .node-label { opacity: 0.6; font-size: 7.5px; }
   .show-labels .node.highlighted .node-label { opacity: 1; font-size: 10px; }
@@ -24,15 +27,15 @@
   #header {
     position: absolute; top: 0; left: 0; right: 0;
     padding: 16px 24px;
-    background: linear-gradient(180deg, rgba(10,22,40,0.95) 0%, rgba(10,22,40,0) 100%);
+    background: linear-gradient(180deg, rgba(20,35,26,0.95) 0%, rgba(20,35,26,0) 100%);
     pointer-events: none; z-index: 10;
   }
-  #header h1 { font-size: 20px; font-weight: 600; color: #e8f0e8; letter-spacing: 0.5px; }
-  #header p { font-size: 12px; color: #8a9ab0; margin-top: 2px; }
+  #header h1 { font-size: 20px; font-family: 'Source Serif 4', Georgia, serif; font-weight: 500; color: #e8f0e8; letter-spacing: -.01em; }
+  #header p { font-size: 12px; color: #A9B8AD; margin-top: 2px; }
 
   #legend {
     position: absolute; bottom: 20px; left: 20px;
-    background: rgba(10,22,40,0.92); border: 1px solid #1a2a44;
+    background: rgba(20,35,26,0.92); border: 1px solid #2A3D31;
     border-radius: 8px; padding: 14px 18px; z-index: 10;
     backdrop-filter: blur(8px); min-width: 210px; max-height: calc(100vh - 60px); overflow-y: auto;
   }
@@ -40,25 +43,25 @@
   .legend-item { display: flex; align-items: center; gap: 8px; margin-bottom: 5px; cursor: pointer; padding: 2px 4px; border-radius: 4px; }
   .legend-item:hover { background: rgba(255,255,255,0.05); }
   .legend-dot { width: 11px; height: 11px; border-radius: 50%; flex-shrink: 0; }
-  .legend-label { font-size: 11px; color: #c0ccd8; }
-  .legend-count { font-size: 10px; color: #5a6a80; margin-left: auto; }
+  .legend-label { font-size: 11px; color: #C9D4CC; }
+  .legend-count { font-size: 10px; color: #8A9B8F; margin-left: auto; }
 
   #info-panel {
     position: absolute; top: 80px; right: 20px;
-    background: rgba(10,22,40,0.93); border: 1px solid #1a2a44;
+    background: rgba(20,35,26,0.93); border: 1px solid #2A3D31;
     border-radius: 8px; padding: 16px; z-index: 10;
     backdrop-filter: blur(8px); width: 280px; display: none; max-height: calc(100vh - 120px); overflow-y: auto;
   }
   #info-panel.visible { display: block; }
   #info-panel h3 { font-size: 14px; font-weight: 600; color: #e8f0e8; font-style: italic; }
-  #info-panel .common-name { font-size: 12px; color: #8a9ab0; margin-top: 2px; }
+  #info-panel .common-name { font-size: 12px; color: #A9B8AD; margin-top: 2px; }
   #info-panel .trophic-badge {
     display: inline-block; padding: 2px 8px; border-radius: 10px;
     font-size: 10px; margin-top: 6px; font-weight: 500;
   }
   #info-panel .connections { margin-top: 12px; }
-  #info-panel .connections h4 { font-size: 10px; color: #5a6a80; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 4px; margin-top: 8px; }
-  #info-panel .conn-list { font-size: 11px; color: #c0ccd8; line-height: 1.5; }
+  #info-panel .connections h4 { font-size: 10px; color: #8A9B8F; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 4px; margin-top: 8px; }
+  #info-panel .conn-list { font-size: 11px; color: #C9D4CC; line-height: 1.5; }
   #info-panel .conn-item { padding: 1px 0; }
 
   #controls {
@@ -66,36 +69,36 @@
     display: flex; flex-direction: column; gap: 6px; z-index: 10;
   }
   .ctrl-btn {
-    background: rgba(10,22,40,0.9); border: 1px solid #1a2a44;
-    border-radius: 6px; padding: 6px 12px; color: #c0ccd8;
+    background: rgba(20,35,26,0.9); border: 1px solid #2A3D31;
+    border-radius: 6px; padding: 6px 12px; color: #C9D4CC;
     font-size: 11px; cursor: pointer; backdrop-filter: blur(8px);
   }
-  .ctrl-btn:hover { background: rgba(20,40,70,0.9); border-color: #2a4a6a; }
-  .ctrl-btn.active { background: rgba(30,60,100,0.9); border-color: #4a7ab0; color: #fff; }
+  .ctrl-btn:hover { background: rgba(31,92,58,0.9); border-color: #3E6B4E; }
+  .ctrl-btn.active { background: rgba(31,92,58,0.9); border-color: #C6F25A; color: #fff; }
 
   #search-box { position: absolute; top: 16px; right: 20px; z-index: 10; pointer-events: all; }
   #search-input {
-    background: rgba(10,22,40,0.9); border: 1px solid #1a2a44;
-    border-radius: 6px; padding: 6px 12px; color: #e0e8f0;
+    background: rgba(20,35,26,0.9); border: 1px solid #2A3D31;
+    border-radius: 6px; padding: 6px 12px; color: #E8EEE9;
     font-size: 12px; width: 220px; outline: none; backdrop-filter: blur(8px);
   }
-  #search-input::placeholder { color: #5a6a80; }
-  #search-input:focus { border-color: #4a7ab0; }
+  #search-input::placeholder { color: #8A9B8F; }
+  #search-input:focus { border-color: #C6F25A; }
 
   #stats {
     position: absolute; bottom: 20px; right: 20px;
-    background: rgba(10,22,40,0.9); border: 1px solid #1a2a44;
+    background: rgba(20,35,26,0.9); border: 1px solid #2A3D31;
     border-radius: 8px; padding: 10px 14px; z-index: 10; backdrop-filter: blur(8px);
   }
   #stats span { font-size: 11px; color: #6a7a90; }
-  #stats strong { color: #c0ccd8; }
+  #stats strong { color: #C9D4CC; }
 </style>
 </head>
 <body>
 <div id="container">
   <svg id="graph"></svg>
   <div id="header">
-    <h1>The Grove — Ecosystem Web</h1>
+    <h1>Field station — Ecosystem web</h1>
     <p>Interactive trophic network · iNaturalist observations only</p>
   </div>
   <div id="search-box"><input type="text" id="search-input" placeholder="Search species..." /></div>

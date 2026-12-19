@@ -3,57 +3,36 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Shop &mdash; The Future Farmer Card Game</title>
+<title>Shop | TerraFirme</title>
 <meta name="description" content="Shop - The Future Farmer Card Game. A strategic card game about resilient farming.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Space+Grotesk:wght@600&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../css/shared.css">
 </head>
 <body>
 
-<nav>
-  <a href="../index.html" class="nav-logo">The Future Farmer <span>Card Game</span></a>
-  <button class="nav-hamburger" onclick="document.querySelector('.nav-links').classList.toggle('open')">&#9776;</button>
-  <ul class="nav-links">
-    <li><a href="../index.html">Home</a></li>
-    <li><a href="the-game.html">The Game</a></li>
-    <li><a href="for-schools.html">For Schools</a></li>
-    <li class="nav-dropdown">
-      <a>Our Impact</a>
-      <div class="nav-dropdown-menu">
-        <a href="the-grove.html">The Grove</a>
-        <a href="the-forest-wall.html">The Forest Wall</a>
-        <a href="future-farm-fund.html">The Future Farm Fund</a>
-      </div>
-    </li>
-    <li class="nav-dropdown">
-      <a>Community</a>
-      <div class="nav-dropdown-menu">
-        <a href="card-creators.html">Card Creators</a>
-        <a href="expansions.html">Expansions</a>
-        <a href="blog.html">Field Notes</a>
-      </div>
-    </li>
-    <li><a href="about.html">About</a></li>
-    <li><a href="shop.html">Shop</a></li>
-  </ul>
-  <div class="nav-right">
-    <div class="lang-sw">
-      <button class="lb on" onclick="L('en')">EN</button>
-      <button class="lb" onclick="L('pt')">PT</button>
-      <button class="lb" onclick="L('es')">ES</button>
+<header class="tf-header">
+  <nav class="tf-nav" aria-label="Main">
+    <a href="../index.html" class="tf-logo"><svg width="30" height="30" viewBox="0 0 120 120" aria-hidden="true"><g stroke="#1F5C3A" stroke-width="4" opacity=".7"><line x1="30" y1="34" x2="60" y2="26"></line><line x1="60" y1="26" x2="90" y2="36"></line><line x1="60" y1="26" x2="60" y2="54"></line><line x1="60" y1="54" x2="40" y2="76"></line><line x1="60" y1="54" x2="80" y2="78"></line></g><g fill="#1F5C3A"><circle cx="30" cy="34" r="8"></circle><circle cx="90" cy="36" r="8"></circle><circle cx="40" cy="76" r="8"></circle><circle cx="80" cy="78" r="8"></circle></g><circle cx="60" cy="54" r="12" fill="#C6F25A" stroke="#1F5C3A" stroke-width="3"></circle></svg><span>terrafirme</span></a>
+    <button class="tf-burger" type="button" aria-label="Menu" onclick="document.querySelector('.tf-links').classList.toggle('open')">Menu</button>
+    <div class="tf-links">
+      <a href="../index.html#projects">Projects</a>
+      <div class="tf-drop"><a tabindex="0">The Future Farmer</a><div class="tf-drop-menu"><a href="the-game.html">The game</a><a href="for-schools.html">For schools</a><a href="expansions.html">Expansions</a><a href="card-creators.html">Card creators</a><a href="shop.html" aria-current="page">Shop</a></div></div>
+      <div class="tf-drop"><a tabindex="0">Field station</a><div class="tf-drop-menu"><a href="the-grove.html">Field station</a><a href="biodiversity-monitoring.html">Biodiversity monitoring</a><a href="the-forest-wall.html">The Forest Wall</a><a href="future-farm-fund.html">Future Farm Fund</a></div></div>
+      <a href="blog.html">Field notes</a>
+      <a href="about.html">About</a>
+      <a class="tf-cta" href="../index.html#contact">Get in touch</a>
     </div>
-    <a href="shop.html" class="nav-cta">Shop</a>
-  </div>
-</nav>
+  </nav>
+</header>
 
 <!-- PAGE HERO -->
 <div class="page-hero">
+  <div class="breadcrumb"><a href="../index.html">Home</a> &rsaquo; Shop</div>
   <span class="sec-lbl">Shop</span>
   <h1>Get the Game.</h1>
   <p>Individual decks, class sets, and promo packs. Every purchase plants a tree.</p>
-  <div class="breadcrumb"><a href="../index.html">Home</a> &rsaquo; Shop</div>
 </div>
 
 <!-- CONTENT -->
@@ -143,23 +122,23 @@
 
       <div style="background:var(--parch);border-radius:var(--r);padding:1.8rem;text-align:center">
         <span style="font-size:1.6rem;display:block;margin-bottom:.6rem">&#127793;</span>
-        <strong style="font-family:var(--fh);font-weight:900;font-size:1rem;display:block;margin-bottom:.3rem">Starter Pack</strong>
+        <strong style="font-family:var(--fh);font-weight:500;font-size:1rem;display:block;margin-bottom:.3rem">Starter Pack</strong>
         <p style="font-family:var(--fb);font-size:.82rem;color:var(--terra);font-weight:700;margin-bottom:.6rem">1 Deck + Teacher Guide</p>
-        <p style="font-family:var(--fs);font-style:italic;font-size:.82rem;color:var(--inks);opacity:.6;line-height:1.6;margin:0">Perfect for after-school clubs, small groups, or trialling the game before committing to a full class set.</p>
+        <p style="font-family:var(--fb);font-size:.82rem;color:var(--inks);opacity:.6;line-height:1.6;margin:0">Perfect for after-school clubs, small groups, or trialling the game before committing to a full class set.</p>
       </div>
 
       <div style="background:var(--parch);border-radius:var(--r);padding:1.8rem;text-align:center;border:2px solid var(--terra)">
         <span style="font-size:1.6rem;display:block;margin-bottom:.6rem">&#127795;</span>
-        <strong style="font-family:var(--fh);font-weight:900;font-size:1rem;display:block;margin-bottom:.3rem">Class Set</strong>
+        <strong style="font-family:var(--fh);font-weight:500;font-size:1rem;display:block;margin-bottom:.3rem">Class Set</strong>
         <p style="font-family:var(--fb);font-size:.82rem;color:var(--terra);font-weight:700;margin-bottom:.6rem">4 Decks + Teacher Guide</p>
-        <p style="font-family:var(--fs);font-style:italic;font-size:.82rem;color:var(--inks);opacity:.6;line-height:1.6;margin:0">Enough for a full classroom of 16 students in groups of four. Your school listed as a Founding School on our website.</p>
+        <p style="font-family:var(--fb);font-size:.82rem;color:var(--inks);opacity:.6;line-height:1.6;margin:0">Enough for a full classroom of 16 students in groups of four. Your school listed as a Founding School on our website.</p>
       </div>
 
       <div style="background:var(--parch);border-radius:var(--r);padding:1.8rem;text-align:center">
         <span style="font-size:1.6rem;display:block;margin-bottom:.6rem">&#127807;</span>
-        <strong style="font-family:var(--fh);font-weight:900;font-size:1rem;display:block;margin-bottom:.3rem">Department Set</strong>
+        <strong style="font-family:var(--fh);font-weight:500;font-size:1rem;display:block;margin-bottom:.3rem">Department Set</strong>
         <p style="font-family:var(--fb);font-size:.82rem;color:var(--terra);font-weight:700;margin-bottom:.6rem">8 Decks + 2 Teacher Guides</p>
-        <p style="font-family:var(--fs);font-style:italic;font-size:.82rem;color:var(--inks);opacity:.6;line-height:1.6;margin:0">For departments running multiple classes or year groups. Priority access to new lesson plans and expansion packs.</p>
+        <p style="font-family:var(--fb);font-size:.82rem;color:var(--inks);opacity:.6;line-height:1.6;margin:0">For departments running multiple classes or year groups. Priority access to new lesson plans and expansion packs.</p>
       </div>
 
     </div>
@@ -170,7 +149,7 @@
 <!-- KICKSTARTER SCHOOL BUNDLE -->
 <div style="background:var(--parch)">
   <div class="page-section" style="text-align:center">
-    <span style="font-family:var(--fh);font-weight:900;font-size:.62rem;letter-spacing:.25em;text-transform:uppercase;color:var(--terra);display:block;margin-bottom:.6rem">Kickstarter Exclusive</span>
+    <span style="font-family:var(--fb);font-weight:600;font-size:.62rem;letter-spacing:.08em;text-transform:uppercase;color:var(--terra);display:block;margin-bottom:.6rem">Kickstarter Exclusive</span>
     <h2>The School Bundle</h2>
     <p style="max-width:600px;margin:0 auto 1.5rem">Back us on Kickstarter and get the Class Set with everything you need to run sustainability-focused classroom exercises &mdash; from guided game sessions to student-led research projects and farm tournaments.</p>
 
@@ -183,7 +162,7 @@
       <span style="font-size:.9rem">&#9989;</span><span style="font-family:var(--fb);font-size:.85rem">Future Expansion Exercises</span>
     </div>
 
-    <p style="font-family:var(--fs);font-style:italic;font-size:.82rem;color:var(--inks);opacity:.5;max-width:540px;margin:0 auto 1.8rem;line-height:1.6">Exercises include Monoculture vs. Diversity, The Resilience Audit, Climate Scenario Planning, The Economics of Sustainability, Design Your Own Card, and The Future Farm Tournament &mdash; with new exercises added regularly.</p>
+    <p style="font-family:var(--fb);font-size:.82rem;color:var(--inks);opacity:.5;max-width:540px;margin:0 auto 1.8rem;line-height:1.6">Exercises include Monoculture vs. Diversity, The Resilience Audit, Climate Scenario Planning, The Economics of Sustainability, Design Your Own Card, and The Future Farm Tournament &mdash; with new exercises added regularly.</p>
 
     <div style="display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap">
       <a href="shop.html" class="btn btn-g">Support on Kickstarter &rarr;</a>
@@ -261,23 +240,23 @@
 </div>
 
 <!-- TRUST BAND -->
-<div style="background:var(--fg);color:var(--cream)">
+<div style="background:#14231A;color:var(--cream)">
   <div class="page-section" style="max-width:1000px">
     <div class="trust-grid">
       <div class="trust-item">
         <div class="trust-icon">&#128274;</div>
         <h4 style="color:var(--cream)">No payment now</h4>
-        <p style="color:rgba(245,228,208,.7);font-size:.88rem">You&rsquo;ll only be charged when the Kickstarter launches, and only if you choose to complete checkout.</p>
+        <p style="color:rgba(255,255,255,.7);font-size:.88rem">You&rsquo;ll only be charged when the Kickstarter launches, and only if you choose to complete checkout.</p>
       </div>
       <div class="trust-item">
         <div class="trust-icon">&#128230;</div>
         <h4 style="color:var(--cream)">Ships worldwide</h4>
-        <p style="color:rgba(245,228,208,.7);font-size:.88rem">Delivery to EU, UK, US, Canada and beyond. Shipping calculated at checkout based on your country.</p>
+        <p style="color:rgba(255,255,255,.7);font-size:.88rem">Delivery to EU, UK, US, Canada and beyond. Shipping calculated at checkout based on your country.</p>
       </div>
       <div class="trust-item">
         <div class="trust-icon">&#127795;</div>
         <h4 style="color:var(--cream)">Every order plants a tree</h4>
-        <p style="color:rgba(245,228,208,.7);font-size:.88rem">10% of every sale funds native tree planting through The Grove. You&rsquo;ll be recognised on The Forest Wall.</p>
+        <p style="color:rgba(255,255,255,.7);font-size:.88rem">10% of every sale funds native tree planting through The Grove. You&rsquo;ll be recognised on The Forest Wall.</p>
       </div>
     </div>
   </div>
@@ -286,44 +265,44 @@
 <style>
 .tier-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
 @media(max-width:900px){.tier-grid{grid-template-columns:1fr}}
-.tier-card{position:relative;background:var(--wh);border:2px solid rgba(30,58,40,.12);border-radius:14px;padding:2rem 1.6rem 1.6rem;cursor:pointer;transition:all .25s ease;display:block;box-shadow:0 2px 8px rgba(30,58,40,.04)}
-.tier-card:hover{transform:translateY(-4px);box-shadow:0 16px 40px rgba(30,58,40,.12);border-color:rgba(200,114,72,.4)}
+.tier-card{position:relative;background:var(--wh);border:2px solid rgba(20,35,26,.12);border-radius:14px;padding:2rem 1.6rem 1.6rem;cursor:pointer;transition:all .25s ease;display:block;box-shadow:0 2px 8px rgba(20,35,26,.04)}
+.tier-card:hover{transform:translateY(-4px);box-shadow:0 16px 40px rgba(20,35,26,.12);border-color:rgba(194,85,58,.4)}
 .tier-card input[type=radio]{position:absolute;opacity:0;pointer-events:none}
-.tier-card:has(input:checked){border-color:var(--fg);background:var(--wh);box-shadow:0 20px 50px rgba(30,58,40,.18);transform:translateY(-4px)}
+.tier-card:has(input:checked){border-color:var(--fg);background:var(--wh);box-shadow:0 20px 50px rgba(20,35,26,.18);transform:translateY(-4px)}
 .tier-ribbon{position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:var(--terra);color:var(--cream);padding:.35rem 1rem;border-radius:20px;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;font-weight:600;white-space:nowrap}
 .tier-icon{font-size:2.4rem;margin-bottom:.5rem}
 .tier-card h3{margin:.25rem 0 .5rem;color:var(--fg);font-size:1.35rem}
 .tier-price{display:flex;align-items:baseline;gap:.15rem;color:var(--fg);margin-bottom:.35rem}
 .tier-currency{font-size:1.2rem;font-weight:500;opacity:.7}
 .tier-amt{font-size:2.8rem;font-weight:700;line-height:1}
-.tier-save{display:inline-block;background:rgba(200,114,72,.12);color:var(--terra);padding:.2rem .65rem;border-radius:12px;font-size:.76rem;font-weight:600;letter-spacing:.03em;margin-bottom:1.1rem}
+.tier-save{display:inline-block;background:rgba(194,85,58,.12);color:var(--terra);padding:.2rem .65rem;border-radius:12px;font-size:.76rem;font-weight:600;letter-spacing:.03em;margin-bottom:1.1rem}
 .tier-feat{list-style:none;padding:0;margin:0 0 1.2rem;font-family:var(--fs,'Lora',serif);color:#3a4a3a;font-size:.92rem}
-.tier-feat li{padding:.45rem 0 .45rem 1.5rem;position:relative;border-top:1px dashed rgba(30,58,40,.1)}
+.tier-feat li{padding:.45rem 0 .45rem 1.5rem;position:relative;border-top:1px dashed rgba(20,35,26,.1)}
 .tier-feat li:first-child{border-top:0}
 .tier-feat li::before{content:"✓";position:absolute;left:0;top:.45rem;color:var(--terra);font-weight:700}
 .tier-check{opacity:0;text-align:center;background:var(--fg);color:var(--cream);padding:.6rem;border-radius:8px;font-weight:600;font-size:.82rem;letter-spacing:.06em;text-transform:uppercase;transition:opacity .2s}
 .tier-card:has(input:checked) .tier-check{opacity:1}
 
-.order-box{display:grid;grid-template-columns:1fr 1.2fr;gap:0;border-radius:16px;overflow:hidden;box-shadow:0 20px 60px rgba(30,58,40,.1);border:1px solid rgba(30,58,40,.08)}
+.order-box{display:grid;grid-template-columns:1fr 1.2fr;gap:0;border-radius:16px;overflow:hidden;box-shadow:0 20px 60px rgba(20,35,26,.1);border:1px solid rgba(20,35,26,.08)}
 @media(max-width:800px){.order-box{grid-template-columns:1fr}}
 .order-summary{background:var(--fg);color:var(--cream);padding:2.2rem}
 .order-summary .sec-lbl{color:var(--terra);display:block;margin-bottom:.5rem}
 .order-summary h3{color:var(--cream);font-size:1.6rem;margin:.25rem 0 1.4rem}
-.sum-row{display:flex;justify-content:space-between;align-items:center;padding:.85rem 0;border-top:1px solid rgba(245,228,208,.12);font-size:.95rem}
-.sum-total{font-size:1.15rem;font-weight:600;color:var(--cream);padding-top:1rem;margin-top:.3rem;border-top:2px solid rgba(245,228,208,.25)}
-.qty-sel{display:flex;align-items:center;gap:.9rem;background:rgba(245,228,208,.08);border-radius:20px;padding:.25rem .3rem}
+.sum-row{display:flex;justify-content:space-between;align-items:center;padding:.85rem 0;border-top:1px solid rgba(255,255,255,.12);font-size:.95rem}
+.sum-total{font-size:1.15rem;font-weight:600;color:var(--cream);padding-top:1rem;margin-top:.3rem;border-top:2px solid rgba(255,255,255,.25)}
+.qty-sel{display:flex;align-items:center;gap:.9rem;background:rgba(255,255,255,.08);border-radius:20px;padding:.25rem .3rem}
 .qty-sel button{width:30px;height:30px;border-radius:50%;border:0;background:var(--terra);color:var(--cream);font-size:1rem;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:transform .15s}
 .qty-sel button:hover{transform:scale(1.1)}
 .qty-sel span{min-width:24px;text-align:center;font-weight:600}
-.sum-note{display:flex;align-items:flex-start;gap:.6rem;margin-top:1rem;font-size:.82rem;color:rgba(245,228,208,.7);line-height:1.4}
+.sum-note{display:flex;align-items:flex-start;gap:.6rem;margin-top:1rem;font-size:.82rem;color:rgba(255,255,255,.7);line-height:1.4}
 .sum-note .dot{width:6px;height:6px;border-radius:50%;background:var(--terra);flex-shrink:0;margin-top:.45rem}
 
 .order-form{background:var(--wh);padding:2.2rem}
 .order-form h3{color:var(--fg);font-size:1.4rem;margin:0}
 .field{margin-top:1rem}
 .field label{display:block;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;color:var(--fg);font-weight:600;margin-bottom:.4rem}
-.field input,.field select{width:100%;padding:.78rem .95rem;border:1.5px solid rgba(30,58,40,.15);border-radius:8px;font-family:inherit;font-size:.95rem;background:var(--wh);color:var(--fg);transition:border-color .2s,box-shadow .2s}
-.field input:focus,.field select:focus{outline:0;border-color:var(--terra);box-shadow:0 0 0 3px rgba(200,114,72,.15)}
+.field input,.field select{width:100%;padding:.78rem .95rem;border:1.5px solid rgba(20,35,26,.15);border-radius:8px;font-family:inherit;font-size:.95rem;background:var(--wh);color:var(--fg);transition:border-color .2s,box-shadow .2s}
+.field input:focus,.field select:focus{outline:0;border-color:var(--terra);box-shadow:0 0 0 3px rgba(194,85,58,.15)}
 .field-check{display:flex;gap:.6rem;margin-top:1rem;font-size:.84rem;color:#4a4a3a;line-height:1.4}
 .field-check input{margin-top:.15rem}
 .po-submit{width:100%;margin-top:1.4rem;padding:1rem;font-size:1rem;border-radius:10px}
@@ -384,49 +363,18 @@ function submitPreOrder(e){
   <a href="shop.html" class="btn btn-o">Support on Kickstarter</a>
 </div>
 
-<footer>
-  <div class="ft-in">
-    <div class="ft-top">
-      <div class="ft-brand" style="display:flex;gap:1.2rem;align-items:flex-start">
-        <img src="../img/card-back.jpg" alt="" style="width:48px;border-radius:4px;opacity:.6;flex-shrink:0;margin-top:.15rem">
-        <div>
-        <span class="ft-brand-nm">The Future Farmer <span>Card Game</span></span>
-        <p>A playful card game about resilient farming. Designed in the EU. Shared with the World.</p>
-        <p style="margin-top:.75rem;font-size:.72rem;color:rgba(255,255,255,.15)">&copy; Marcelo Rezende. All rights reserved.</p>
-        </div>
+<footer class="tf-footer">
+  <div class="tf-footer-in">
+    <div class="tf-footer-top">
+      <div class="tf-footer-brand">
+        <a href="../index.html" class="tf-logo" style="color:#fff"><svg width="30" height="30" viewBox="0 0 120 120" aria-hidden="true"><g stroke="#FFFFFF" stroke-width="4" opacity=".7"><line x1="30" y1="34" x2="60" y2="26"></line><line x1="60" y1="26" x2="90" y2="36"></line><line x1="60" y1="26" x2="60" y2="54"></line><line x1="60" y1="54" x2="40" y2="76"></line><line x1="60" y1="54" x2="80" y2="78"></line></g><g fill="#FFFFFF"><circle cx="30" cy="34" r="8"></circle><circle cx="90" cy="36" r="8"></circle><circle cx="40" cy="76" r="8"></circle><circle cx="80" cy="78" r="8"></circle></g><circle cx="60" cy="54" r="12" fill="#C6F25A" stroke="#14231A" stroke-width="3"></circle></svg><span>terrafirme</span></a>
+        <p>Restoring forests by restoring their connections. Home of The Future Farmer card game.</p>
       </div>
-      <div class="ft-col">
-        <h4>The Game</h4>
-        <ul>
-          <li><a href="the-game.html">About the Game</a></li>
-          <li><a href="for-schools.html">For Schools</a></li>
-          <li><a href="expansions.html">Expansions</a></li>
-          <li><a href="shop.html">Shop</a></li>
-        </ul>
-      </div>
-      <div class="ft-col">
-        <h4>Our Impact</h4>
-        <ul>
-          <li><a href="the-grove.html">The Grove</a></li>
-          <li><a href="the-forest-wall.html">The Forest Wall</a></li>
-          <li><a href="future-farm-fund.html">The Future Farm Fund</a></li>
-          <li><a href="card-creators.html">Card Creators</a></li>
-        </ul>
-      </div>
-      <div class="ft-col">
-        <h4>Info</h4>
-        <ul>
-          <li><a href="about.html">About</a></li>
-          <li><a href="blog.html">Field Notes</a></li>
-          <li><a href="#">Privacy Policy</a></li>
-          <li><a href="#">Contact</a></li>
-        </ul>
-      </div>
+      <div><h4>The Future Farmer</h4><ul><li><a href="the-game.html">The game</a></li><li><a href="for-schools.html">For schools</a></li><li><a href="expansions.html">Expansions</a></li><li><a href="card-creators.html">Card creators</a></li><li><a href="shop.html">Shop</a></li></ul></div>
+      <div><h4>Field station</h4><ul><li><a href="the-grove.html">Field station</a></li><li><a href="biodiversity-monitoring.html">Biodiversity monitoring</a></li><li><a href="the-forest-wall.html">The Forest Wall</a></li><li><a href="future-farm-fund.html">Future Farm Fund</a></li></ul></div>
+      <div><h4>TerraFirme</h4><ul><li><a href="../index.html">Home</a></li><li><a href="../index.html#projects">Projects</a></li><li><a href="blog.html">Field notes</a></li><li><a href="about.html">About</a></li><li><a href="../index.html#contact">Contact</a></li><li><a href="https://www.patreon.com/cw/thefuturefarmer">Patreon</a></li></ul></div>
     </div>
-    <div class="ft-bot">
-      <span>The Future Farmer Card Game</span>
-      <span>&#127807; Your purchase supports native tree planting</span>
-    </div>
+    <div class="tf-footer-bot"><span>&copy; 2026 TerraFirme &middot; Viseu, Portugal</span><span>Assess &middot; Monitor &middot; Manage &middot; Replicate &middot; Report</span></div>
   </div>
 </footer>
 
