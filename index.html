@@ -18,14 +18,23 @@ a:hover{color:#1F5C3A}
 .tl:hover{border-bottom-color:#1F5C3A !important}
 </style>
 <style>html{scroll-behavior:smooth} section{scroll-margin-top:80px} @media (max-width:760px){[style*="span 2"]{grid-column:auto !important}}</style>
+<link rel="stylesheet" href="css/site-chrome.css">
 </head>
 <body>
 <div style="background:#FFFFFF;font-family:Inter,system-ui,sans-serif;color:#14231A">
 
-<header style="position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);border-bottom:1px solid #E1E7DF">
-  <nav aria-label="Main" style="max-width:1160px;margin:0 auto;padding:0 24px;padding-top:12px;padding-bottom:12px;display:flex;flex-wrap:wrap;gap:10px 32px;justify-content:space-between;align-items:center">
-    <a href="#top" style="display:flex;align-items:center;gap:10px"><svg width="30" height="30" viewBox="0 0 120 120" aria-hidden="true"><g stroke="#1F5C3A" stroke-width="4" opacity=".7"><line x1="30" y1="34" x2="60" y2="26"></line><line x1="60" y1="26" x2="90" y2="36"></line><line x1="60" y1="26" x2="60" y2="54"></line><line x1="60" y1="54" x2="40" y2="76"></line><line x1="60" y1="54" x2="80" y2="78"></line></g><g fill="#1F5C3A"><circle cx="30" cy="34" r="8"></circle><circle cx="90" cy="36" r="8"></circle><circle cx="40" cy="76" r="8"></circle><circle cx="80" cy="78" r="8"></circle></g><circle cx="60" cy="54" r="12" fill="#C6F25A" stroke="#1F5C3A" stroke-width="3"></circle></svg><span style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:21px;letter-spacing:-.03em">terrafirme</span></a>
-    <div style="display:flex;flex-wrap:wrap;gap:4px 26px;align-items:center;font-size:15px;font-weight:500;color:#4F6355"><a href="#projects" style="padding:12px 0">Projects</a><a href="#ongoing" style="padding:12px 0">Research in progress</a><a href="#field-notes" style="padding:12px 0">Field notes</a><a href="#developer" style="padding:12px 0">Meet the Forester</a><a class="bp" href="#contact" style="background:#1F5C3A;color:#FFFFFF;padding:12px 20px;border-radius:999px;font-weight:600">Get in touch</a></div>
+<header class="tf-header">
+  <nav class="tf-nav" aria-label="Main">
+    <a href="#top" class="tf-logo"><svg width="30" height="30" viewBox="0 0 120 120" aria-hidden="true"><g stroke="#1F5C3A" stroke-width="4" opacity=".7"><line x1="30" y1="34" x2="60" y2="26"></line><line x1="60" y1="26" x2="90" y2="36"></line><line x1="60" y1="26" x2="60" y2="54"></line><line x1="60" y1="54" x2="40" y2="76"></line><line x1="60" y1="54" x2="80" y2="78"></line></g><g fill="#1F5C3A"><circle cx="30" cy="34" r="8"></circle><circle cx="90" cy="36" r="8"></circle><circle cx="40" cy="76" r="8"></circle><circle cx="80" cy="78" r="8"></circle></g><circle cx="60" cy="54" r="12" fill="#C6F25A" stroke="#1F5C3A" stroke-width="3"></circle></svg><span>terrafirme</span></a>
+    <button class="tf-burger" type="button" aria-label="Menu" onclick="this.nextElementSibling.classList.toggle('open')">Menu</button>
+    <div class="tf-links">
+      <a href="#projects">Projects</a>
+      <div class="tf-drop"><a tabindex="0">Field station</a><div class="tf-drop-menu"><a href="pages/the-grove.html">Field station</a><a href="pages/biodiversity-monitoring.html">Biodiversity monitoring</a><a href="pages/the-forest-wall.html">The Forest Wall</a><a href="pages/future-farm-fund.html">Future Farm Fund</a></div></div>
+      <div class="tf-drop"><a tabindex="0">The Future Farmer</a><div class="tf-drop-menu"><a href="pages/the-game.html">The game</a><a href="pages/for-schools.html">For schools</a><a href="pages/expansions.html">Expansions</a><a href="pages/card-creators.html">Card creators</a><a href="pages/about.html">Behind the game</a><a href="pages/shop.html">Shop</a></div></div>
+      <a href="pages/blog.html">Field notes</a>
+      <a href="#developer">Meet the Forester</a>
+      <a class="tf-cta" href="#contact">Get in touch</a>
+    </div>
   </nav>
 </header>
 

@@ -229,19 +229,20 @@
   .exp-notify { flex-direction: column; }
 }
 </style>
+<link rel="stylesheet" href="../css/site-chrome.css">
 </head>
 <body>
 
 <header class="tf-header">
   <nav class="tf-nav" aria-label="Main">
     <a href="../index.html" class="tf-logo"><svg width="30" height="30" viewBox="0 0 120 120" aria-hidden="true"><g stroke="#1F5C3A" stroke-width="4" opacity=".7"><line x1="30" y1="34" x2="60" y2="26"></line><line x1="60" y1="26" x2="90" y2="36"></line><line x1="60" y1="26" x2="60" y2="54"></line><line x1="60" y1="54" x2="40" y2="76"></line><line x1="60" y1="54" x2="80" y2="78"></line></g><g fill="#1F5C3A"><circle cx="30" cy="34" r="8"></circle><circle cx="90" cy="36" r="8"></circle><circle cx="40" cy="76" r="8"></circle><circle cx="80" cy="78" r="8"></circle></g><circle cx="60" cy="54" r="12" fill="#C6F25A" stroke="#1F5C3A" stroke-width="3"></circle></svg><span>terrafirme</span></a>
-    <button class="tf-burger" type="button" aria-label="Menu" onclick="document.querySelector('.tf-links').classList.toggle('open')">Menu</button>
+    <button class="tf-burger" type="button" aria-label="Menu" onclick="this.nextElementSibling.classList.toggle('open')">Menu</button>
     <div class="tf-links">
       <a href="../index.html#projects">Projects</a>
-      <div class="tf-drop"><a tabindex="0">The Future Farmer</a><div class="tf-drop-menu"><a href="the-game.html">The game</a><a href="for-schools.html">For schools</a><a href="expansions.html" aria-current="page">Expansions</a><a href="card-creators.html">Card creators</a><a href="shop.html">Shop</a></div></div>
       <div class="tf-drop"><a tabindex="0">Field station</a><div class="tf-drop-menu"><a href="the-grove.html">Field station</a><a href="biodiversity-monitoring.html">Biodiversity monitoring</a><a href="the-forest-wall.html">The Forest Wall</a><a href="future-farm-fund.html">Future Farm Fund</a></div></div>
+      <div class="tf-drop"><a tabindex="0">The Future Farmer</a><div class="tf-drop-menu"><a href="the-game.html">The game</a><a href="for-schools.html">For schools</a><a href="expansions.html" aria-current="page">Expansions</a><a href="card-creators.html">Card creators</a><a href="about.html">Behind the game</a><a href="shop.html">Shop</a></div></div>
       <a href="blog.html">Field notes</a>
-      <a href="about.html">About</a>
+      <a href="../index.html#developer">Meet the Forester</a>
       <a class="tf-cta" href="../index.html#contact">Get in touch</a>
     </div>
   </nav>
@@ -266,7 +267,6 @@
       <div class="exp-pack">
         <div class="exp-pack-visual" style="background:linear-gradient(135deg, #2a4a5e 0%, #4a8aaa 40%, #7ec8e3 100%)">
           <span class="exp-badge soon">Booster</span>
-          <span class="exp-pack-visual-icon">&#9881;&#65039;</span>
         </div>
         <div class="exp-pack-body">
           <div class="exp-pack-num">Expansion 01</div>
@@ -286,7 +286,6 @@
       <div class="exp-pack">
         <div class="exp-pack-visual" style="background:linear-gradient(135deg, #1a5c3a 0%, #2e8b57 40%, #90d48c 100%)">
           <span class="exp-badge vote">Booster</span>
-          <span class="exp-pack-visual-icon">&#127796;</span>
         </div>
         <div class="exp-pack-body">
           <div class="exp-pack-num">Expansion 02</div>
@@ -306,7 +305,6 @@
       <div class="exp-pack">
         <div class="exp-pack-visual" style="background:linear-gradient(135deg, #8b6914 0%, #c9922a 40%, #f0d48c 100%)">
           <span class="exp-badge future">Full Edition</span>
-          <span class="exp-pack-visual-icon">&#127797;</span>
         </div>
         <div class="exp-pack-body">
           <div class="exp-pack-num">Expansion 03</div>
@@ -333,22 +331,18 @@
 
     <div class="exp-inside">
       <div class="exp-inside-item">
-        <div class="exp-inside-icon">&#127806;</div>
         <h3>Farm Modules</h3>
         <p>New land-use systems from the expansion's biome. Each generates PES credits in its own way.</p>
       </div>
       <div class="exp-inside-item">
-        <div class="exp-inside-icon">&#128161;</div>
         <h3>Innovations</h3>
         <p>Region-specific technologies and strategies that give you an edge or protect your farm.</p>
       </div>
       <div class="exp-inside-item">
-        <div class="exp-inside-icon">&#127754;</div>
         <h3>Challenges</h3>
         <p>New environmental events that disrupt, force adaptation, or create unexpected alliances.</p>
       </div>
       <div class="exp-inside-item">
-        <div class="exp-inside-icon">&#129345;</div>
         <h3>Community Cards</h3>
         <p>Cards designed by backers through the Card Creators programme, reviewed by the forester.</p>
       </div>
@@ -359,7 +353,7 @@
 <!-- COMMUNITY BANNER -->
 <div class="exp-community">
   <div class="exp-community-in">
-    <h2>&#127793; Shaped by the Community</h2>
+    <h2>Shaped by the Community</h2>
     <p>Backers don't just fund expansions &mdash; they shape them. Vote on themes, submit card ideas through the Card Creators programme, and watch your contributions become part of the game. Every expansion includes at least one community-created card.</p>
     <a href="card-creators.html" class="btn btn-g">Submit a Card Idea</a>
     <a href="shop.html" class="btn btn-o">Support on Kickstarter</a>
@@ -415,7 +409,6 @@
 
     <div class="exp-vote-cards">
       <div class="exp-vote-card">
-        <div class="exp-vote-icon">&#127907;</div>
         <h3>Fishing</h3>
         <p>Coastal aquaculture, mangrove restoration, overfishing challenges, and the communities balancing harvest with ocean health. From coral reefs to river deltas.</p>
         <div class="exp-vote-bar-wrap">
@@ -424,7 +417,6 @@
         </div>
       </div>
       <div class="exp-vote-card">
-        <div class="exp-vote-icon">&#127715;</div>
         <h3>Green Infrastructure</h3>
         <p>Urban forests, rain gardens, green roofs, permeable pavements, and the fight to bring nature back into cities. Where engineering meets ecology.</p>
         <div class="exp-vote-bar-wrap">
@@ -433,7 +425,6 @@
         </div>
       </div>
       <div class="exp-vote-card">
-        <div class="exp-vote-icon">&#127956;</div>
         <h3>Alpine Heights</h3>
         <p>Mountain pastures, transhumance, avalanche risk, glacial melt, and the ancient pastoral traditions adapting to a warming world above the treeline.</p>
         <div class="exp-vote-bar-wrap">
@@ -443,7 +434,7 @@
       </div>
     </div>
     <div style="margin-top:1.75rem;display:flex;align-items:center;justify-content:center;gap:1rem;flex-wrap:wrap;padding:.85rem 1.5rem;background:var(--fg);border-radius:var(--r)">
-      <span style="font-family:var(--fb);font-weight:600;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.55)">&#128274; Full results exclusive to backers</span>
+      <span style="font-family:var(--fb);font-weight:600;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.55)">Full results exclusive to backers</span>
       <a href="shop.html" class="btn btn-o" style="font-size:.65rem;padding:.5rem 1.4rem;margin:0">Support on Kickstarter to Vote</a>
     </div>
   </div>
@@ -476,9 +467,9 @@
         <a href="../index.html" class="tf-logo" style="color:#fff"><svg width="30" height="30" viewBox="0 0 120 120" aria-hidden="true"><g stroke="#FFFFFF" stroke-width="4" opacity=".7"><line x1="30" y1="34" x2="60" y2="26"></line><line x1="60" y1="26" x2="90" y2="36"></line><line x1="60" y1="26" x2="60" y2="54"></line><line x1="60" y1="54" x2="40" y2="76"></line><line x1="60" y1="54" x2="80" y2="78"></line></g><g fill="#FFFFFF"><circle cx="30" cy="34" r="8"></circle><circle cx="90" cy="36" r="8"></circle><circle cx="40" cy="76" r="8"></circle><circle cx="80" cy="78" r="8"></circle></g><circle cx="60" cy="54" r="12" fill="#C6F25A" stroke="#14231A" stroke-width="3"></circle></svg><span>terrafirme</span></a>
         <p>Restoring forests by restoring their connections. Home of The Future Farmer card game.</p>
       </div>
-      <div><h4>The Future Farmer</h4><ul><li><a href="the-game.html">The game</a></li><li><a href="for-schools.html">For schools</a></li><li><a href="expansions.html">Expansions</a></li><li><a href="card-creators.html">Card creators</a></li><li><a href="shop.html">Shop</a></li></ul></div>
       <div><h4>Field station</h4><ul><li><a href="the-grove.html">Field station</a></li><li><a href="biodiversity-monitoring.html">Biodiversity monitoring</a></li><li><a href="the-forest-wall.html">The Forest Wall</a></li><li><a href="future-farm-fund.html">Future Farm Fund</a></li></ul></div>
-      <div><h4>TerraFirme</h4><ul><li><a href="../index.html">Home</a></li><li><a href="../index.html#projects">Projects</a></li><li><a href="blog.html">Field notes</a></li><li><a href="about.html">About</a></li><li><a href="../index.html#contact">Contact</a></li><li><a href="https://www.patreon.com/cw/thefuturefarmer">Patreon</a></li></ul></div>
+      <div><h4>The Future Farmer</h4><ul><li><a href="the-game.html">The game</a></li><li><a href="for-schools.html">For schools</a></li><li><a href="expansions.html">Expansions</a></li><li><a href="card-creators.html">Card creators</a></li><li><a href="about.html">Behind the game</a></li><li><a href="shop.html">Shop</a></li></ul></div>
+      <div><h4>TerraFirme</h4><ul><li><a href="../index.html">Home</a></li><li><a href="../index.html#projects">Projects</a></li><li><a href="blog.html">Field notes</a></li><li><a href="../index.html#developer">Meet the Forester</a></li><li><a href="../index.html#contact">Contact</a></li><li><a href="https://www.patreon.com/cw/thefuturefarmer">Patreon</a></li></ul></div>
     </div>
     <div class="tf-footer-bot"><span>&copy; 2026 TerraFirme &middot; Viseu, Portugal</span><span>Assess &middot; Monitor &middot; Manage &middot; Replicate &middot; Report</span></div>
   </div>

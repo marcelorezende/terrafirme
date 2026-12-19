@@ -183,19 +183,20 @@
   .fff-donut-wrap { width: 220px; height: 220px; }
 }
 </style>
+<link rel="stylesheet" href="../css/site-chrome.css">
 </head>
 <body>
 
 <header class="tf-header">
   <nav class="tf-nav" aria-label="Main">
     <a href="../index.html" class="tf-logo"><svg width="30" height="30" viewBox="0 0 120 120" aria-hidden="true"><g stroke="#1F5C3A" stroke-width="4" opacity=".7"><line x1="30" y1="34" x2="60" y2="26"></line><line x1="60" y1="26" x2="90" y2="36"></line><line x1="60" y1="26" x2="60" y2="54"></line><line x1="60" y1="54" x2="40" y2="76"></line><line x1="60" y1="54" x2="80" y2="78"></line></g><g fill="#1F5C3A"><circle cx="30" cy="34" r="8"></circle><circle cx="90" cy="36" r="8"></circle><circle cx="40" cy="76" r="8"></circle><circle cx="80" cy="78" r="8"></circle></g><circle cx="60" cy="54" r="12" fill="#C6F25A" stroke="#1F5C3A" stroke-width="3"></circle></svg><span>terrafirme</span></a>
-    <button class="tf-burger" type="button" aria-label="Menu" onclick="document.querySelector('.tf-links').classList.toggle('open')">Menu</button>
+    <button class="tf-burger" type="button" aria-label="Menu" onclick="this.nextElementSibling.classList.toggle('open')">Menu</button>
     <div class="tf-links">
       <a href="../index.html#projects">Projects</a>
-      <div class="tf-drop"><a tabindex="0">The Future Farmer</a><div class="tf-drop-menu"><a href="the-game.html">The game</a><a href="for-schools.html">For schools</a><a href="expansions.html">Expansions</a><a href="card-creators.html">Card creators</a><a href="shop.html">Shop</a></div></div>
       <div class="tf-drop"><a tabindex="0">Field station</a><div class="tf-drop-menu"><a href="the-grove.html">Field station</a><a href="biodiversity-monitoring.html">Biodiversity monitoring</a><a href="the-forest-wall.html">The Forest Wall</a><a href="future-farm-fund.html" aria-current="page">Future Farm Fund</a></div></div>
+      <div class="tf-drop"><a tabindex="0">The Future Farmer</a><div class="tf-drop-menu"><a href="the-game.html">The game</a><a href="for-schools.html">For schools</a><a href="expansions.html">Expansions</a><a href="card-creators.html">Card creators</a><a href="about.html">Behind the game</a><a href="shop.html">Shop</a></div></div>
       <a href="blog.html">Field notes</a>
-      <a href="about.html">About</a>
+      <a href="../index.html#developer">Meet the Forester</a>
       <a class="tf-cta" href="../index.html#contact">Get in touch</a>
     </div>
   </nav>
@@ -245,7 +246,6 @@
       <div class="fff-pillar">
         <div class="fff-pillar-bar trees"></div>
         <div class="fff-pillar-body">
-          <div class="fff-pillar-icon">&#127795;</div>
           <div class="fff-pillar-pct">10%</div>
           <h3>Tree Planting &amp; Care</h3>
           <p>Planting, replanting, pruning, invasive species removal, fire break maintenance, and monitoring at the field station.</p>
@@ -254,7 +254,6 @@
       <div class="fff-pillar edu">
         <div class="fff-pillar-bar edu"></div>
         <div class="fff-pillar-body">
-          <div class="fff-pillar-icon">&#127891;</div>
           <div class="fff-pillar-pct">20%</div>
           <h3>Farming Education</h3>
           <p>Bringing the game to schools, creating lesson plans, funding farmer grants for field days, workshops, and agricultural training.</p>
@@ -263,7 +262,6 @@
       <div class="fff-pillar game">
         <div class="fff-pillar-bar game"></div>
         <div class="fff-pillar-body">
-          <div class="fff-pillar-icon">&#127183;</div>
           <div class="fff-pillar-pct">70%</div>
           <h3>Game Production</h3>
           <p>Illustration, printing, packaging, shipping, fulfilment, and all the costs of putting a physical game in your hands.</p>
@@ -276,7 +274,7 @@
 <!-- PROMISE -->
 <div class="fff-promise">
   <div class="fff-promise-in">
-    <h2>&#127807; Our Promise</h2>
+    <h2>Our Promise</h2>
     <p>We do not hide behind vague claims. Every year, we publish exactly how much was raised, how many trees were planted, how many schools received the game, and how many restoration activities funded. Backers see the full financial breakdown. Transparent and accountable.</p>
   </div>
 </div>
@@ -286,7 +284,7 @@
   <div class="page-section">
     <div class="fff-detail">
       <div class="fff-detail-text">
-        <h2>&#127795; Tree Planting &amp; Care</h2>
+        <h2>Tree Planting &amp; Care</h2>
         <p>10% of every game sale funds native tree planting and long-term land care at the field station &mdash; a 10-hectare degraded dryland slope in central Portugal being restored one tree at a time.</p>
         <p>This is not a carbon-offset scheme. It is a hands-on restoration project. Funds go towards planting and replanting native seedlings, pruning to encourage healthy growth, removal of invasive species that threaten native ecosystems, fire break maintenance to protect the land, and ongoing monitoring and evaluation to track survival rates and ecological recovery. Every action is documented and published to all backers.</p>
         <a href="the-grove.html" style="font-family:var(--fb);font-weight:600;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--terra);text-decoration:none">See the field station &rarr;</a>
@@ -304,7 +302,7 @@
   <div class="page-section">
     <div class="fff-detail fff-detail-reverse">
       <div class="fff-detail-text">
-        <h2>&#127891; Farming Education</h2>
+        <h2>Farming Education</h2>
         <p>Knowledge grows the future. This fund has two missions: put the game in the hands of students, and put farmers in the field where they learn best.</p>
         <p><strong style="color:var(--fg)">In schools:</strong> We donate game copies to classrooms in vulnerable communities, develop ready-to-use lesson plans aligned with environmental science curricula, and partner with educators to turn gameplay into real learning about agroforestry, climate resilience, and sustainable land management.</p>
         <p><strong style="color:var(--fg)">For farmers:</strong> We fund grants for smallholder farmers &mdash; particularly in lower-income contexts &mdash; to attend agriculture field days, join permaculture design courses, participate in hands-on workshops, and access practical training they could not otherwise afford. Every funded farmer walks away with knowledge they can apply to their land the very next season.</p>
@@ -323,7 +321,7 @@
   <div class="page-section">
     <div class="fff-detail">
       <div class="fff-detail-text">
-        <h2>&#127183; Game Production</h2>
+        <h2>Game Production</h2>
         <p>70% of every sale goes into making the game exist. That means paying illustrators and designers to bring every card to life, printing on responsibly sourced card stock, packaging, quality control, and shipping the finished product to your door.</p>
         <p>It also covers the less visible work: game design and playtesting, website development, community management, customer support, and the operational costs of running a small, independent studio. Every card you hold went through dozens of iterations before it earned its place in the deck.</p>
         <p>We are a small team, and this game is made with care &mdash; not by a factory line, but by people who believe that a card game can change how we think about farming, forests, and our future.</p>
@@ -344,19 +342,16 @@
 
     <div class="fff-stories-grid">
       <div class="fff-story">
-        <div class="fff-story-icon">&#127979;</div>
         <h3>First School</h3>
         <p>The first classroom game donation and lesson plan will be delivered at launch. Students will learn about sustainable farming while playing &mdash; and their teacher will have a ready-made curriculum to guide the conversation.</p>
         <div class="fff-story-coming">Coming with launch</div>
       </div>
       <div class="fff-story">
-        <div class="fff-story-icon">&#129340;</div>
         <h3>First Farmer Grant</h3>
         <p>The first farmer bursary &mdash; covering a field day, a workshop, or a full course &mdash; will be awarded once the game launches. Their story starts here.</p>
         <div class="fff-story-coming">Coming with launch</div>
       </div>
       <div class="fff-story">
-        <div class="fff-story-icon">&#128227;</div>
         <h3>Full Transparency</h3>
         <p>Annual reports published to all backers showing how many schools received the game, how many farmers were funded, and the real impact on the ground.</p>
         <div class="fff-story-coming">Annual reports</div>
@@ -380,9 +375,9 @@
         <a href="../index.html" class="tf-logo" style="color:#fff"><svg width="30" height="30" viewBox="0 0 120 120" aria-hidden="true"><g stroke="#FFFFFF" stroke-width="4" opacity=".7"><line x1="30" y1="34" x2="60" y2="26"></line><line x1="60" y1="26" x2="90" y2="36"></line><line x1="60" y1="26" x2="60" y2="54"></line><line x1="60" y1="54" x2="40" y2="76"></line><line x1="60" y1="54" x2="80" y2="78"></line></g><g fill="#FFFFFF"><circle cx="30" cy="34" r="8"></circle><circle cx="90" cy="36" r="8"></circle><circle cx="40" cy="76" r="8"></circle><circle cx="80" cy="78" r="8"></circle></g><circle cx="60" cy="54" r="12" fill="#C6F25A" stroke="#14231A" stroke-width="3"></circle></svg><span>terrafirme</span></a>
         <p>Restoring forests by restoring their connections. Home of The Future Farmer card game.</p>
       </div>
-      <div><h4>The Future Farmer</h4><ul><li><a href="the-game.html">The game</a></li><li><a href="for-schools.html">For schools</a></li><li><a href="expansions.html">Expansions</a></li><li><a href="card-creators.html">Card creators</a></li><li><a href="shop.html">Shop</a></li></ul></div>
       <div><h4>Field station</h4><ul><li><a href="the-grove.html">Field station</a></li><li><a href="biodiversity-monitoring.html">Biodiversity monitoring</a></li><li><a href="the-forest-wall.html">The Forest Wall</a></li><li><a href="future-farm-fund.html">Future Farm Fund</a></li></ul></div>
-      <div><h4>TerraFirme</h4><ul><li><a href="../index.html">Home</a></li><li><a href="../index.html#projects">Projects</a></li><li><a href="blog.html">Field notes</a></li><li><a href="about.html">About</a></li><li><a href="../index.html#contact">Contact</a></li><li><a href="https://www.patreon.com/cw/thefuturefarmer">Patreon</a></li></ul></div>
+      <div><h4>The Future Farmer</h4><ul><li><a href="the-game.html">The game</a></li><li><a href="for-schools.html">For schools</a></li><li><a href="expansions.html">Expansions</a></li><li><a href="card-creators.html">Card creators</a></li><li><a href="about.html">Behind the game</a></li><li><a href="shop.html">Shop</a></li></ul></div>
+      <div><h4>TerraFirme</h4><ul><li><a href="../index.html">Home</a></li><li><a href="../index.html#projects">Projects</a></li><li><a href="blog.html">Field notes</a></li><li><a href="../index.html#developer">Meet the Forester</a></li><li><a href="../index.html#contact">Contact</a></li><li><a href="https://www.patreon.com/cw/thefuturefarmer">Patreon</a></li></ul></div>
     </div>
     <div class="tf-footer-bot"><span>&copy; 2026 TerraFirme &middot; Viseu, Portugal</span><span>Assess &middot; Monitor &middot; Manage &middot; Replicate &middot; Report</span></div>
   </div>
