@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How we get paid for ecosystem services | TerraFirme Field Notes</title>
+<meta name="description" content="How the TerraFirme field station obtained public payments from the EU and the Portuguese state for sustainable land management, and what it takes to qualify.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#FFFFFF;font-family:Inter,system-ui,sans-serif;color:#14231A}
+a{color:inherit;text-decoration:none}
+a:hover{color:#1F5C3A}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#4F6355;margin:0 0 10px}
+h1,h2,h3{font-family:'Source Serif 4',Georgia,serif;font-weight:500;margin:0}
+h1{font-size:clamp(36px,5vw,56px);line-height:1.06;letter-spacing:-.01em}
+.lead{font-size:20px;line-height:1.6;color:#4F6355;margin:20px 0 0}
+.meta{font-size:14px;color:#4F6355;margin-top:22px;display:flex;flex-wrap:wrap;gap:6px 18px}
+.subnav a{padding:10px 0}
+.tl{font-weight:600;font-size:15px;color:#1F5C3A;border-bottom:1.5px solid #1F5C3A33;padding:6px 0}
+.article{max-width:720px;margin:0 auto;padding:0 24px}
+.article h2{font-size:clamp(26px,3vw,34px);line-height:1.15;margin:56px 0 14px;scroll-margin-top:80px}
+.article h3{font-family:Inter,system-ui,sans-serif;font-size:18px;font-weight:600;margin:32px 0 8px}
+.article p,.article li{font-family:'Source Serif 4',Georgia,serif;font-size:19px;line-height:1.7;color:#22352A}
+.article p{margin:0 0 18px}
+.article ul,.article ol{padding-left:1.2em;margin:0 0 18px}
+.article li{margin:0 0 8px}
+.article a{color:#1F5C3A;border-bottom:1px solid #1F5C3A55}
+.article strong{font-weight:600;color:#14231A}
+figure{margin:36px 0}
+figure img{display:block;width:100%;height:auto;border-radius:16px;object-fit:cover;background:#EEF2EC}
+figcaption{font-size:13px;color:#4F6355;margin-top:10px;line-height:1.5}
+.box{background:#F4F6F2;border:1px solid #E1E7DF;border-radius:16px;padding:22px 24px;margin:28px 0}
+.box p,.box li{font-family:Inter,system-ui,sans-serif;font-size:15px;line-height:1.65;color:#22352A}
+.box p:last-child,.box ul:last-child{margin-bottom:0}
+.box .eyebrow{color:#1F5C3A}
+.toc{border-top:1px solid #E1E7DF;border-bottom:1px solid #E1E7DF;padding:18px 0;margin:36px 0 0}
+.toc ol{margin:0;padding-left:1.2em;columns:2;column-gap:32px}
+.toc li{font-family:Inter,system-ui,sans-serif;font-size:15px;line-height:1.5;margin:0 0 6px;break-inside:avoid}
+.toc a{border:0;color:#14231A}
+.steps{counter-reset:s;list-style:none;padding:0!important;margin:24px 0}
+.steps>li{counter-increment:s;position:relative;padding:0 0 0 56px;margin:0 0 26px}
+.steps>li:before{content:counter(s,decimal-leading-zero);position:absolute;left:0;top:4px;font-family:'IBM Plex Mono',monospace;font-size:15px;color:#1F5C3A;border:1px solid #E1E7DF;border-radius:999px;padding:4px 8px;background:#fff}
+.steps>li b{display:block;font-family:Inter,system-ui,sans-serif;font-size:17px;font-weight:600;margin-bottom:4px}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:8px 0 24px}
+td,th{text-align:left;padding:10px 12px;border-bottom:1px solid #E1E7DF;vertical-align:top;line-height:1.5}
+th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#4F6355;font-weight:600}
+.tablewrap{overflow-x:auto;border:1px solid #E1E7DF;border-radius:16px;padding:6px 8px 0;margin:24px 0}
+.sources li{font-family:Inter,system-ui,sans-serif;font-size:14px;line-height:1.55;color:#4F6355}
+.next{display:block;border:1px solid #E1E7DF;border-radius:16px;padding:22px 24px;margin:48px 0 0;background:#fff}
+.next:hover{border-color:#1F5C3A}
+.next span{display:block;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#4F6355;margin-bottom:6px}
+.next b{font-family:'Source Serif 4',Georgia,serif;font-weight:500;font-size:22px;color:#14231A}
+@media(max-width:640px){.toc ol{columns:1}.article p,.article li{font-size:18px}}
+</style>
+</head>
+<body>
+<header style="position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);border-bottom:1px solid #E1E7DF">
+  <nav class="wrap" style="display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between;align-items:center;padding-top:10px;padding-bottom:10px">
+    <a href="../index.html" style="font-family:'Source Serif 4',Georgia,serif;font-size:20px;font-weight:600;color:#1F5C3A">TerraFirme</a>
+    <div class="subnav" style="display:flex;flex-wrap:wrap;gap:4px 24px;font-size:15px;font-weight:500;color:#4F6355">
+      <a href="../index.html#field-notes">Field notes</a><a href="biodiversity-monitoring.html">Monitoring</a><a href="../index.html#projects">All projects</a>
+    </div>
+  </nav>
+</header>
+
+<article>
+  <div class="article" style="padding-top:64px">
+    <p class="eyebrow">Field notes · Funding</p>
+    <h1>How we get paid for ecosystem services</h1>
+    <p class="lead">A restored forest stores carbon, holds soil, slows water and shelters wildlife. Nobody buys those things at a market, but public money can pay for them. The field station receives payments for sustainable land management from the EU and the Portuguese government through the Pedido Único, the yearly single application to IFAP. This is how we got there, and what we learned on the way.</p>
+    <div class="meta"><span>Marcelo Rezende, PhD · Forest engineer</span><span>December 2026</span><span>8 min read</span></div>
+    <nav class="toc" aria-label="Contents">
+      <ol>
+        <li><a href="#what">What payments for ecosystem services are</a></li>
+        <li><a href="#portugal">Where the money comes from in Portugal</a></li>
+        <li><a href="#how">How we qualified, step by step</a></li>
+        <li><a href="#commit">What we commit to in return</a></li>
+        <li><a href="#lessons">Lessons for other landowners</a></li>
+        <li><a href="#sources">Sources</a></li>
+      </ol>
+    </nav>
+  </div>
+
+  <div class="article">
+    <figure>
+      <img src="../images/grove-gallery/grove-08-autumn.jpg" alt="Young native trees in autumn colours on the slope at the field station" width="1200" height="900" style="aspect-ratio:4/3">
+      <figcaption>Autumn on the slope. The services a forest provides, from soil to water to habitat, are what public payments reward.</figcaption>
+    </figure>
+    <div class="box">
+      <p class="eyebrow">The field station</p>
+      <ul>
+        <li><strong>Where:</strong> the granite uplands of Beira Alta, in central Portugal</li>
+        <li><strong>Size:</strong> 10 ha of steep, rocky, dry slope, a former maritime pine monoculture</li>
+        <li><strong>Since 2020:</strong> 5,855 trees planted of more than 21 native species, monitored with volunteers and published as open data</li>
+      </ul>
+    </div>
+
+    <h2 id="what">What payments for ecosystem services are</h2>
+    <p>Payments for ecosystem services reward land managers for benefits that their land provides to everyone else: clean water downstream, carbon kept out of the atmosphere, soil that stays on the hillside, lower fire risk, and habitat for wild species. The idea is simple. If society wants these benefits, it should pay the people who produce them, instead of paying only for timber, crops or meat.</p>
+    <p>For a small restoration project, this matters a great deal. A native oak forest on a dry granite slope will not produce a harvest worth selling for decades. Without some income linked to the services it provides, the only rational choice for most owners is to plant fast-growing pine or eucalyptus, or to abandon the land.</p>
+
+    <h2 id="portugal">Where the money comes from in Portugal</h2>
+    <p>In Portugal there are two main sources of this kind of support:</p>
+    <ul>
+      <li><strong>The EU Common Agricultural Policy.</strong> Portugal's CAP Strategic Plan (PEPAC, 2023–2027) funds afforestation, forest restoration and multi-year environmental commitments, co-financed by the EU and the Portuguese state. Payments are calculated from the costs and income forgone by the land manager. In March 2026 the European Commission approved a further €250 million Portuguese scheme for afforestation and forest restoration, with commitments running for 15 to 20 years.</li>
+      <li><strong>National ecosystem-service programmes.</strong> The Environmental Fund (Fundo Ambiental) runs the Programme for the Remuneration of Ecosystem Services in Rural Areas. Its first phase, in the Serra do Açor and the Tejo International Natural Park, signed 20-year contracts worth about €3.4 million in 2020, paying owners for erosion control, carbon, water regulation, biodiversity and lower fire risk.</li>
+    </ul>
+    <p>Both share the same logic: you commit to managing the land in a way that delivers public benefits, you show that you are doing it, and you are paid for it.</p>
+    <div class="box">
+      <p class="eyebrow">Our route: the Pedido Único</p>
+      <p>The field station is paid through the <strong>Pedido Único</strong>, the single application that farmers and land managers submit to IFAP every year. It is the gateway to the CAP area-based payments under PEPAC, including the environmental and climate interventions that reward sustainable land management. You declare every parcel and what you do on it, and the payments follow from the commitments you take on.</p>
+    </div>
+
+    <h2 id="how">How we qualified, step by step</h2>
+    <ol class="steps">
+      <li><b>Get the land paperwork in order</b><p>Every parcel has to be registered in the land parcel identification system (iSIP) run by IFAP, the Portuguese paying agency, with boundaries and land use that match reality. This took longer than anything else.</p></li>
+      <li><b>Write down the plan</b><p>Funders want to see what you will do and why. Our <a href="forest-management-plan.html">forest management plan</a>, written in the official PGF format, and our <a href="restoration-steps-portugal.html">restoration steps</a> gave them a clear, checkable plan.</p></li>
+      <li><b>Join a producer organisation</b><p>Our local forest producers' association helped us read the rules, prepare the application and meet the technical requirements. See <a href="producer-organisations.html">why we are members</a>.</p></li>
+      <li><b>Submit the Pedido Único every year</b><p>The single application opens once a year, usually in spring, for a few weeks. Being ready beforehand, with parcels, maps and plan up to date, is what makes the difference. Miss the window and you miss the year.</p></li>
+      <li><b>Show the results</b><p>We keep a public record of what we plant and what returns. Our <a href="biodiversity-monitoring.html">open biodiversity monitoring</a> makes it easy for anyone, including an inspector, to see that the land is changing.</p></li>
+    </ol>
+
+    <h2 id="commit">What we commit to in return</h2>
+    <p>Public money comes with obligations, and they are worth taking seriously because they last for years:</p>
+    <ul>
+      <li>keep and look after the native trees we plant, replacing those that fail;</li>
+      <li>manage fuel and keep the property in line with fire-prevention rules;</li>
+      <li>avoid practices that work against the goal, such as clear-cutting or converting land back to monoculture;</li>
+      <li>keep records and accept checks on the ground.</li>
+    </ul>
+
+    <h2 id="lessons">Lessons for other landowners</h2>
+    <ul>
+      <li><strong>Start with the paperwork.</strong> Registry and parcel problems are the most common reason applications stall.</li>
+      <li><strong>Do not go alone.</strong> Producer organisations and forest technicians know the calls and the pitfalls.</li>
+      <li><strong>Monitor from day one.</strong> Evidence collected for your own learning is the same evidence funders ask for.</li>
+      <li><strong>Treat it as a contract, not a grant.</strong> You are being paid to deliver something over many years. Plan your time and money for the whole period.</li>
+    </ul>
+
+    <h2 id="sources">Sources</h2>
+    <ol class="sources">
+      <li>Portugal, PEPAC: Plano Estratégico da Política Agrícola Comum 2023–2027, GPP.</li>
+      <li>Government of Portugal, "Comissão Europeia autoriza apoio de 250 milhões de euros para a floresta portuguesa", 30 March 2026.</li>
+      <li>Government of Portugal, "Serviços dos Ecossistemas na Serra do Açor e no Tejo Internacional recebem 3,4 milhões de euros do Fundo Ambiental", 21 March 2020.</li>
+      <li>Council of Ministers Resolution 121/2019: Programme for the Remuneration of Ecosystem Services in Rural Areas.</li>
+    </ol>
+
+    <a class="next" href="producer-organisations.html"><span>Also in Field notes</span><b>Why we belong to producer organisations →</b></a>
+  </div>
+</article>
+
+
+<footer style="background:#14231A;color:#C9D4CC;margin-top:80px">
+  <div class="wrap" style="padding-top:40px;padding-bottom:32px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:13px">
+    <a href="../index.html" style="color:#fff">← Back to TerraFirme</a><span>© 2026 TerraFirme · Viseu, Portugal</span>
+  </div>
+</footer>
+</body>
+</html>
