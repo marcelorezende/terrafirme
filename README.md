@@ -39,7 +39,6 @@ terrafirme-website/
 ├── librarian.dc.html                   The AI-Librarian (agent profile + skill tree)
 ├── The Grove - Network Channels.dc.html  Interactive species-interaction graph
 ├── base_code.html                      Self-contained build of the graph (offline)
-├── TFFF Patreon Post.dc.html           Paid-post package mock-up
 ├── TerraFirme - Living Network.dc.html Brand guideline (chosen direction)
 ├── TerraFirme Identity.dc.html         Identity board (two directions explored)
 ├── grove-network.js                    Network dataset (species + channels)
@@ -74,9 +73,5 @@ records are licensed **CC-BY-NC** by their authors. See
 Content, design and code in this repository: **CC-BY-NC 4.0**.
 Attribution: *TerraFirme · The Future Farmer (2026)*.
 See `LICENSE`.
-
-## Links
-
-- Community: https://www.patreon.com/cw/thefuturefarmer
 
 <!-- Last published: 2026-12-14 -->
