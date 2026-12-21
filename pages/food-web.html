@@ -46,6 +46,22 @@
   .legend-label { font-size: 11px; color: #C9D4CC; }
   .legend-count { font-size: 10px; color: #8A9B8F; margin-left: auto; }
 
+  #legend-toggle {
+    display: none; width: 100%; background: none; border: 0; padding: 0;
+    color: #C9D4CC; font: 600 11px Inter, system-ui, sans-serif; text-transform: uppercase;
+    letter-spacing: 1px; cursor: pointer; align-items: center; justify-content: space-between; gap: 10px;
+  }
+  #legend-toggle .chev { transition: transform .2s; font-size: 12px; }
+  #legend.open #legend-toggle .chev { transform: rotate(180deg); }
+  @media (max-width: 640px) {
+    #legend { bottom: 12px; left: 12px; min-width: 0; padding: 10px 14px; max-height: calc(100vh - 140px); }
+    #legend-toggle { display: flex; }
+    #legend-body { display: none; margin-top: 10px; }
+    #legend.open { min-width: 200px; z-index: 11; }
+    #legend.open #legend-body { display: block; }
+    #stats { bottom: 12px; right: 12px; padding: 8px 10px; }
+  }
+
   #info-panel {
     position: absolute; top: 80px; right: 20px;
     background: rgba(20,35,26,0.93); border: 1px solid #2A3D31;
@@ -760,7 +776,8 @@ Object.entries(GROUPS).sort((a,b)=>a[1].order-b[1].order).filter(([n])=>gc[n]).f
 lh+='<h3 style="margin-top:10px">Relationships</h3>';
 [["feeds_on","Feeds on","#ff6b6b"],["pollinates","Pollinates","#ffd93d"],["mycorrhizal","Mycorrhizal","#2ecc71"],["decomposes","Decomposes","#9b59b6"],["parasitizes","Parasitizes","#4ecdc4"],["tends","Tends/farms","#ff9800"]]
 .forEach(([,l,c])=>{lh+=`<div class="legend-item"><span class="legend-dot" style="background:${c};width:14px;height:3px;border-radius:1px"></span><span class="legend-label">${l}</span></div>`;});
-document.getElementById("legend").innerHTML=lh;
+document.getElementById("legend").innerHTML='<button type="button" id="legend-toggle" aria-expanded="false" aria-controls="legend-body">Legend <span class="chev">&#9662;</span></button><div id="legend-body">'+lh+'</div>';
+document.getElementById("legend-toggle").addEventListener("click",function(){const lg=document.getElementById("legend");const o=lg.classList.toggle("open");this.setAttribute("aria-expanded",o);});
 document.querySelectorAll(".legend-item[data-group]").forEach(el=>{
   el.addEventListener("click",()=>{const gr=el.dataset.group;const ids=new Set(S.filter(s=>s.group===gr).map(s=>s.id));
   node.classed("highlighted",n=>ids.has(n.id)).classed("dimmed",n=>!ids.has(n.id));link.classed("dimmed",true).classed("highlighted",false);});
