@@ -29,8 +29,8 @@
     <div style="display:flex;align-items:center;gap:13px;">
       <svg width="30" height="30" viewBox="0 0 120 120"><g stroke="#2FB45C" stroke-width="3" opacity=".7"><line x1="30" y1="34" x2="60" y2="26"/><line x1="60" y1="26" x2="90" y2="36"/><line x1="60" y1="26" x2="60" y2="54"/><line x1="60" y1="54" x2="40" y2="76"/><line x1="60" y1="54" x2="80" y2="78"/></g><g fill="#2FB45C"><circle cx="30" cy="34" r="7"/><circle cx="90" cy="36" r="7"/><circle cx="40" cy="76" r="7"/><circle cx="80" cy="78" r="7"/></g><circle cx="60" cy="54" r="11" fill="#C6F25A"/></svg>
       <div>
-        <div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:18px;letter-spacing:-.02em;line-height:1;">Network Channels</div>
-        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;color:#5e7d66;margin-top:4px;">THE GROVE · MATELA — 273 obs · 175 taxa · 53 mapped into the seed network</div>
+        <div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:18px;letter-spacing:-.02em;line-height:1;">Network Connections</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;color:#5e7d66;margin-top:4px;">FIELD STATION · 273 observations · 175 taxa · 53 species in the network</div>
       </div>
     </div>
     <div style="display:flex;align-items:center;gap:22px;">
@@ -225,7 +225,7 @@ class Component extends DCLogic {
           h('div',{style:{display:'flex',gap:10}},
             h('button',{onClick:()=>this.vote(c,'a'),style:{flex:1,background:'#C6F25A',color:'#0E1C13',border:'none',padding:'12px',borderRadius:8,fontFamily:"'IBM Plex Mono',monospace",fontSize:11,letterSpacing:'.06em',fontWeight:600,cursor:'pointer'}},'✓ AGREE  '+v.a),
             h('button',{onClick:()=>this.vote(c,'d'),style:{flex:1,background:'transparent',color:'#FF6A45',border:'1px solid #FF6A4577',padding:'12px',borderRadius:8,fontFamily:"'IBM Plex Mono',monospace",fontSize:11,letterSpacing:'.06em',cursor:'pointer'}},'✕ DISAGREE  '+v.d)),
-          h('p',{style:{fontSize:11.5,lineHeight:1.6,color:'#5e7d66',margin:'16px 0 0'}},'Like an iNaturalist identification, a channel becomes ',h('span',{style:{color:'#C6F25A'}},'Research grade'),' at ≥4 agreements with ≥2/3 consensus.')));
+          h('p',{style:{fontSize:11.5,lineHeight:1.6,color:'#5e7d66',margin:'16px 0 0'}},'As with an identification on iNaturalist, a channel becomes ',h('span',{style:{color:'#C6F25A'}},'Research grade'),' when it has at least four agreements and at least two thirds of all reviews agree.')));
     } else if(st.selNode){
       const n=byId[st.selNode]; const tax=TAXON[n.taxon]||TAXON.Animalia; const chs=incident(n.id);
       panel=h('div',{style:{padding:'22px'}},
@@ -236,7 +236,7 @@ class Component extends DCLogic {
         h('div',{style:{display:'flex',gap:10,margin:'14px 0 20px'}},
           h('span',{style:{fontFamily:"'IBM Plex Mono',monospace",fontSize:10,letterSpacing:'.06em',color:n.idGrade==='research'?'#C6F25A':'#E0A23C',border:'1px solid '+(n.idGrade==='research'?'#C6F25A55':'#E0A23C55'),borderRadius:999,padding:'4px 10px'}},n.idGrade==='research'?'RESEARCH-GRADE ID':'ID NEEDS CONFIRMATION'),
           h('span',{style:{fontFamily:"'Space Mono',monospace",fontSize:11,color:'#7d9a83',alignSelf:'center'}},n.n+' obs · deg '+n.deg)),
-        h('div',{style:{fontFamily:"'IBM Plex Mono',monospace",fontSize:10,letterSpacing:'.12em',color:'#5e7d66',marginBottom:10}},'HARMONIZED METADATA'),
+        h('div',{style:{fontFamily:"'IBM Plex Mono',monospace",fontSize:10,letterSpacing:'.12em',color:'#5e7d66',marginBottom:10}},'SPECIES DATA'),
         h('div',{style:{border:'1px solid #234231',borderRadius:8,overflow:'hidden',marginBottom:18}},Object.entries(this.metaOf(n)).map(([k,v],i)=>h('div',{key:k,style:{display:'flex',justifyContent:'space-between',gap:12,padding:'8px 12px',background:i%2?'#0b1610':'#0A140E',fontFamily:"'IBM Plex Mono',monospace",fontSize:10.5}},h('span',{style:{color:'#5e7d66'}},k),h('span',{style:{color:'#cdd8cf',textAlign:'right'}},String(v))))),
         n.agent?h('div',null,
           h('div',{style:{fontFamily:"'IBM Plex Mono',monospace",fontSize:10,letterSpacing:'.12em',color:'#5e7d66',marginBottom:10}},'ACCESS PROFILE'),
@@ -255,16 +255,16 @@ class Component extends DCLogic {
     } else {
       const animals=G.species.filter(s=>s.taxon!=='Plantae').length;
       panel=h('div',{style:{padding:'22px'}},
-        h('div',{style:{fontFamily:"'IBM Plex Mono',monospace",fontSize:10,letterSpacing:'.14em',color:'#5e7d66',marginBottom:14}},'ABOUT THIS GRAPH'),
-        h('p',{style:{fontSize:13.5,lineHeight:1.7,color:'#cdd8cf',margin:'0 0 10px'}},'These 53 nodes are the ',h('span',{style:{color:'#EFF1E9'}},'seed network'),' — species mapped into validatable interactions so far, drawn from 273 observations of 175 taxa at The Grove. Every edge is a ',h('span',{style:{color:'#C6F25A'}},'channel'),' — a described, community-validated interaction.'),
-        h('p',{style:{fontSize:13.5,lineHeight:1.7,color:'#b6c5b8',margin:'0 0 20px'}},'iNaturalist validates a species ID; here the community validates the ',h('span',{style:{color:'#EFF1E9'}},'interaction'),'. Click any channel to read its evidence and vote it toward research grade.'),
+        h('div',{style:{fontFamily:"'IBM Plex Mono',monospace",fontSize:10,letterSpacing:'.14em',color:'#5e7d66',marginBottom:14}},'ABOUT THIS NETWORK'),
+        h('p',{style:{fontSize:13.5,lineHeight:1.7,color:'#cdd8cf',margin:'0 0 10px'}},'The 53 species shown here form the ',h('span',{style:{color:'#EFF1E9'}},'initial network'),'. They were selected from 273 observations of 175 taxa at the field station, because their interactions can be reviewed. Each link is a ',h('span',{style:{color:'#C6F25A'}},'channel'),', which is a described interaction that the community can review.'),
+        h('p',{style:{fontSize:13.5,lineHeight:1.7,color:'#b6c5b8',margin:'0 0 20px'}},'On iNaturalist, the community confirms the identification of a species. On this platform, it reviews the ',h('span',{style:{color:'#EFF1E9'}},'interaction'),' between species. Select a channel to read the evidence and to agree or disagree with it.'),
         h('div',{style:{display:'grid',gridTemplateColumns:'1fr 1fr',gap:1,background:'#234231',border:'1px solid #234231',borderRadius:10,overflow:'hidden',marginBottom:22}},
-          [['NODES MAPPED',G.species.length,'#EFF1E9'],['OBSERVED TAXA',175,'#EFF1E9'],['OBSERVATIONS',273,'#EFF1E9'],['RESEARCH-GRADE CH.',rgCount,'#C6F25A']].map((s,i)=>h('div',{key:i,style:{background:'#0b1610',padding:'14px 16px'}},h('div',{style:{fontFamily:"'Space Mono',monospace",fontSize:22,color:s[2]}},s[1]),h('div',{style:{fontFamily:"'IBM Plex Mono',monospace",fontSize:9,color:'#5e7d66',letterSpacing:'.1em',marginTop:2}},s[0])))),
+          [['SPECIES IN NETWORK',G.species.length,'#EFF1E9'],['OBSERVED TAXA',175,'#EFF1E9'],['OBSERVATIONS',273,'#EFF1E9'],['RESEARCH-GRADE CHANNELS',rgCount,'#C6F25A']].map((s,i)=>h('div',{key:i,style:{background:'#0b1610',padding:'14px 16px'}},h('div',{style:{fontFamily:"'Space Mono',monospace",fontSize:22,color:s[2]}},s[1]),h('div',{style:{fontFamily:"'IBM Plex Mono',monospace",fontSize:9,color:'#5e7d66',letterSpacing:'.1em',marginTop:2}},s[0])))),
         h('div',{style:{fontFamily:"'IBM Plex Mono',monospace",fontSize:10,letterSpacing:'.12em',color:'#5e7d66',marginBottom:12}},'TAXA'),
         h('div',{style:{display:'flex',flexDirection:'column',gap:8,marginBottom:22}},Object.keys(TAXON).map(k=>h('div',{key:k,style:{display:'flex',alignItems:'center',gap:9,fontSize:12.5,color:'#b6c5b8'}},taxDot(k),TAXON[k].label))),
         h('div',{style:{fontFamily:"'IBM Plex Mono',monospace",fontSize:10,letterSpacing:'.12em',color:'#5e7d66',marginBottom:12}},'VALIDATION GRADE'),
         h('div',{style:{display:'flex',flexDirection:'column',gap:9}},Object.keys(GRADE).map(k=>h('div',{key:k,style:{display:'flex',alignItems:'center',gap:9,fontSize:12.5,color:'#b6c5b8'}},h('svg',{width:26,height:8},h('line',{x1:0,y1:4,x2:26,y2:4,stroke:GRADE[k].c,strokeWidth:2.5,strokeDasharray:GRADE[k].dash})),GRADE[k].label))),
-        h('button',{onClick:()=>this.resetVotes(),style:{marginTop:24,background:'none',border:'1px solid #234231',color:'#5e7d66',padding:'9px 14px',borderRadius:6,fontFamily:"'IBM Plex Mono',monospace",fontSize:10,letterSpacing:'.08em',cursor:'pointer'}},'RESET MY VOTES'));
+        h('button',{onClick:()=>this.resetVotes(),style:{marginTop:24,background:'none',border:'1px solid #234231',color:'#5e7d66',padding:'9px 14px',borderRadius:6,fontFamily:"'IBM Plex Mono',monospace",fontSize:10,letterSpacing:'.08em',cursor:'pointer'}},'RESET MY REVIEWS'));
     }
 
     return { sCount:G.species.length, cCount:G.channels.length, rgCount, filterbar, graph, panel };

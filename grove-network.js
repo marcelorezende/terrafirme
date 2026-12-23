@@ -102,7 +102,7 @@ window.GROVE = (function () {
   const C = (a,b,type,desc,agree,disagree,ev) => ({ id:a+'__'+b, a, b, type, desc, agree, disagree, ev: ev||'' });
   const channels = [
     // gall / mining on oak — strongly evidenced
-    C('Andricus quercustozae','Quercus suber','gall','Larvae induce woody "oak apple" galls on cork-oak buds, diverting plant resources to the developing wasp.',6,0,'Obs of A. quercustozae on Quercus, The Grove'),
+    C('Andricus quercustozae','Quercus suber','gall','Larvae induce woody "oak apple" galls on cork-oak buds, diverting plant resources to the developing wasp.',6,0,'Obs of A. quercustozae on Quercus, field station'),
     C('Neuroterus quercusbaccarum','Quercus pyrenaica','gall','Asexual generation forms flat "spangle" galls on the underside of oak leaves.',5,0,''),
     C('Phyllonorycter quercifoliella','Quercus suber','mining','Larva mines between the leaf surfaces of oak, leaving a tentiform blotch mine.',3,1,''),
     // host-plant herbivory — noted in observations
