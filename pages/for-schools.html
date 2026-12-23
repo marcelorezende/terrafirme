@@ -155,22 +155,22 @@
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1rem">
         <div>
           <label style="font-family:var(--fb);font-weight:600;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;display:block;margin-bottom:.3rem;color:var(--fg)">Your name</label>
-          <input type="text" name="name" required style="width:100%;padding:.7rem;border:1px solid var(--parch);border-radius:8px;font-family:var(--fb);font-size:.9rem">
+          <input type="text" maxlength="200" name="name" required style="width:100%;padding:.7rem;border:1px solid var(--parch);border-radius:8px;font-family:var(--fb);font-size:.9rem">
         </div>
         <div>
           <label style="font-family:var(--fb);font-weight:600;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;display:block;margin-bottom:.3rem;color:var(--fg)">Role</label>
-          <input type="text" name="role" placeholder="Teacher, head, coordinator..." required style="width:100%;padding:.7rem;border:1px solid var(--parch);border-radius:8px;font-family:var(--fb);font-size:.9rem">
+          <input type="text" maxlength="200" name="role" placeholder="Teacher, head, coordinator..." required style="width:100%;padding:.7rem;border:1px solid var(--parch);border-radius:8px;font-family:var(--fb);font-size:.9rem">
         </div>
       </div>
 
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1rem">
         <div>
           <label style="font-family:var(--fb);font-weight:600;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;display:block;margin-bottom:.3rem;color:var(--fg)">School name</label>
-          <input type="text" name="school" required style="width:100%;padding:.7rem;border:1px solid var(--parch);border-radius:8px;font-family:var(--fb);font-size:.9rem">
+          <input type="text" maxlength="200" name="school" required style="width:100%;padding:.7rem;border:1px solid var(--parch);border-radius:8px;font-family:var(--fb);font-size:.9rem">
         </div>
         <div>
           <label style="font-family:var(--fb);font-weight:600;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;display:block;margin-bottom:.3rem;color:var(--fg)">Country / region</label>
-          <input type="text" name="country" required style="width:100%;padding:.7rem;border:1px solid var(--parch);border-radius:8px;font-family:var(--fb);font-size:.9rem">
+          <input type="text" maxlength="200" name="country" required style="width:100%;padding:.7rem;border:1px solid var(--parch);border-radius:8px;font-family:var(--fb);font-size:.9rem">
         </div>
       </div>
 
@@ -181,16 +181,16 @@
 
       <div style="margin-bottom:1rem">
         <label style="font-family:var(--fb);font-weight:600;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;display:block;margin-bottom:.3rem;color:var(--fg)">Age group &amp; class size</label>
-        <input type="text" name="ages" placeholder="e.g. 10&ndash;12 year olds, two classes of 24" style="width:100%;padding:.7rem;border:1px solid var(--parch);border-radius:8px;font-family:var(--fb);font-size:.9rem">
+        <input type="text" maxlength="200" name="ages" placeholder="e.g. 10&ndash;12 year olds, two classes of 24" style="width:100%;padding:.7rem;border:1px solid var(--parch);border-radius:8px;font-family:var(--fb);font-size:.9rem">
       </div>
 
       <div style="margin-bottom:1.2rem">
-        <label style="font-family:var(--fb);font-weight:600;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;display:block;margin-bottom:.3rem;color:var(--fg)">How would you like to partner?</label>
-        <textarea name="message" rows="4" placeholder="Tell us about your curriculum goals, what subjects you teach, and how the game would fit in..." style="width:100%;padding:.7rem;border:1px solid var(--parch);border-radius:8px;font-family:var(--fb);font-size:.9rem;resize:vertical"></textarea>
+        <label style="font-family:var(--fb);font-weight:600;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;display:block;margin-bottom:.3rem;color:var(--fg)">How would you like to partner? (up to 500 characters)</label>
+        <textarea maxlength="500" name="message" rows="4" placeholder="Tell us about your curriculum goals, what subjects you teach, and how the game would fit in..." style="width:100%;padding:.7rem;border:1px solid var(--parch);border-radius:8px;font-family:var(--fb);font-size:.9rem;resize:vertical"></textarea>
       </div>
 
       <button type="submit" class="btn btn-g" style="width:100%">Send Partnership Request &rarr;</button>
-      <p style="font-family:var(--fb);font-size:.75rem;color:var(--inks);opacity:.5;margin-top:.8rem;text-align:center">We&rsquo;ll get back to you within two weeks. No spam, ever.</p>
+      <p style="font-family:var(--fb);font-size:.75rem;color:var(--inks);opacity:.5;margin-top:.8rem;text-align:center">We&rsquo;ll get back to you within two weeks. No spam, ever. We use your details only to answer you, and we store them in Brevo, our email service.</p>
     </form>
   </div>
 </div>
@@ -224,7 +224,7 @@
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1rem">
         <div>
           <label style="font-family:var(--fb);font-weight:600;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;display:block;margin-bottom:.3rem;color:var(--fg)">Your name</label>
-          <input type="text" name="nominator" required style="width:100%;padding:.7rem;border:1px solid var(--parch);border-radius:8px;font-family:var(--fb);font-size:.9rem">
+          <input type="text" maxlength="200" name="nominator" required style="width:100%;padding:.7rem;border:1px solid var(--parch);border-radius:8px;font-family:var(--fb);font-size:.9rem">
         </div>
         <div>
           <label style="font-family:var(--fb);font-weight:600;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;display:block;margin-bottom:.3rem;color:var(--fg)">Your email</label>
@@ -235,26 +235,26 @@
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1rem">
         <div>
           <label style="font-family:var(--fb);font-weight:600;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;display:block;margin-bottom:.3rem;color:var(--fg)">School name</label>
-          <input type="text" name="recSchool" required style="width:100%;padding:.7rem;border:1px solid var(--parch);border-radius:8px;font-family:var(--fb);font-size:.9rem">
+          <input type="text" maxlength="200" name="recSchool" required style="width:100%;padding:.7rem;border:1px solid var(--parch);border-radius:8px;font-family:var(--fb);font-size:.9rem">
         </div>
         <div>
           <label style="font-family:var(--fb);font-weight:600;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;display:block;margin-bottom:.3rem;color:var(--fg)">City &amp; country</label>
-          <input type="text" name="recLocation" required style="width:100%;padding:.7rem;border:1px solid var(--parch);border-radius:8px;font-family:var(--fb);font-size:.9rem">
+          <input type="text" maxlength="200" name="recLocation" required style="width:100%;padding:.7rem;border:1px solid var(--parch);border-radius:8px;font-family:var(--fb);font-size:.9rem">
         </div>
       </div>
 
       <div style="margin-bottom:1rem">
         <label style="font-family:var(--fb);font-weight:600;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;display:block;margin-bottom:.3rem;color:var(--fg)">School contact (optional)</label>
-        <input type="text" name="recContact" placeholder="Website, teacher email, or phone &mdash; anything we can use to reach them" style="width:100%;padding:.7rem;border:1px solid var(--parch);border-radius:8px;font-family:var(--fb);font-size:.9rem">
+        <input type="text" maxlength="200" name="recContact" placeholder="Website, teacher email, or phone &mdash; anything we can use to reach them" style="width:100%;padding:.7rem;border:1px solid var(--parch);border-radius:8px;font-family:var(--fb);font-size:.9rem">
       </div>
 
       <div style="margin-bottom:1.2rem">
-        <label style="font-family:var(--fb);font-weight:600;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;display:block;margin-bottom:.3rem;color:var(--fg)">Why this school?</label>
-        <textarea name="recReason" rows="5" required placeholder="What makes them special? What are their circumstances? What would donated decks mean for their students?" style="width:100%;padding:.7rem;border:1px solid var(--parch);border-radius:8px;font-family:var(--fb);font-size:.9rem;resize:vertical"></textarea>
+        <label style="font-family:var(--fb);font-weight:600;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;display:block;margin-bottom:.3rem;color:var(--fg)">Why this school? (up to 500 characters)</label>
+        <textarea maxlength="500" name="recReason" rows="5" required placeholder="What makes them special? What are their circumstances? What would donated decks mean for their students?" style="width:100%;padding:.7rem;border:1px solid var(--parch);border-radius:8px;font-family:var(--fb);font-size:.9rem;resize:vertical"></textarea>
       </div>
 
       <button type="submit" class="btn btn-o" style="width:100%">Submit Recommendation &rarr;</button>
-      <p style="font-family:var(--fb);font-size:.75rem;color:var(--inks);opacity:.5;margin-top:.8rem;text-align:center">We review every nomination with care. You&rsquo;ll hear back from us.</p>
+      <p style="font-family:var(--fb);font-size:.75rem;color:var(--inks);opacity:.5;margin-top:.8rem;text-align:center">We review every nomination with care. You&rsquo;ll hear back from us. We use your details only to answer you, and we store them in Brevo, our email service.</p>
     </form>
   </div>
 </div>
@@ -262,20 +262,41 @@
 <script>
 // The site has no server, so each form opens a ready-to-send email in the visitor's own email app
 var CONTACT='contact@thefuturefarmercardgame.com';
-function emailForm(e,subject){
-  e.preventDefault();
-  var form=e.target,lines=[];
-  form.querySelectorAll('input,textarea').forEach(function(el){
-    if(el.value.trim())lines.push(el.parentNode.querySelector('label').textContent+': '+el.value.trim());
-  });
+// Brevo form "Website school requests": saves the answers and emails CONTACT.
+// Brevo refuses text over 200 characters (500 in SCHOOL_MESSAGE), so the fields have the same maxlength.
+var SCHOOL_ENDPOINT='https://2faee729.sibforms.com/serve/MUIFAK-mRMf6lwcDr2sA6dvWPq7S9MPUC63UavC7Zl-ZCkutwgpqpD2tu1wATKxNBSGBQYYh8ZDP_rUxU7yzTsJ_IYIWjbEiNlNwslTd1ZU6gkyxgIXHhTGmsXhmHYiUy8xCjBX2whyNbq29aLL9-1F45uAVcXCYOKeGkQcGnzZIa03hrywJa2xUgbcJLHh0Ryy9aNzIi0qNEakkKw==';
+function formNote(form,text){
   var note=form.querySelector('.form-note');
   if(!note){note=document.createElement('p');note.className='form-note';note.setAttribute('role','status');
     note.style.cssText='font-family:var(--fb);font-size:.9rem;line-height:1.6;color:var(--fg);margin-top:1rem;text-align:center';form.appendChild(note)}
-  note.textContent='Your email app should now open with your answers filled in. Please press Send there to finish. If nothing opens, write to '+CONTACT+'.';
-  location.href='mailto:'+CONTACT+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(lines.join('\r\n\r\n'));
+  note.textContent=text;
 }
-function submitPartner(e){emailForm(e,'Partner school request: '+e.target.school.value)}
-function submitRecommend(e){emailForm(e,'School nomination: '+e.target.recSchool.value)}
+async function sendSchoolForm(e,fields){
+  e.preventDefault();
+  var form=e.target,btn=form.querySelector('button[type=submit]');
+  // email_address_check is Brevo's spam trap and stays empty
+  var body=new URLSearchParams(Object.assign({email_address_check:'',locale:'en'},fields));
+  btn.disabled=true;formNote(form,'Sending\u2026');
+  try{
+    // Brevo's reply can't be read from another site, so only a network failure is reported
+    await fetch(SCHOOL_ENDPOINT+'?isAjax=1',{method:'POST',mode:'no-cors',body:body});
+    form.reset();
+    formNote(form,'Thank you. Your message has been sent, and we will reply by email.');
+  }catch(err){
+    formNote(form,'Your message could not be sent. Please try again, or write to '+CONTACT+'.');
+  }
+  btn.disabled=false;
+}
+function submitPartner(e){
+  var f=e.target.elements;
+  sendSchoolForm(e,{SCHOOL_REQUEST:'Partner school request',NAME:f.name.value,EMAIL:f.email.value,SCHOOL:f.school.value,
+    COUNTRY:f.country.value,SCHOOL_ROLE:f.role.value,SCHOOL_DETAILS:f.ages.value,SCHOOL_MESSAGE:f.message.value});
+}
+function submitRecommend(e){
+  var f=e.target.elements;
+  sendSchoolForm(e,{SCHOOL_REQUEST:'School nomination',NAME:f.nominator.value,EMAIL:f.nominatorEmail.value,SCHOOL:f.recSchool.value,
+    COUNTRY:f.recLocation.value,SCHOOL_ROLE:'',SCHOOL_DETAILS:f.recContact.value,SCHOOL_MESSAGE:f.recReason.value});
+}
 </script>
 
 <!-- CTA -->
