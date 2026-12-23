@@ -91,10 +91,10 @@ th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#4F6355;fo
     <button class="tf-burger" type="button" aria-label="Menu" onclick="this.nextElementSibling.classList.toggle('open')">Menu</button>
     <div class="tf-links">
       <a href="../index.html#projects">Projects</a>
-      <div class="tf-drop"><a tabindex="0">Field station</a><div class="tf-drop-menu"><a href="the-grove.html">Field station</a><a href="biodiversity-monitoring.html" aria-current="page">Biodiversity monitoring</a><a href="the-forest-wall.html">The Forest Wall</a><a href="future-farm-fund.html">Future Farm Fund</a></div></div>
-      <div class="tf-drop"><a tabindex="0">The Future Farmer</a><div class="tf-drop-menu"><a href="the-game.html">The game</a><a href="for-schools.html">For schools</a><a href="expansions.html">Expansions</a><a href="card-creators.html">Card creators</a><a href="about.html">Behind the game</a><a href="shop.html">Shop</a></div></div>
+      <div class="tf-drop"><a tabindex="0">Field station</a><div class="tf-drop-menu"><a href="the-grove.html">Field station</a><a href="biodiversity-monitoring.html" aria-current="page">Biodiversity monitoring</a></div></div>
+      <div class="tf-drop"><a tabindex="0">The Future Farmer</a><div class="tf-drop-menu"><a href="the-game.html">The game</a><a href="for-schools.html">For schools</a><a href="shop.html">Shop</a></div></div>
       <a href="blog.html">Field notes</a>
-      <a href="../index.html#developer">Meet the Forester</a>
+      <a href="meet-the-forester.html">Meet the Forester</a>
       <a class="tf-cta" href="../index.html#contact">Get in touch</a>
     </div>
   </nav>
@@ -111,14 +111,14 @@ th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#4F6355;fo
   <div class="wrap">
     <p class="eyebrow">Open data · Field station, Portugal</p>
     <h1>Biodiversity Monitoring</h1>
-    <p class="lead">Every species we record at the field station goes to iNaturalist, where the community confirms the identification. We then link species through their ecological interactions, and each link is validated the same way, so the network grows from evidence anyone can check.</p>
+    <p class="lead">Every species recorded at the field station is uploaded to iNaturalist, where the community confirms its identification. Species are then linked through their ecological interactions, and each link is reviewed in the same way. As a result, the network is based on evidence that anyone can verify.</p>
     <div class="stats" id="kpis">
       <div class="card stat"><b id="k-obs">273</b><span>Observations</span></div>
       <div class="card stat"><b id="k-sp">175</b><span>Taxa recorded</span></div>
       <div class="card stat"><b id="k-ns">37</b><span>Species confirmed (research grade)</span></div>
       <div class="card stat"><b id="k-rg">–</b><span>Research-grade observations</span></div>
     </div>
-    <p class="note" id="k-src" style="margin-top:10px">Figures from the last data snapshot. Live figures load from iNaturalist when available.</p>
+    <p class="note" id="k-src" style="margin-top:10px">Figures are from the last data snapshot. Live figures load from iNaturalist when available.</p>
   </div>
 </section>
 
@@ -126,7 +126,7 @@ th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#4F6355;fo
   <div class="wrap">
     <p class="eyebrow">Live from iNaturalist</p>
     <h2>Latest observations</h2>
-    <p class="muted" style="max-width:680px;line-height:1.65;margin:0">The field station's iNaturalist project collects every record. Click an observation to see it, add an identification or comment on iNaturalist.</p>
+    <p class="muted" style="max-width:680px;line-height:1.65;margin:0">The iNaturalist project of the field station brings together all records. Select an observation to view it, add an identification or comment on iNaturalist.</p>
     <div class="obs" id="obs"><p class="note" style="grid-column:1/-1">Loading observations…</p></div>
     <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:24px">
       <a class="btn p" href="https://www.inaturalist.org/projects/thegrove" target="_blank" rel="noopener">Open the project on iNaturalist</a>
@@ -138,23 +138,23 @@ th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#4F6355;fo
 <section id="camera">
   <div class="wrap">
     <p class="eyebrow">Wildlife camera</p>
-    <h2>From the camera traps</h2>
-    <p class="muted" style="max-width:680px;line-height:1.65;margin:0 0 24px">Footage from the wildlife cameras at the field station. Mammals and ground birds recorded this way are uploaded to iNaturalist like any other observation.</p>
+    <h2>Camera-trap observations</h2>
+    <p class="muted" style="max-width:680px;line-height:1.65;margin:0 0 24px">Wildlife cameras record mammals and ground birds at the field station. These records are uploaded to iNaturalist in the same way as other observations.</p>
     <div class="card" style="overflow:hidden;max-width:960px">
       <div style="position:relative;aspect-ratio:16/9;background:#14231A">
         <iframe src="https://www.youtube-nocookie.com/embed/UOOJ20hhdK8?rel=0" title="Wildlife camera footage from the field station" style="position:absolute;inset:0;width:100%;height:100%;border:0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
       </div>
     </div>
     <p class="note" style="margin-top:10px"><a class="tl" href="https://www.youtube.com/watch?v=UOOJ20hhdK8" target="_blank" rel="noopener">Watch on YouTube →</a></p>
-    <p class="muted" style="max-width:680px;line-height:1.65;margin:20px 0 0">New: <a class="tl" href="under-the-oak.html">Under the Oak</a>, a film of 120 camera videos from 2022 and 2024, with a count of every animal we saw.</p>
+    <p class="muted" style="max-width:680px;line-height:1.65;margin:20px 0 0">The article <a class="tl" href="under-the-oak.html">Under the Oak</a> presents 120 camera-trap videos from 2022 and 2024, and the number of times each animal was observed.</p>
   </div>
 </section>
 
 <section id="network">
   <div class="wrap">
     <p class="eyebrow">Species interaction network</p>
-    <h2>The network</h2>
-    <p class="muted" style="max-width:720px;line-height:1.65;margin:0 0 24px">A 3D view of every species recorded at the station, sized by observations and coloured by group, joined by interaction channels coloured by type. Solid lines are research grade, dashed lines still need review. Drag to turn it, pan and zoom to explore, click a species to follow its links, and use the checkboxes to filter interaction types.</p>
+    <h2>Interaction network</h2>
+    <p class="muted" style="max-width:720px;line-height:1.65;margin:0 0 24px">This 3D view shows the species recorded at the station, sized by number of observations and coloured by group. Species are joined by interaction channels, which are coloured by type. Solid lines are research grade, while dashed lines still need review. Drag to rotate, pan and zoom to explore, select a species to follow its links, and use the checkboxes to filter interaction types.</p>
   </div>
   <div style="max-width:1400px;margin:0 auto;padding:0 24px">
     <div id="net">
@@ -174,15 +174,15 @@ th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#4F6355;fo
 <section id="protocol" style="background:#F7F9F5;border-top:1px solid #E1E7DF;border-bottom:1px solid #E1E7DF">
   <div class="wrap">
     <p class="eyebrow">Monitoring protocol</p>
-    <h2>How we monitor</h2>
-    <p class="muted" style="max-width:720px;line-height:1.65;margin:0">A simple, repeatable protocol so that records from different people and seasons can be compared. Anyone visiting the station can follow it.</p>
+    <h2>How is biodiversity monitored?</h2>
+    <p class="muted" style="max-width:720px;line-height:1.65;margin:0">The protocol is simple and repeatable, so that records from different people and seasons can be compared. It can be followed by anyone who visits the station.</p>
     <ol class="steps">
-      <li class="card"><h3>Walk the fixed routes</h3><p>Survey the same transects across the slope twice a year, in October and March, at a steady pace, recording every plant, animal and fungus you can photograph. Note the date, time and weather.</p></li>
-      <li class="card"><h3>Run the camera traps</h3><p>Place the wildlife camera at a fixed point in October or November for mammals and ground birds. It stays out until the battery runs out; then upload one clear frame per detection.</p></li>
-      <li class="card"><h3>Photograph for identification</h3><p>Take several photos of each organism: whole body, key features, and for plants the leaves, flowers or fruit. Keep the location precise.</p></li>
-      <li class="card"><h3>Upload to the project</h3><p>Add every record to the field station's iNaturalist project. Write in the notes what the organism was doing and on which plant or animal.</p></li>
-      <li class="card"><h3>Reach research grade</h3><p>The iNaturalist community identifies each record. Only research-grade species enter the analysis with full weight.</p></li>
-      <li class="card"><h3>Propose and validate channels</h3><p>When a record shows an interaction, such as feeding, pollination or a gall, it is proposed as a channel between two species and reviewed by the community.</p></li>
+      <li class="card"><h3>Walk the fixed routes</h3><p>Survey the same transects across the slope twice a year, in October and March, at a steady pace. Record every plant, animal and fungus that can be photographed, and note the date, time and weather.</p></li>
+      <li class="card"><h3>Run the camera traps</h3><p>Place the wildlife camera at a fixed point in October or November to record mammals and ground birds. The camera remains in place until the battery runs out. One clear frame per detection is then uploaded.</p></li>
+      <li class="card"><h3>Photograph for identification</h3><p>Take several photographs of each organism, including the whole body and key features. For plants, include the leaves, flowers or fruit. The location should be recorded precisely.</p></li>
+      <li class="card"><h3>Upload to the project</h3><p>Add every record to the iNaturalist project of the field station. The notes should describe what the organism was doing, and on which plant or animal.</p></li>
+      <li class="card"><h3>Reach research grade</h3><p>The iNaturalist community identifies each record. Only species that reach research grade enter the analysis with full weight.</p></li>
+      <li class="card"><h3>Propose and validate channels</h3><p>When a record shows an interaction, such as feeding, pollination or a gall, it is proposed as a channel between two species. The community then reviews it.</p></li>
     </ol>
     <div class="card" style="margin-top:28px;padding:8px 8px 4px;overflow-x:auto">
       <table>
@@ -198,7 +198,7 @@ th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#4F6355;fo
 <section id="statistics">
   <div class="wrap">
     <p class="eyebrow">Charts and statistics</p>
-    <h2>What the data shows</h2>
+    <h2>What do the data show?</h2>
     <div class="card chart" style="margin:24px 0 20px">
       <h3>Observations per month</h3>
       <p id="hist-note">Loading from iNaturalist…</p>
@@ -208,10 +208,10 @@ th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#4F6355;fo
     <div class="grid2">
       <div class="card chart"><h3>Species in the network by group</h3><p>Species linked by at least one channel.</p><div id="c-taxa"></div></div>
       <div class="card chart"><h3>Channels by interaction type</h3><p>All 57 interaction channels.</p><div id="c-type"></div></div>
-      <div class="card chart"><h3>Channel validation</h3><p>How far each channel is through community review.</p><div id="c-grade"></div></div>
+      <div class="card chart"><h3>Channel validation</h3><p>Progress of each channel through community review.</p><div id="c-grade"></div></div>
       <div class="card chart"><h3>Most connected species</h3><p>Species with the most interaction channels.</p><div id="c-deg"></div></div>
     </div>
-    <p class="note" style="margin-top:20px">Biodiversity data from <a class="tl" href="https://www.inaturalist.org/projects/thegrove" target="_blank" rel="noopener">iNaturalist</a>. Network data released openly; see the <a class="tl" href="../methodology.dc.html">methodology</a>.</p>
+    <p class="note" style="margin-top:20px">Biodiversity data are from <a href="https://www.inaturalist.org/projects/thegrove" target="_blank" rel="noopener">iNaturalist</a>. Network data are released openly, and the approach is described in the <a href="../methodology.dc.html">methodology</a>.</p>
   </div>
 </section>
 
@@ -220,11 +220,11 @@ th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#4F6355;fo
     <div class="tf-footer-top">
       <div class="tf-footer-brand">
         <a href="../index.html" class="tf-logo" style="color:#fff"><svg width="30" height="30" viewBox="0 0 120 120" aria-hidden="true"><g stroke="#FFFFFF" stroke-width="4" opacity=".7"><line x1="30" y1="34" x2="60" y2="26"></line><line x1="60" y1="26" x2="90" y2="36"></line><line x1="60" y1="26" x2="60" y2="54"></line><line x1="60" y1="54" x2="40" y2="76"></line><line x1="60" y1="54" x2="80" y2="78"></line></g><g fill="#FFFFFF"><circle cx="30" cy="34" r="8"></circle><circle cx="90" cy="36" r="8"></circle><circle cx="40" cy="76" r="8"></circle><circle cx="80" cy="78" r="8"></circle></g><circle cx="60" cy="54" r="12" fill="#C6F25A" stroke="#14231A" stroke-width="3"></circle></svg><span>terrafirme</span></a>
-        <p>Restoring forests by restoring their connections. Home of The Future Farmer card game.</p>
+        <p>Restoring forests by strengthening their connections. Home of The Future Farmer card game.</p>
       </div>
-      <div><h4>Field station</h4><ul><li><a href="the-grove.html">Field station</a></li><li><a href="biodiversity-monitoring.html">Biodiversity monitoring</a></li><li><a href="the-forest-wall.html">The Forest Wall</a></li><li><a href="future-farm-fund.html">Future Farm Fund</a></li></ul></div>
-      <div><h4>The Future Farmer</h4><ul><li><a href="the-game.html">The game</a></li><li><a href="for-schools.html">For schools</a></li><li><a href="expansions.html">Expansions</a></li><li><a href="card-creators.html">Card creators</a></li><li><a href="about.html">Behind the game</a></li><li><a href="shop.html">Shop</a></li></ul></div>
-      <div><h4>TerraFirme</h4><ul><li><a href="../index.html">Home</a></li><li><a href="../index.html#projects">Projects</a></li><li><a href="blog.html">Field notes</a></li><li><a href="../index.html#developer">Meet the Forester</a></li><li><a href="../index.html#contact">Contact</a></li></ul></div>
+      <div><h4>Field station</h4><ul><li><a href="the-grove.html">Field station</a></li><li><a href="biodiversity-monitoring.html">Biodiversity monitoring</a></li></ul></div>
+      <div><h4>The Future Farmer</h4><ul><li><a href="the-game.html">The game</a></li><li><a href="for-schools.html">For schools</a></li><li><a href="shop.html">Shop</a></li></ul></div>
+      <div><h4>TerraFirme</h4><ul><li><a href="../index.html">Home</a></li><li><a href="../index.html#projects">Projects</a></li><li><a href="blog.html">Field notes</a></li><li><a href="meet-the-forester.html">Meet the Forester</a></li><li><a href="../index.html#contact">Contact</a></li></ul></div>
     </div>
     <div class="tf-footer-bot"><span>&copy; 2026 TerraFirme &middot; Viseu, Portugal</span><span>Assess &middot; Monitor &middot; Manage &middot; Replicate &middot; Report</span></div>
   </div>
