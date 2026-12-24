@@ -55,15 +55,17 @@
 
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:24px;align-items:start;">
       <!-- form -->
-      <div style="border:1px solid #234231;border-radius:14px;background:#0E1C13;padding:34px;">
+      <form onSubmit="{{ send }}" style="border:1px solid #234231;border-radius:14px;background:#0E1C13;padding:34px;">
         <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px;">
-          <div><label style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.12em;color:#5e7d66;display:block;margin-bottom:8px;">NAME</label><input type="text" placeholder="Your name" style="width:100%;background:#0a140e;border:1px solid #234231;border-radius:8px;padding:13px 14px;color:#EFF1E9;font-size:14px;"/></div>
-          <div><label style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.12em;color:#5e7d66;display:block;margin-bottom:8px;">EMAIL</label><input type="email" placeholder="you@email.org" style="width:100%;background:#0a140e;border:1px solid #234231;border-radius:8px;padding:13px 14px;color:#EFF1E9;font-size:14px;"/></div>
+          <div><label for="ct-name" style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.12em;color:#5e7d66;display:block;margin-bottom:8px;">NAME</label><input id="ct-name" name="name" type="text" required="{{ yes }}" maxlength="200" autocomplete="name" placeholder="Your name" style="width:100%;background:#0a140e;border:1px solid #234231;border-radius:8px;padding:13px 14px;color:#EFF1E9;font-size:14px;"/></div>
+          <div><label for="ct-email" style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.12em;color:#5e7d66;display:block;margin-bottom:8px;">EMAIL</label><input id="ct-email" name="email" type="email" required="{{ yes }}" maxlength="200" autocomplete="email" placeholder="you@email.org" style="width:100%;background:#0a140e;border:1px solid #234231;border-radius:8px;padding:13px 14px;color:#EFF1E9;font-size:14px;"/></div>
         </div>
-        <div style="margin-bottom:16px;"><label style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.12em;color:#5e7d66;display:block;margin-bottom:8px;">I AM CONTACTING YOU AS</label><select style="width:100%;background:#0a140e;border:1px solid #234231;border-radius:8px;padding:13px 14px;color:#EFF1E9;font-size:14px;"><option>Environmental scientist</option><option>Potential partner or funder</option><option>Wildlife enthusiast</option><option>Press or other</option></select></div>
-        <div style="margin-bottom:22px;"><label style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.12em;color:#5e7d66;display:block;margin-bottom:8px;">MESSAGE</label><textarea rows="5" placeholder="Please describe your question or proposal" style="width:100%;background:#0a140e;border:1px solid #234231;border-radius:8px;padding:13px 14px;color:#EFF1E9;font-size:14px;resize:vertical;line-height:1.6;"></textarea></div>
-        <button style="width:100%;background:#C6F25A;color:#0E1C13;border:none;padding:15px;border-radius:8px;font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.08em;font-weight:600;cursor:pointer;" style-hover="background:#d6ff7a;">SEND MESSAGE</button>
-      </div>
+        <div style="margin-bottom:16px;"><label for="ct-role" style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.12em;color:#5e7d66;display:block;margin-bottom:8px;">I AM CONTACTING YOU AS</label><select id="ct-role" name="role" style="width:100%;background:#0a140e;border:1px solid #234231;border-radius:8px;padding:13px 14px;color:#EFF1E9;font-size:14px;"><option>Environmental scientist</option><option>Potential partner or funder</option><option>Wildlife enthusiast</option><option>Press or other</option></select></div>
+        <div style="margin-bottom:22px;"><label for="ct-message" style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.12em;color:#5e7d66;display:block;margin-bottom:8px;">MESSAGE (UP TO 500 CHARACTERS)</label><textarea id="ct-message" name="message" required="{{ yes }}" maxlength="500" rows="5" placeholder="Please describe your question or proposal" style="width:100%;background:#0a140e;border:1px solid #234231;border-radius:8px;padding:13px 14px;color:#EFF1E9;font-size:14px;resize:vertical;line-height:1.6;"></textarea></div>
+        <button type="submit" style="width:100%;background:#C6F25A;color:#0E1C13;border:none;padding:15px;border-radius:8px;font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.08em;font-weight:600;cursor:pointer;" style-hover="background:#d6ff7a;">SEND MESSAGE</button>
+        <p data-form-note role="status" style="font-size:14px;line-height:1.6;color:#EFF1E9;margin:16px 0 0;"></p>
+        <p style="font-size:12.5px;line-height:1.6;color:#7d9a83;margin:8px 0 0;">Your details are used only to answer your message. They are stored in Brevo, the email service used by TerraFirme.</p>
+      </form>
 
       <!-- info -->
       <div style="display:flex;flex-direction:column;gap:16px;">
@@ -120,7 +122,31 @@
 </div>
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1280,&quot;height&quot;:900}}">
-class Component extends DCLogic { renderVals() { return {}; } }
+// Uses the same Brevo form as pages/for-schools.html, which emails each message to the team.
+// Brevo refuses text over 200 characters (500 in SCHOOL_MESSAGE), so the fields have the same maxlength.
+const ENDPOINT = 'https://2faee729.sibforms.com/serve/MUIFAK-mRMf6lwcDr2sA6dvWPq7S9MPUC63UavC7Zl-ZCkutwgpqpD2tu1wATKxNBSGBQYYh8ZDP_rUxU7yzTsJ_IYIWjbEiNlNwslTd1ZU6gkyxgIXHhTGmsXhmHYiUy8xCjBX2whyNbq29aLL9-1F45uAVcXCYOKeGkQcGnzZIa03hrywJa2xUgbcJLHh0Ryy9aNzIi0qNEakkKw==';
+class Component extends DCLogic {
+  async send(e) {
+    e.preventDefault();
+    const form = e.target, f = form.elements;
+    const btn = form.querySelector('button[type=submit]'), note = form.querySelector('[data-form-note]');
+    // email_address_check is Brevo's spam trap and stays empty
+    const body = new URLSearchParams({ email_address_check: '', locale: 'en',
+      SCHOOL_REQUEST: 'Message from the contact page', SCHOOL: 'TerraFirme website',
+      NAME: f.name.value, EMAIL: f.email.value, SCHOOL_ROLE: f.role.value, SCHOOL_DETAILS: 'None', SCHOOL_MESSAGE: f.message.value });
+    btn.disabled = true; note.textContent = 'Sending\u2026';
+    try {
+      // Brevo's reply can't be read from another site, so only a network failure is reported
+      await fetch(ENDPOINT + '?isAjax=1', { method: 'POST', mode: 'no-cors', body });
+      form.reset();
+      note.textContent = 'Thank you. Your message has been sent, and we will reply by email.';
+    } catch (err) {
+      note.textContent = 'Your message could not be sent. Please try again, or write to contact@thefuturefarmercardgame.com.';
+    }
+    btn.disabled = false;
+  }
+  renderVals() { return { yes: true, send: (e) => this.send(e) }; }
+}
 </script>
 </body>
 </html>
