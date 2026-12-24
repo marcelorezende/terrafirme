@@ -74,7 +74,7 @@ Field notes · Article · Biodiversity
 
 # AI-assisted wildlife detection: searching 68,446 camera photos in central Portugal
 
-**Summary.** Wildlife cameras can produce more photos than one person can review. This article discusses how artificial intelligence (AI) was used to search 68,446 photos from the TerraFirme field station in central Portugal, and how an ecologist verified the results. Animals were found in 47 photos: 38 with sheep, 8 with birds and 1 with an unidentified animal. In a separate test on 41 videos in which the animals were already known, the model detected the animal in 40. AI made the search practical. However, expert verification was needed before the results could be accepted.
+**Summary.** Wildlife cameras can produce more photos than one person can review. This article discusses how artificial intelligence (AI) was used to search 68,446 photos from the TerraFirme field station in central Portugal, and how supervised quality control by an expert can ensure accuracy and correct commission and omission errors by AI algorithms. Animals were found in 47 photos: 38 with sheep, 8 with birds and 1 with an unidentified animal. In a separate test on 41 videos in which the animals were already known, the model detected the animal in 40. AI made the search practical. However, expert verification was needed before the results could be accepted.
 
 Marcelo Rezende, PhD · Forest engineer | December 2026 | 7 min read
 
@@ -169,7 +169,7 @@ After detection and filtering, 1,201 candidates remained, which is equivalent to
 
 ### Verification prevented misleading results
 
-Fewer than 4 in every 100 candidates showed an animal. If the detections had been reported without review, animals would have appeared to be far more frequent at the site than the photos show. The opposite error also occurred. The model did not mark every animal in a flock, and one photo of sheep was overlooked at first. It was found only because the photos taken around other sightings were checked.
+Fewer than 4 in every 100 candidates showed an animal. The others were commission errors, in which the model marked something that was not an animal. If the detections had been reported without review, animals would have appeared to be far more frequent at the site than the photos show. Omission errors, in which an animal is missed, also occurred. The model did not mark every animal in a flock, and one photo of sheep was overlooked at first. It was found only because the photos taken around other sightings were checked.
 
 ![Sheep grazing beside a pile of pale boulders, with red boxes around the sheep and around two of the boulders](https://raw.githubusercontent.com/marcelorezende/terrafirme/claude/ai-assisted-detection/images/grove-gallery/detection-sheep-boulders.jpg)
 
