@@ -16,10 +16,10 @@ The language and structure follow IISD publications: plain, formal English for l
 
 ## Open points for the author, Marcelo Rezende
 
-1. Expert verification (Marcelo Rezende, 24 December 2026): the 46 photos with sheep or birds were checked. Still to do: identify the bird species, and check the photo with the possible wild boar. Also confirm whether any other candidates were checked. Do not invent figures.
+1. Expert verification (Marcelo Rezende, 24 December 2026): the 46 photos with sheep or birds were checked. The small bird of 24 September 2025 and the possible wild boar of 27 March 2025 could not be identified from the photos. Still open: confirm whether any other candidates were checked. Do not invent figures.
 2. Confirm that this camera is at the TerraFirme field station, as the text says.
 3. Confirm the wording on the roughly 4,100 repeated detections, which the text says were not examined one by one.
-4. Animal photos from the detector are still to be added. The author has them. People should not be identifiable in them.
+4. Done: four detector photos were added to the article on the draft branch, with no people visible.
 5. Once the article is live, add its link to the LinkedIn post.
 
 ## Facts to keep consistent
@@ -41,18 +41,18 @@ How it worked:
 
 1. MegaDetector, a free, open-source model, scanned every photo.
 2. Claude, an AI assistant, filtered out about 4,100 repeated false alarms, such as a pale boulder and rocks on the skyline. It then reviewed the 1,201 candidates that were left.
-3. As a forester and ecologist with a PhD, I checked the 46 photos with sheep or birds. The possible wild boar is still to be checked.
+3. As a forester and ecologist with a PhD, I checked the photos with animals. I could not identify the possible wild boar from its outline, so it stays unconfirmed.
 
 What we found:
 
-🐑 38 photos with sheep, often with their shepherd
-🐦 8 with birds, species not yet identified
+🐑 38 photos with sheep
+🐦 8 with birds, species not identified
 🐗 1 with a dark shape just after midnight, possibly a wild boar (unconfirmed)
 
 What it can't tell us:
 
 - More than 96% of the candidates were false alarms, so raw detections are not results.
-- The model missed at least one photo of sheep, and the repeated false alarms were filtered as a group, not one by one.
+- The model did not mark every animal, and the repeated false alarms were filtered as a group, not one by one.
 - The camera ran on a timer. These are chance sightings, not a measure of abundance.
 
 AI made the search practical. Ecological expertise made the results usable.
@@ -97,7 +97,7 @@ A fixed camera at the field station took one photo every 10 minutes, day and nig
 
 1. **Detection.** All photos were scanned on a laptop with MegaDetector, a free and open-source model. It locates animals, people and vehicles in wildlife camera photos, but does not identify species [2].
 2. **Filtering and first review.** Claude, an AI assistant, removed about 4,100 detections that recurred in the same places, where fixed objects had been mistaken for animals. It then examined the remaining 1,201 candidates. In addition, it checked photos taken shortly before and after confirmed sightings.
-3. **Expert verification.** The author, a forester and ecologist, checked the 46 photos with sheep or birds and confirmed that they show animals. The bird species have not yet been identified. The photo with a possible wild boar has not yet been checked, and is therefore reported as unconfirmed.
+3. **Expert verification.** The author, a forester and ecologist, checked the 46 photos with sheep or birds and confirmed that they show animals. The species of the birds were not identified. The photo with a possible wild boar was also examined, but the animal could not be identified from its outline. It is therefore reported as unconfirmed.
 
 ## Results
 
@@ -105,12 +105,24 @@ Animals were confirmed in 46 photos, and one further photo shows a possible wild
 
 | Animal | Photos | Notes |
 |---|---|---|
-| Sheep *(Ovis aries)* | 38 | Mostly from February to June 2026, often with a shepherd |
-| Birds, species not yet identified | 8 | Includes one very close to the camera on 24 September 2025 |
+| Sheep *(Ovis aries)* | 38 | Mostly from February to June 2026, sometimes with a shepherd in view |
+| Birds, species not identified | 8 | Includes one very close to the camera on 24 September 2025 |
 | Possible wild boar *(Sus scrofa)*, unconfirmed | 1 | Dark silhouette on 27 March 2025 at 00:10 |
 | **Total** | **47** | 46 confirmed and 1 unconfirmed |
 
-The sheep were usually photographed in the early morning or evening. Most visits took place in 2026, although sheep were also recorded on 15 March and 28 December 2025. The possible wild boar has not yet been confirmed, and only its outline is visible.
+The sheep were photographed on 30 days, mostly before 11:00 or from late afternoon onwards. Most visits took place in 2026, although sheep were also recorded on 15 March and 28 December 2025. The possible wild boar could not be confirmed, because only its outline is visible.
+
+![Flock of sheep grazing among young trees in tree guards, with red boxes around nine of the animals](https://raw.githubusercontent.com/marcelorezende/terrafirme/claude/ai-assisted-detection/images/grove-gallery/detection-flock.jpg)
+
+Sheep grazing among young trees on 20 April 2026. The red boxes mark what the model detected as animals. Several sheep in the flock have no box.
+
+![Small bird with a black head, blurred, close to the camera, inside a red box](https://raw.githubusercontent.com/marcelorezende/terrafirme/claude/ai-assisted-detection/images/grove-gallery/detection-bird.jpg)
+
+A small bird close to the camera on 24 September 2025. The species could not be identified from the photo.
+
+![Dark rounded shape behind a tree guard at night, inside a red box](https://raw.githubusercontent.com/marcelorezende/terrafirme/claude/ai-assisted-detection/images/grove-gallery/detection-possible-boar.jpg)
+
+The possible wild boar on 27 March 2025 at 00:10. The animal could not be identified from the photo.
 
 ## Discussion
 
@@ -120,11 +132,15 @@ After detection and filtering, 1,201 candidates remained, which is equivalent to
 
 ### Verification prevented misleading results
 
-Fewer than 4 in every 100 candidates showed an animal. If the detections had been reported without review, animals would have appeared to be far more frequent at the site than the photos show. The model also made the opposite error, since it missed at least one photo of sheep. This photo was found only because those taken around other sightings were checked.
+Fewer than 4 in every 100 candidates showed an animal. If the detections had been reported without review, animals would have appeared to be far more frequent at the site than the photos show. The opposite error also occurred. The model did not mark every animal in a flock, and one photo of sheep was overlooked at first. It was found only because the photos taken around other sightings were checked.
+
+![Sheep grazing beside a pile of pale boulders, with red boxes around the sheep and around two of the boulders](https://raw.githubusercontent.com/marcelorezende/terrafirme/claude/ai-assisted-detection/images/grove-gallery/detection-sheep-boulders.jpg)
+
+Correct and false detections in the same photo, 18 April 2026. The model marked the sheep, but also two pale boulders at the top of the image.
 
 ### Ecological knowledge was needed to interpret the photos
 
-Most of the animals recorded were not wildlife. The photos show a flock that is often accompanied by a shepherd, and are therefore mainly a record of grazing. MegaDetector cannot make this distinction, because it does not identify species. The information is nevertheless useful for restoration, since [browsing by livestock can damage young trees](https://github.com/marcelorezende/terrafirme/blob/claude/ai-assisted-detection/pages/wocat-tree-protectors.html).
+Most of the animals recorded were not wildlife. The photos show a flock that is sometimes accompanied by a shepherd, and are therefore mainly a record of grazing. MegaDetector cannot make this distinction, because it does not identify species. The information is nevertheless useful for restoration, since [browsing by livestock can damage young trees](https://github.com/marcelorezende/terrafirme/blob/claude/ai-assisted-detection/pages/wocat-tree-protectors.html).
 
 In addition, the low number of wild animals does not mean that they are absent. In 2022 and 2024, [a wildlife camera at the field station recorded 12 species in 120 videos](https://github.com/marcelorezende/terrafirme/blob/claude/ai-assisted-detection/pages/under-the-oak.html), including wild boar and red fox. However, the two sets of records were collected in different ways, and their counts should not be compared directly.
 
@@ -135,7 +151,7 @@ The results should be interpreted with caution, for five reasons.
 - **Chance sightings.** With one photo every 10 minutes, many animals may pass without being recorded. In addition, the counts refer to photos and not to individuals, and the same flock may appear many times.
 - **Missed animals.** Photos in which the model detected nothing were not reviewed systematically. The number of missed animals is therefore unknown.
 - **Filtered detections.** The recurring detections, about 4,100 in total, were removed as a group and were not examined one by one. As a result, an animal in front of a fixed object could have been overlooked.
-- **Scope of the verification.** The expert verification covered the 46 photos with sheep or birds. It did not measure how many animals were overlooked in the other candidates.
+- **Scope of the verification.** The expert verification covered the 47 photos in the table. It did not measure how many animals were overlooked in the other candidates.
 - **Uncertain photos.** Four night photos that show only a bright spot were excluded, since the spot could be an eye or an insect.
 
 ## Conclusion
