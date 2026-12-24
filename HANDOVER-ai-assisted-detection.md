@@ -16,7 +16,7 @@ The language and structure follow IISD publications: plain, formal English for l
 
 ## Open points for the author, Marcelo Rezende
 
-1. Add the details of the expert verification: what was checked, the sample size and any error rate. Do not invent figures.
+1. Expert verification: answered on 24 December 2026. Marcelo Rezende checked all 47 photos with identified animals. Still to confirm: the names of the birds, which the article lists as "species not determined", and whether any other candidates were checked. Do not invent figures.
 2. Confirm that this camera is at the TerraFirme field station, as the text says.
 3. Confirm the wording on the roughly 4,100 repeated detections, which the text says were not examined one by one.
 4. Animal photos from the detector are still to be added. The author has them. People should not be identifiable in them.
@@ -33,7 +33,7 @@ The language and structure follow IISD publications: plain, formal English for l
 
 # LinkedIn post (draft)
 
-68,446 photos. 47 with animals.
+68,446 photos. 46 with animals, and 1 possible wild boar.
 
 For 16 months, a camera at the TerraFirme field station in central Portugal took a photo every 10 minutes. I used AI to search them for animals. I call it AI-assisted detection, and the word "assisted" matters.
 
@@ -41,13 +41,13 @@ How it worked:
 
 1. MegaDetector, a free, open-source model, scanned every photo.
 2. Claude, an AI assistant, filtered out about 4,100 repeated false alarms, such as a pale boulder and rocks on the skyline. It then reviewed the 1,201 candidates that were left.
-3. As a forester and ecologist with a PhD, I verified the results and evaluated their accuracy before accepting them.
+3. As a forester and ecologist with a PhD, I checked all 47 photos in which an animal had been identified.
 
 What we found:
 
 🐑 38 photos with sheep, often with their shepherd
 🐦 8 with birds
-🐗 1 dark shape just after midnight, possibly a wild boar
+🐗 1 with a dark shape just after midnight, possibly a wild boar (unconfirmed)
 
 What it can't tell us:
 
@@ -97,7 +97,7 @@ A fixed camera at the field station took one photo every 10 minutes, day and nig
 
 1. **Detection.** All photos were scanned on a laptop with MegaDetector, a free and open-source model. It locates animals, people and vehicles in wildlife camera photos, but does not identify species [2].
 2. **Filtering and first review.** Claude, an AI assistant, removed about 4,100 detections that recurred in the same places, where fixed objects had been mistaken for animals. It then examined the remaining 1,201 candidates. In addition, it checked photos taken shortly before and after confirmed sightings.
-3. **Expert verification.** The author, a forester and ecologist, verified the results and evaluated their accuracy before accepting them as final.
+3. **Expert verification.** The author, a forester and ecologist, checked all 47 photos in which an animal had been identified. The animals were recorded by common and scientific name where the species could be determined.
 
 ## Results
 
@@ -130,11 +130,12 @@ In addition, the low number of wild animals does not mean that they are absent. 
 
 ## Limitations
 
-The results should be interpreted with caution, for four reasons.
+The results should be interpreted with caution, for five reasons.
 
 - **Chance sightings.** With one photo every 10 minutes, many animals may pass without being recorded. In addition, the counts refer to photos and not to individuals, and the same flock may appear many times.
 - **Missed animals.** Photos in which the model detected nothing were not reviewed systematically. The number of missed animals is therefore unknown.
 - **Filtered detections.** The recurring detections, about 4,100 in total, were removed as a group and were not examined one by one. As a result, an animal in front of a fixed object could have been overlooked.
+- **Scope of the verification.** The expert verification covered the 47 photos in which an animal had been identified. It did not measure how many animals were overlooked in the other candidates.
 - **Uncertain photos.** Four night photos that show only a bright spot were excluded, since the spot could be an eye or an insect.
 
 ## Conclusion
