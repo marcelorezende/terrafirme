@@ -217,7 +217,7 @@ At the TerraFirme field station, the results add to monitoring and protection me
 
 ## Conclusion
 
-AI can help small restoration projects to use large photo archives that they would not have time to review by hand. However, it does not replace the ecologist, who must verify and interpret the results. With clear quality control and a better camera setup, the same approach can provide more complete records of the animals that use a site.
+AI can help small restoration projects to use large photo archives that they would not have time to review by hand. However, it does not replace the need for an ecologist or expert in local biodiversity to verify and interpret the results. With clear quality control and a better camera setup, the same approach can provide more complete records of the animals that use a site.
 
 Question for readers
 
