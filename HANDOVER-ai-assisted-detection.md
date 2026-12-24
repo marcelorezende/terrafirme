@@ -12,7 +12,7 @@ Status on 24 December 2026: draft, not published. This page holds the full artic
 
 ## Style
 
-Plain, formal English for land managers and researchers, with short sentences and no em dashes. Follow the layout of `pages/under-the-oak.html`. "Assisted" is central: AI proposes detections and the ecologist verifies them.
+The language and structure follow IISD publications: plain, formal English for land managers and researchers, complete sentences of about 15 to 25 words, clear connectors, cautious claims and no em dashes. Follow the layout of `pages/under-the-oak.html`. "Assisted" is central: AI proposes detections and the ecologist verifies them.
 
 ## Open points for the author, Marcelo Rezende
 
@@ -26,7 +26,7 @@ Plain, formal English for land managers and researchers, with short sentences an
 
 - 68,446 photos, one every 10 minutes on a timer, 12 March 2025 to 17 July 2026, with none from 6 to 20 November 2025.
 - About 4,100 repeated detections filtered as a group; 1,201 remaining candidates reviewed by Claude.
-- 47 photos with animals: 38 sheep, 8 birds, 1 possible wild boar (unconfirmed).
+- 47 photos in total: 46 with confirmed animals (38 sheep, 8 birds) and 1 with a possible wild boar (unconfirmed).
 - The MegaDetector version and confidence threshold are not stated in the article and should be confirmed from the scan output before they are added.
 
 ---
@@ -69,69 +69,81 @@ Article text follows (converted from the HTML).
 
 Field notes · Article · Biodiversity
 
-# AI-assisted wildlife detection: finding 47 animal photos among 68,446
+# AI-assisted wildlife detection: searching 68,446 camera photos in central Portugal
 
-**Summary.** Wildlife cameras can produce more photos than one person can review. This article describes how artificial intelligence (AI) was used to search 68,446 photos from the TerraFirme field station in central Portugal, and how an ecologist verified the results. The search found 47 photos with animals: 38 with sheep, 8 with birds and 1 with a possible wild boar. AI made the search practical, while expert verification was needed before the results could be accepted.
+**Summary.** Wildlife cameras can produce more photos than one person can review. This article explains how artificial intelligence (AI) was used to search 68,446 photos from the TerraFirme field station in central Portugal, and how an ecologist verified the results. Animals were confirmed in 46 photos: 38 with sheep and 8 with birds. One further photo shows a possible wild boar. AI made the search practical. However, expert verification was needed before the results could be accepted.
 
 Marcelo Rezende, PhD · Forest engineer | December 2026 | 5 min read
 
 Key messages
 
-- AI reduced the photos that needed individual review from 68,446 to 1,201, or less than 2% of the total.
-- Most of these candidates were false alarms. Detections should therefore not be reported as results until they have been verified.
-- A camera that takes photos on a timer records animals by chance. It cannot be used to estimate abundance.
+- AI can make large photo archives practical to search. In this case, it reduced 68,446 photos to 1,201 candidates for closer review.
+- More than 96% of these candidates were false detections. The output of a detection model should therefore be verified before it is reported.
+- A camera that takes photos at fixed intervals records animals by chance. Its photos can show that a species is present, but they do not provide an estimate of abundance.
 
 ![Slope with young trees in tree guards, scattered boulders and a rocky ridge on the skyline](https://raw.githubusercontent.com/marcelorezende/terrafirme/claude/ai-assisted-detection/images/grove-gallery/wildlife-camera-view.jpg)
 
-Part of the camera view on 21 November 2025. Fixed objects in the scene, such as a pale boulder and the rocks on the skyline, repeatedly triggered false detections.
+Part of the camera view on 21 November 2025. Fixed objects, such as a pale boulder and the rocks on the skyline, were repeatedly mistaken for animals.
 
 ## Introduction
 
-Wildlife cameras operate when nobody is present, and can therefore record animals that are rarely seen during field visits. However, they also produce large numbers of images, most of which may show no animal at all. Reviewing them by hand takes time that small restoration projects often do not have.
+Monitoring is needed to understand how animals use a site under restoration. Wildlife cameras can support this work, because they operate when nobody is present. However, they also produce large numbers of photos, many of which show no animal. Reviewing these photos by hand takes time that small restoration projects often do not have.
 
-AI models can now carry out the first search. Their accuracy varies between sites, however, and a model that performs well in one region can perform poorly in another [1]. We therefore describe our approach as AI-assisted: the software proposes, and an ecologist decides.
+AI models can now carry out the first search. However, their results cannot be accepted without review. For example, models trained to classify species in one region often perform poorly in another [1]. For this reason, we describe our approach as AI-assisted: AI identifies the photos that may show an animal, and an ecologist verifies the results.
 
 ## Methods
 
-A fixed camera took one photo every 10 minutes, day and night, from 12 March 2025 to 17 July 2026. No photos were taken from 6 to 20 November 2025. The camera ran on a timer and had no motion trigger. The full series of 68,446 photos was then processed in three steps.
+A fixed camera at the field station took one photo every 10 minutes, day and night, from 12 March 2025 to 17 July 2026. It ran on a timer and had no motion trigger. No photos were taken from 6 to 20 November 2025. The full series of 68,446 photos was then processed in three steps.
 
-1. **Detection.** All photos were scanned with MegaDetector, a free and open-source model that locates animals, people and vehicles in wildlife camera images. It does not identify species [2]. The scan ran on a laptop.
-2. **Filtering and first review.** Claude, an AI assistant, removed about 4,100 detections that recurred in the same places, where fixed objects such as a boulder were mistaken for animals. It then examined the remaining 1,201 candidates, and also checked photos taken close in time to confirmed sightings.
+1. **Detection.** All photos were scanned on a laptop with MegaDetector, a free and open-source model. It locates animals, people and vehicles in wildlife camera photos, but does not identify species [2].
+2. **Filtering and first review.** Claude, an AI assistant, removed about 4,100 detections that recurred in the same places, where fixed objects had been mistaken for animals. It then examined the remaining 1,201 candidates. In addition, it checked photos taken shortly before and after confirmed sightings.
 3. **Expert verification.** The author, a forester and ecologist, verified the results and evaluated their accuracy before accepting them as final.
 
 ## Results
 
-Animals were confirmed in 47 photos, or about 1 in every 1,450. Sheep accounted for most of them.
+Animals were confirmed in 46 photos, and one further photo shows a possible wild boar. Together, these 47 photos represent about 1 in every 1,450 photos taken. Sheep appeared in most of them.
 
 | Animal | Photos | Notes |
 |---|---|---|
-| Sheep *(Ovis aries)* | 38 | Mostly February to June 2026, often with a shepherd |
+| Sheep *(Ovis aries)* | 38 | Mostly from February to June 2026, often with a shepherd |
 | Birds, species not determined | 8 | Includes one very close to the camera on 24 September 2025 |
-| Possible wild boar *(Sus scrofa)* | 1 | Dark silhouette on 27 March 2025 at 00:10 |
-| **Total** | **47** |  |
+| Possible wild boar *(Sus scrofa)*, unconfirmed | 1 | Dark silhouette on 27 March 2025 at 00:10 |
+| **Total** | **47** | 46 confirmed and 1 unconfirmed |
 
-The sheep were usually photographed in the early morning or evening. Two earlier visits were recorded, on 15 March and 28 December 2025. The possible wild boar could not be confirmed, because only its outline is visible.
+The sheep were usually photographed in the early morning or evening. Most visits took place in 2026, although sheep were also recorded on 15 March and 28 December 2025. The possible wild boar could not be confirmed, because only its outline is visible.
 
 ## Discussion
 
-The main benefit of AI was to reduce the work to a manageable size. Fewer than 2% of the photos had to be examined individually. A study in British Columbia, Canada, also reported large savings: the use of MegaDetector reduced manual processing time by a factor of about eight [3].
+### AI reduced the review to a manageable size
 
-The results also show why verification matters. Fewer than 4 in every 100 candidates showed an animal, and the others were false alarms. If the detections had been reported without review, the site would have appeared to have far more wildlife than was recorded. The model also made the opposite error. It missed at least one photo of sheep, which was found only because the photos around other sightings were checked.
+After detection and filtering, 1,201 candidates remained, which is equivalent to less than 2% of the photos taken. Similar benefits have been reported elsewhere. In a study in British Columbia, Canada, the use of MegaDetector reduced the time needed for manual classification by a factor of about eight [3].
 
-Ecological knowledge is equally important for interpretation. The series shows a flock that is led across the land by a shepherd, which is a record of grazing rather than of wildlife. A detection model cannot make this distinction. For restoration, it is useful information, because [browsing by livestock can damage young trees](https://github.com/marcelorezende/terrafirme/blob/claude/ai-assisted-detection/pages/wocat-tree-protectors.html).
+### Verification prevented misleading results
 
-The low number of wild animals does not mean that they are absent. In 2022 and 2024, [a wildlife camera at the field station recorded 12 species in 120 videos](https://github.com/marcelorezende/terrafirme/blob/claude/ai-assisted-detection/pages/under-the-oak.html), including wild boar and red fox. The two sets of records were collected in different ways, and their counts should not be compared directly.
+Fewer than 4 in every 100 candidates showed an animal. If the detections had been reported without review, animals would have appeared to be far more frequent at the site than the photos show. The model also made the opposite error, since it missed at least one photo of sheep. This photo was found only because those taken around other sightings were checked.
+
+### Ecological knowledge was needed to interpret the photos
+
+Most of the animals recorded were not wildlife. The photos show a flock that is often accompanied by a shepherd, and are therefore mainly a record of grazing. MegaDetector cannot make this distinction, because it does not identify species. The information is nevertheless useful for restoration, since [browsing by livestock can damage young trees](https://github.com/marcelorezende/terrafirme/blob/claude/ai-assisted-detection/pages/wocat-tree-protectors.html).
+
+In addition, the low number of wild animals does not mean that they are absent. In 2022 and 2024, [a wildlife camera at the field station recorded 12 species in 120 videos](https://github.com/marcelorezende/terrafirme/blob/claude/ai-assisted-detection/pages/under-the-oak.html), including wild boar and red fox. However, the two sets of records were collected in different ways, and their counts should not be compared directly.
 
 ## Limitations
 
-- **Chance sightings.** With one photo every 10 minutes, most animals that pass are not recorded. The counts describe photos, not individuals, and the same flock appears many times.
+The results should be interpreted with caution, for four reasons.
+
+- **Chance sightings.** With one photo every 10 minutes, many animals may pass without being recorded. In addition, the counts refer to photos and not to individuals, and the same flock may appear many times.
 - **Missed animals.** Photos in which the model detected nothing were not reviewed systematically. The number of missed animals is therefore unknown.
-- **Filtered detections.** The 4,100 or so recurring detections were removed as a group during filtering, and were not examined one by one. An animal in front of one of these objects could have been overlooked.
-- **Uncertain images.** Four night photos that show only a bright spot were excluded, since it could be an eye or an insect.
+- **Filtered detections.** The recurring detections, about 4,100 in total, were removed as a group and were not examined one by one. As a result, an animal in front of a fixed object could have been overlooked.
+- **Uncertain photos.** Four night photos that show only a bright spot were excluded, since the spot could be an eye or an insect.
 
 ## Conclusion
 
-AI can make large image archives useful to small restoration projects, including archives that were not collected to study wildlife. It does not replace the ecologist. We recommend that projects using these tools take three steps: check the detections before reporting them, review a sample of the photos that the model considers empty, and state clearly what was not checked.
+AI can help small restoration projects to use large photo archives that they would not have time to review by hand. However, it does not replace the ecologist, who must verify and interpret the results. We recommend that projects using these tools:
+
+- verify detections before reporting them;
+- review a sample of the photos in which the model detected nothing, to estimate how many animals were missed; and
+- state clearly which photos were not checked.
 
 Question for readers
 
