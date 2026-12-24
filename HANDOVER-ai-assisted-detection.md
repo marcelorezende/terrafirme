@@ -105,7 +105,6 @@ Animals were confirmed in 47 photos, or about 1 in every 1,450. Sheep accounted 
 
 | Animal | Photos | Notes |
 |---|---|---|
-
 | Sheep *(Ovis aries)* | 38 | Mostly February to June 2026, often with a shepherd |
 | Birds, species not determined | 8 | Includes one very close to the camera on 24 September 2025 |
 | Possible wild boar *(Sus scrofa)* | 1 | Dark silhouette on 27 March 2025 at 00:10 |
@@ -144,4 +143,4 @@ How do you verify AI results in your own fieldwork? [Share your experience →](
 2. MegaDetector, [project page and documentation](https://github.com/agentmorris/MegaDetector).
 3. Fennell, M., Beirne, C. and Burton, A. C., “[Use of object detection in camera trap image identification: assessing a method to rapidly and accurately classify human and animal detections for research and application in recreation ecology](https://doaj.org/article/0ace75670ca4470c9a9be18572c2b496)”, *Global Ecology and Conservation*, vol. 35, e02104, 2022.
 
-[Also in Field notes**Under the Oak: camera-trap observations of wildlife in central Portugal →.** ](https://github.com/marcelorezende/terrafirme/blob/claude/ai-assisted-detection/pages/under-the-oak.html)
+Also in Field notes: [Under the Oak: camera-trap observations of wildlife in central Portugal](https://github.com/marcelorezende/terrafirme/blob/claude/ai-assisted-detection/pages/under-the-oak.html)
