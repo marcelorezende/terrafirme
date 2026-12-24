@@ -125,21 +125,37 @@ th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#4F6355;fo
     <div class="tablewrap"><table>
       <thead><tr><th>Animal</th><th>Photos</th><th>Notes</th></tr></thead>
       <tbody>
-        <tr><td>Sheep <em>(Ovis aries)</em></td><td>38</td><td>Mostly from February to June 2026, often with a shepherd</td></tr>
+        <tr><td>Sheep <em>(Ovis aries)</em></td><td>38</td><td>Mostly from February to June 2026, sometimes with a shepherd in view</td></tr>
         <tr><td>Birds, species not yet identified</td><td>8</td><td>Includes one very close to the camera on 24 September 2025</td></tr>
         <tr><td>Possible wild boar <em>(Sus scrofa)</em>, unconfirmed</td><td>1</td><td>Dark silhouette on 27 March 2025 at 00:10</td></tr>
         <tr><td><strong>Total</strong></td><td><strong>47</strong></td><td>46 confirmed and 1 unconfirmed</td></tr>
       </tbody>
     </table></div>
-    <p>The sheep were usually photographed in the early morning or evening. Most visits took place in 2026, although sheep were also recorded on 15 March and 28 December 2025. The possible wild boar has not yet been confirmed, and only its outline is visible.</p>
+    <p>The sheep were photographed on 30 days, mostly before 11:00 or from late afternoon onwards. Most visits took place in 2026, although sheep were also recorded on 15 March and 28 December 2025. The possible wild boar has not yet been confirmed, and only its outline is visible.</p>
+    <figure>
+      <img src="../images/grove-gallery/detection-flock.jpg" alt="Flock of sheep grazing among young trees in tree guards, with red boxes around nine of the animals" width="1600" height="663" loading="lazy">
+      <figcaption>Sheep grazing among young trees on 20 April 2026. The red boxes mark what the model detected as animals. Several sheep in the flock have no box.</figcaption>
+    </figure>
+    <figure>
+      <img src="../images/grove-gallery/detection-bird.jpg" alt="Small bird with a black head, blurred, close to the camera, inside a red box" width="1600" height="1201" loading="lazy">
+      <figcaption>A small bird close to the camera on 24 September 2025. The species has not yet been identified.</figcaption>
+    </figure>
+    <figure>
+      <img src="../images/grove-gallery/detection-possible-boar.jpg" alt="Dark rounded shape behind a tree guard at night, inside a red box" width="1600" height="1199" loading="lazy">
+      <figcaption>The possible wild boar on 27 March 2025 at 00:10. It has not yet been confirmed.</figcaption>
+    </figure>
 
     <h2 id="discussion">Discussion</h2>
     <h3>AI reduced the review to a manageable size</h3>
     <p>After detection and filtering, 1,201 candidates remained, which is equivalent to less than 2% of the photos taken. Similar benefits have been reported elsewhere. In a study in British Columbia, Canada, the use of MegaDetector reduced the time needed for manual classification by a factor of about eight <a href="#r3">[3]</a>.</p>
     <h3>Verification prevented misleading results</h3>
-    <p>Fewer than 4 in every 100 candidates showed an animal. If the detections had been reported without review, animals would have appeared to be far more frequent at the site than the photos show. The model also made the opposite error, since it missed at least one photo of sheep. This photo was found only because those taken around other sightings were checked.</p>
+    <p>Fewer than 4 in every 100 candidates showed an animal. If the detections had been reported without review, animals would have appeared to be far more frequent at the site than the photos show. The opposite error also occurred. The model did not mark every animal in a flock, and one photo of sheep was overlooked at first. It was found only because the photos taken around other sightings were checked.</p>
+    <figure>
+      <img src="../images/grove-gallery/detection-sheep-boulders.jpg" alt="Sheep grazing beside a pile of pale boulders, with red boxes around the sheep and around two of the boulders" width="1600" height="1200" loading="lazy">
+      <figcaption>Correct and false detections in the same photo, 18 April 2026. The model marked the sheep, but also two pale boulders at the top of the image.</figcaption>
+    </figure>
     <h3>Ecological knowledge was needed to interpret the photos</h3>
-    <p>Most of the animals recorded were not wildlife. The photos show a flock that is often accompanied by a shepherd, and are therefore mainly a record of grazing. MegaDetector cannot make this distinction, because it does not identify species. The information is nevertheless useful for restoration, since <a href="wocat-tree-protectors.html">browsing by livestock can damage young trees</a>.</p>
+    <p>Most of the animals recorded were not wildlife. The photos show a flock that is sometimes accompanied by a shepherd, and are therefore mainly a record of grazing. MegaDetector cannot make this distinction, because it does not identify species. The information is nevertheless useful for restoration, since <a href="wocat-tree-protectors.html">browsing by livestock can damage young trees</a>.</p>
     <p>In addition, the low number of wild animals does not mean that they are absent. In 2022 and 2024, <a href="under-the-oak.html">a wildlife camera at the field station recorded 12 species in 120 videos</a>, including wild boar and red fox. However, the two sets of records were collected in different ways, and their counts should not be compared directly.</p>
 
     <h2 id="limits">Limitations</h2>
