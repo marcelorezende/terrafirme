@@ -80,8 +80,8 @@ Marcelo Rezende, PhD · Forest engineer | December 2026 | 7 min read
 
 Key messages
 
-- AI can make large photo archives practical to search. In this case, it reduced 68,446 photos to 1,201 candidates for closer review.
-- More than 96% of these candidates were false detections. The output of a detection model should therefore be verified before it is reported.
+- AI can make large photo archives practical to search. In this case, it reduced 68,446 photos to 1,201 candidate images for closer review.
+- More than 96% of these candidate images were false detections. The output of a detection model should therefore be verified before it is reported.
 - In a test on 41 videos of animals that had already been identified, the model detected the animal in 40 and missed one Egyptian mongoose.
 - A camera that takes photos at fixed intervals records animals by chance. Its photos can show that a species is present, but they do not provide an estimate of abundance.
 
@@ -100,7 +100,7 @@ AI models can now carry out the first search. However, their results cannot be a
 A fixed camera at the field station took one photo every 10 minutes, day and night, from 12 March 2025 to 17 July 2026. It ran on a timer and had no motion trigger. No photos were taken from 6 to 20 November 2025. The full series of 68,446 photos was then processed in three steps.
 
 1. **Detection.** All photos were scanned on a laptop with MegaDetector, a free and open-source model. It locates animals, people and vehicles in wildlife camera photos, but does not identify species [2].
-2. **Filtering and first review.** Claude, an AI assistant, removed about 4,100 detections that recurred in the same places, where fixed objects had been mistaken for animals. It then examined the remaining 1,201 candidates. In addition, it checked photos taken shortly before and after confirmed sightings.
+2. **Filtering and first review.** Claude, an AI assistant, removed about 4,100 detections that recurred in the same places, where fixed objects had been mistaken for animals. It then examined the remaining 1,201 candidate images. In addition, it checked photos taken shortly before and after confirmed sightings.
 3. **Expert verification.** The author, a forester and ecologist, checked the 47 photos with animals. The species of the birds were not identified, and one animal photographed at night could not be identified.
 
 In addition, the model was tested on videos from another wildlife camera, placed at a different location. The test used 41 ten-second videos that also appear in the film [Under the Oak](https://github.com/marcelorezende/terrafirme/blob/claude/ai-assisted-detection/pages/under-the-oak.html), in which the author had already identified the animals. About one frame per second was scanned, and the detections were compared with these identifications. The videos are a separate data set and are not included in the photo counts.
@@ -165,11 +165,11 @@ Egyptian mongoose in low light. The model detected it in this video, but missed 
 
 ### AI reduced the review to a manageable size
 
-After detection and filtering, 1,201 candidates remained, which is equivalent to less than 2% of the photos taken. Similar benefits have been reported elsewhere. In a study in British Columbia, Canada, the use of MegaDetector reduced the time needed for manual classification by a factor of about eight [3].
+After detection and filtering, 1,201 candidate images remained, which is equivalent to less than 2% of the photos taken. Similar benefits have been reported elsewhere. In a study in British Columbia, Canada, the use of MegaDetector reduced the time needed for manual classification by a factor of about eight [3].
 
 ### Verification prevented misleading results
 
-Fewer than 4 in every 100 candidates showed an animal. The others were commission errors, in which the model marked something that was not an animal. If the detections had been reported without review, animals would have appeared to be far more frequent at the site than the photos show. Omission errors, in which an animal is missed, also occurred. The model did not mark every animal in a flock, and one photo of sheep was overlooked at first. It was found only because the photos taken around other sightings were checked.
+Fewer than 4 in every 100 candidate images showed an animal. The others were commission errors, in which the model marked something that was not an animal. If the detections had been reported without review, animals would have appeared to be far more frequent at the site than the photos show. Omission errors, in which an animal is missed, also occurred. The model did not mark every animal in a flock, and one photo of sheep was overlooked at first. It was found only because the photos taken around other sightings were checked.
 
 ![Sheep grazing beside a pile of pale boulders, with red boxes around the sheep and around two of the boulders](https://raw.githubusercontent.com/marcelorezende/terrafirme/claude/ai-assisted-detection/images/grove-gallery/detection-sheep-boulders.jpg)
 
@@ -188,7 +188,7 @@ The results should be interpreted with caution, for six reasons.
 - **Chance sightings.** With one photo every 10 minutes, many animals may pass without being recorded. In addition, the counts refer to photos and not to individuals, and the same flock may appear many times.
 - **Missed animals.** Photos in which the model detected nothing were not reviewed systematically. The number of missed animals is therefore unknown.
 - **Filtered detections.** The recurring detections, about 4,100 in total, were removed as a group and were not examined one by one. As a result, an animal in front of a fixed object could have been overlooked.
-- **Scope of the verification.** The expert verification covered the 47 photos in the table. It did not measure how many animals were overlooked in the other candidates.
+- **Scope of the verification.** The expert verification covered the 47 photos in the table. It did not measure how many animals were overlooked in the other candidate images.
 - **Uncertain photos.** Four night photos that show only a bright spot were excluded, since the spot could be an eye or an insect.
 - **Scope of the video test.** The videos were selected for a film because they show animals, often close to the camera. The model is therefore likely to perform less well on the time-lapse photos, in which animals are smaller and further away.
 
