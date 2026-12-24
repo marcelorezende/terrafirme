@@ -19,7 +19,7 @@ The language and structure follow IISD publications: plain, formal English for l
 1. Expert verification (Marcelo Rezende, 24 December 2026): the photos with animals were checked. The small bird of 24 September 2025 and the animal of 27 March 2025 could not be identified from the photos. Call the latter "unidentified animal". Still open: confirm whether any other candidates were checked. Do not invent figures.
 2. Confirm that this camera is at the TerraFirme field station, as the text says.
 3. Confirm the wording on the roughly 4,100 repeated detections, which the text says were not examined one by one.
-4. Done: four detector photos were added to the article on the draft branch, with no people visible.
+4. Done: photos from the detector and stills from the test videos were added to the article on the draft branch, with no people visible.
 5. Once the article is live, add its link to the LinkedIn post.
 
 ## Facts to keep consistent
@@ -27,6 +27,7 @@ The language and structure follow IISD publications: plain, formal English for l
 - 68,446 photos, one every 10 minutes on a timer, 12 March 2025 to 17 July 2026, with none from 6 to 20 November 2025.
 - About 4,100 repeated detections filtered as a group; 1,201 remaining candidates reviewed by Claude.
 - 47 photos with animals: 38 sheep, 8 birds and 1 unidentified animal.
+- Separate video test, not part of the photo counts: 41 videos from the film Under the Oak, already identified by the author. Animal detected in 40 (one Egyptian mongoose missed). Proposed species agreed with the author in 38. The camera clock was wrong, so do not print dates or times for these videos.
 - The MegaDetector version and confidence threshold are not stated in the article and should be confirmed from the scan output before they are added.
 
 ---
@@ -48,6 +49,8 @@ What we found: 47 photos with animals.
 🐑 38 with sheep
 🐦 8 with birds, species not identified
 ❓ 1 with an unidentified animal, just after midnight
+
+As a test, I also ran the model on 41 videos of animals I had already identified, from wild boar to robins. It detected the animal in 40 and missed one Egyptian mongoose.
 
 What it can't tell us:
 
@@ -71,14 +74,15 @@ Field notes · Article · Biodiversity
 
 # AI-assisted wildlife detection: searching 68,446 camera photos in central Portugal
 
-**Summary.** Wildlife cameras can produce more photos than one person can review. This article explains how artificial intelligence (AI) was used to search 68,446 photos from the TerraFirme field station in central Portugal, and how an ecologist verified the results. Animals were found in 47 photos: 38 with sheep, 8 with birds and 1 with an unidentified animal. AI made the search practical. However, expert verification was needed before the results could be accepted.
+**Summary.** Wildlife cameras can produce more photos than one person can review. This article explains how artificial intelligence (AI) was used to search 68,446 photos from the TerraFirme field station in central Portugal, and how an ecologist verified the results. Animals were found in 47 photos: 38 with sheep, 8 with birds and 1 with an unidentified animal. In a separate test on 41 videos in which the animals were already known, the model detected the animal in 40. AI made the search practical. However, expert verification was needed before the results could be accepted.
 
-Marcelo Rezende, PhD · Forest engineer | December 2026 | 5 min read
+Marcelo Rezende, PhD · Forest engineer | December 2026 | 7 min read
 
 Key messages
 
 - AI can make large photo archives practical to search. In this case, it reduced 68,446 photos to 1,201 candidates for closer review.
 - More than 96% of these candidates were false detections. The output of a detection model should therefore be verified before it is reported.
+- In a test on 41 videos of animals that had already been identified, the model detected the animal in 40 and missed one Egyptian mongoose.
 - A camera that takes photos at fixed intervals records animals by chance. Its photos can show that a species is present, but they do not provide an estimate of abundance.
 
 ![Slope with young trees in tree guards, scattered boulders and a rocky ridge on the skyline](https://raw.githubusercontent.com/marcelorezende/terrafirme/claude/ai-assisted-detection/images/grove-gallery/wildlife-camera-view.jpg)
@@ -98,6 +102,8 @@ A fixed camera at the field station took one photo every 10 minutes, day and nig
 1. **Detection.** All photos were scanned on a laptop with MegaDetector, a free and open-source model. It locates animals, people and vehicles in wildlife camera photos, but does not identify species [2].
 2. **Filtering and first review.** Claude, an AI assistant, removed about 4,100 detections that recurred in the same places, where fixed objects had been mistaken for animals. It then examined the remaining 1,201 candidates. In addition, it checked photos taken shortly before and after confirmed sightings.
 3. **Expert verification.** The author, a forester and ecologist, checked the 47 photos with animals. The species of the birds were not identified, and one animal photographed at night could not be identified.
+
+In addition, the model was tested on videos from another wildlife camera, placed at a different location. The test used 41 ten-second videos that also appear in the film [Under the Oak](https://github.com/marcelorezende/terrafirme/blob/claude/ai-assisted-detection/pages/under-the-oak.html), in which the author had already identified the animals. About one frame per second was scanned, and the detections were compared with these identifications. The videos are a separate data set and are not included in the photo counts.
 
 ## Results
 
@@ -124,6 +130,37 @@ A small bird close to the camera on 24 September 2025. The species could not be 
 
 Unidentified animal.
 
+### Test on videos with known animals
+
+The model detected the animal in 40 of the 41 videos. It missed one of the two videos of Egyptian mongoose, in which the animal is visible for less than one second. The detected animals ranged from wild boar to small birds such as robin.
+
+| Animal | Videos | Detected |
+|---|---|---|
+| Wild boar *(Sus scrofa)* | 12 | 12 |
+| Red fox *(Vulpes vulpes)* | 11 | 11 |
+| Common blackbird *(Turdus merula)* | 6 | 6 |
+| European robin *(Erithacus rubecula)* | 5 | 5 |
+| Domestic dog *(Canis familiaris)* | 2 | 2 |
+| Egyptian mongoose *(Herpestes ichneumon)* | 2 | 1 |
+| Ferret *(Mustela sp.)* | 1 | 1 |
+| Song thrush *(Turdus philomelos)* | 1 | 1 |
+| Roe deer *(Capreolus capreolus)* | 1 | 1 |
+| **Total** | **41** | **40** |
+
+Identification was less reliable than detection. Claude proposed a species for each video, and its proposals agreed with those of the author in 38 of the 41 videos. The errors concerned the ferret, the song thrush and the roe deer, which was taken for a probable fox.
+
+![Wild boar walking through oak woodland in daylight, inside a red box](https://raw.githubusercontent.com/marcelorezende/terrafirme/claude/ai-assisted-detection/images/grove-gallery/detection-video-boar.jpg)
+
+Wild boar in the test videos. The red box marks the detection of the model.
+
+![Red fox facing the camera at night, inside a red box](https://raw.githubusercontent.com/marcelorezende/terrafirme/claude/ai-assisted-detection/images/grove-gallery/detection-video-fox.jpg)
+
+Red fox at night.
+
+![Egyptian mongoose, small and partly hidden by grass, inside a red box](https://raw.githubusercontent.com/marcelorezende/terrafirme/claude/ai-assisted-detection/images/grove-gallery/detection-video-mongoose.jpg)
+
+Egyptian mongoose in low light. The model detected it in this video, but missed it in another.
+
 ## Discussion
 
 ### AI reduced the review to a manageable size
@@ -146,13 +183,14 @@ In addition, the low number of wild animals does not mean that they are absent. 
 
 ## Limitations
 
-The results should be interpreted with caution, for five reasons.
+The results should be interpreted with caution, for six reasons.
 
 - **Chance sightings.** With one photo every 10 minutes, many animals may pass without being recorded. In addition, the counts refer to photos and not to individuals, and the same flock may appear many times.
 - **Missed animals.** Photos in which the model detected nothing were not reviewed systematically. The number of missed animals is therefore unknown.
 - **Filtered detections.** The recurring detections, about 4,100 in total, were removed as a group and were not examined one by one. As a result, an animal in front of a fixed object could have been overlooked.
 - **Scope of the verification.** The expert verification covered the 47 photos in the table. It did not measure how many animals were overlooked in the other candidates.
 - **Uncertain photos.** Four night photos that show only a bright spot were excluded, since the spot could be an eye or an insect.
+- **Scope of the video test.** The videos were selected for a film because they show animals, often close to the camera. The model is therefore likely to perform less well on the time-lapse photos, in which animals are smaller and further away.
 
 ## Conclusion
 
@@ -171,5 +209,3 @@ How do you verify AI results in your own fieldwork? [Share your experience →](
 1. Beery, S., Morris, D. and Yang, S., “[Efficient pipeline for camera trap image review](https://arxiv.org/abs/1907.06772)”, arXiv:1907.06772, 2019.
 2. MegaDetector, [project page and documentation](https://github.com/agentmorris/MegaDetector).
 3. Fennell, M., Beirne, C. and Burton, A. C., “[Use of object detection in camera trap image identification: assessing a method to rapidly and accurately classify human and animal detections for research and application in recreation ecology](https://doaj.org/article/0ace75670ca4470c9a9be18572c2b496)”, *Global Ecology and Conservation*, vol. 35, e02104, 2022.
-
-Also in Field notes: [Under the Oak: camera-trap observations of wildlife in central Portugal](https://github.com/marcelorezende/terrafirme/blob/claude/ai-assisted-detection/pages/under-the-oak.html)
