@@ -74,7 +74,7 @@ Field notes · Article · Biodiversity
 
 # AI-assisted wildlife detection: searching 68,446 camera photos in central Portugal
 
-**Summary.** Wildlife cameras can produce more photos than one person can review. This article explains how artificial intelligence (AI) was used to search 68,446 photos from the TerraFirme field station in central Portugal, and how an ecologist verified the results. Animals were found in 47 photos: 38 with sheep, 8 with birds and 1 with an unidentified animal. In a separate test on 41 videos in which the animals were already known, the model detected the animal in 40. AI made the search practical. However, expert verification was needed before the results could be accepted.
+**Summary.** Wildlife cameras can produce more photos than one person can review. This article discusses how artificial intelligence (AI) was used to search 68,446 photos from the TerraFirme field station in central Portugal, and how an ecologist verified the results. Animals were found in 47 photos: 38 with sheep, 8 with birds and 1 with an unidentified animal. In a separate test on 41 videos in which the animals were already known, the model detected the animal in 40. AI made the search practical. However, expert verification was needed before the results could be accepted.
 
 Marcelo Rezende, PhD · Forest engineer | December 2026 | 7 min read
 
