@@ -212,6 +212,7 @@ At the TerraFirme field station, the results add to monitoring and protection me
 
 - Fixed routes are walked twice a year, in October and March, and wildlife cameras are used to record mammals and ground birds. The records are uploaded to iNaturalist, where the community confirms each identification, as described in the [monitoring protocol](https://github.com/marcelorezende/terrafirme/blob/claude/ai-assisted-detection/pages/biodiversity-monitoring.html).
 - Young trees are protected from browsing with [guards, stakes and mulch](https://github.com/marcelorezende/terrafirme/blob/claude/ai-assisted-detection/pages/wocat-tree-protectors.html). The sheep recorded in this series confirm that this protection is needed.
+- The shepherd recorded in the photos is an integral part of the restoration effort. This includes awareness-raising on the importance of trees on farms for soil and water conservation.
 - We are exploring ways to improve the monitoring system, so that it can track change over time and provide accurate estimates of abundance and diversity.
 
 ## Conclusion
