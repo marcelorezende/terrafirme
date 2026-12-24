@@ -16,7 +16,7 @@ The language and structure follow IISD publications: plain, formal English for l
 
 ## Open points for the author, Marcelo Rezende
 
-1. Expert verification (Marcelo Rezende, 24 December 2026): the 46 photos with sheep or birds were checked. The small bird of 24 September 2025 and the possible wild boar of 27 March 2025 could not be identified from the photos. Still open: confirm whether any other candidates were checked. Do not invent figures.
+1. Expert verification (Marcelo Rezende, 24 December 2026): the photos with animals were checked. The small bird of 24 September 2025 and the animal of 27 March 2025 could not be identified from the photos. Call the latter "unidentified animal". Still open: confirm whether any other candidates were checked. Do not invent figures.
 2. Confirm that this camera is at the TerraFirme field station, as the text says.
 3. Confirm the wording on the roughly 4,100 repeated detections, which the text says were not examined one by one.
 4. Done: four detector photos were added to the article on the draft branch, with no people visible.
@@ -26,28 +26,28 @@ The language and structure follow IISD publications: plain, formal English for l
 
 - 68,446 photos, one every 10 minutes on a timer, 12 March 2025 to 17 July 2026, with none from 6 to 20 November 2025.
 - About 4,100 repeated detections filtered as a group; 1,201 remaining candidates reviewed by Claude.
-- 47 photos in total: 46 with confirmed animals (38 sheep, 8 birds) and 1 with a possible wild boar (unconfirmed).
+- 47 photos with animals: 38 sheep, 8 birds and 1 unidentified animal.
 - The MegaDetector version and confidence threshold are not stated in the article and should be confirmed from the scan output before they are added.
 
 ---
 
 # LinkedIn post (draft)
 
-68,446 photos. 46 with animals, and 1 possible wild boar.
+In this photo, AI marked the sheep. It also marked two boulders.
 
-For 16 months, a camera at the TerraFirme field station in central Portugal took a photo every 10 minutes. I used AI to search them for animals. I call it AI-assisted detection, and the word "assisted" matters.
+For 16 months, a camera at the TerraFirme field station in central Portugal took a photo every 10 minutes: 68,446 in total. I used AI to search them for animals. I call it AI-assisted detection, and the word "assisted" matters.
 
 How it worked:
 
 1. MegaDetector, a free, open-source model, scanned every photo.
 2. Claude, an AI assistant, filtered out about 4,100 repeated false alarms, such as a pale boulder and rocks on the skyline. It then reviewed the 1,201 candidates that were left.
-3. As a forester and ecologist with a PhD, I checked the photos with animals. I could not identify the possible wild boar from its outline, so it stays unconfirmed.
+3. As a forester and ecologist with a PhD, I checked the photos with animals.
 
-What we found:
+What we found: 47 photos with animals.
 
-🐑 38 photos with sheep
+🐑 38 with sheep
 🐦 8 with birds, species not identified
-🐗 1 with a dark shape just after midnight, possibly a wild boar (unconfirmed)
+❓ 1 with an unidentified animal, just after midnight
 
 What it can't tell us:
 
@@ -71,7 +71,7 @@ Field notes · Article · Biodiversity
 
 # AI-assisted wildlife detection: searching 68,446 camera photos in central Portugal
 
-**Summary.** Wildlife cameras can produce more photos than one person can review. This article explains how artificial intelligence (AI) was used to search 68,446 photos from the TerraFirme field station in central Portugal, and how an ecologist verified the results. Animals were confirmed in 46 photos: 38 with sheep and 8 with birds. One further photo shows a possible wild boar. AI made the search practical. However, expert verification was needed before the results could be accepted.
+**Summary.** Wildlife cameras can produce more photos than one person can review. This article explains how artificial intelligence (AI) was used to search 68,446 photos from the TerraFirme field station in central Portugal, and how an ecologist verified the results. Animals were found in 47 photos: 38 with sheep, 8 with birds and 1 with an unidentified animal. AI made the search practical. However, expert verification was needed before the results could be accepted.
 
 Marcelo Rezende, PhD · Forest engineer | December 2026 | 5 min read
 
@@ -97,20 +97,20 @@ A fixed camera at the field station took one photo every 10 minutes, day and nig
 
 1. **Detection.** All photos were scanned on a laptop with MegaDetector, a free and open-source model. It locates animals, people and vehicles in wildlife camera photos, but does not identify species [2].
 2. **Filtering and first review.** Claude, an AI assistant, removed about 4,100 detections that recurred in the same places, where fixed objects had been mistaken for animals. It then examined the remaining 1,201 candidates. In addition, it checked photos taken shortly before and after confirmed sightings.
-3. **Expert verification.** The author, a forester and ecologist, checked the 46 photos with sheep or birds and confirmed that they show animals. The species of the birds were not identified. The photo with a possible wild boar was also examined, but the animal could not be identified from its outline. It is therefore reported as unconfirmed.
+3. **Expert verification.** The author, a forester and ecologist, checked the 47 photos with animals. The species of the birds were not identified, and one animal photographed at night could not be identified.
 
 ## Results
 
-Animals were confirmed in 46 photos, and one further photo shows a possible wild boar. Together, these 47 photos represent about 1 in every 1,450 photos taken. Sheep appeared in most of them.
+Animals were found in 47 photos, or about 1 in every 1,450 photos taken. Sheep appeared in most of them.
 
 | Animal | Photos | Notes |
 |---|---|---|
 | Sheep *(Ovis aries)* | 38 | Mostly from February to June 2026, sometimes with a shepherd in view |
 | Birds, species not identified | 8 | Includes one very close to the camera on 24 September 2025 |
-| Possible wild boar *(Sus scrofa)*, unconfirmed | 1 | Dark silhouette on 27 March 2025 at 00:10 |
-| **Total** | **47** | 46 confirmed and 1 unconfirmed |
+| Unidentified animal | 1 | Dark silhouette on 27 March 2025 at 00:10 |
+| **Total** | **47** |  |
 
-The sheep were photographed on 30 days, mostly before 11:00 or from late afternoon onwards. Most visits took place in 2026, although sheep were also recorded on 15 March and 28 December 2025. The possible wild boar could not be confirmed, because only its outline is visible.
+The sheep were photographed on 30 days, mostly before 11:00 or from late afternoon onwards. Most visits took place in 2026, although sheep were also recorded on 15 March and 28 December 2025. One animal could not be identified, because only its outline is visible.
 
 ![Flock of sheep grazing among young trees in tree guards, with red boxes around nine of the animals](https://raw.githubusercontent.com/marcelorezende/terrafirme/claude/ai-assisted-detection/images/grove-gallery/detection-flock.jpg)
 
@@ -120,9 +120,9 @@ Sheep grazing among young trees on 20 April 2026. The red boxes mark what the mo
 
 A small bird close to the camera on 24 September 2025. The species could not be identified from the photo.
 
-![Dark rounded shape behind a tree guard at night, inside a red box](https://raw.githubusercontent.com/marcelorezende/terrafirme/claude/ai-assisted-detection/images/grove-gallery/detection-possible-boar.jpg)
+![Dark rounded shape behind a tree guard at night, inside a red box](https://raw.githubusercontent.com/marcelorezende/terrafirme/claude/ai-assisted-detection/images/grove-gallery/detection-unidentified-animal.jpg)
 
-The possible wild boar on 27 March 2025 at 00:10. The animal could not be identified from the photo.
+Unidentified animal.
 
 ## Discussion
 
