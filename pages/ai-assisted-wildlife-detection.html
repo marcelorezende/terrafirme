@@ -79,8 +79,8 @@ th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#4F6355;fo
   <div class="article" style="padding-top:64px">
     <p class="eyebrow">Field notes · Article · Biodiversity</p>
     <h1>AI-assisted wildlife detection: searching 68,446 camera photos in central Portugal</h1>
-    <p class="lead"><strong>Summary.</strong> Wildlife cameras can produce more photos than one person can review. This article explains how artificial intelligence (AI) was used to search 68,446 photos from the TerraFirme field station in central Portugal, and how an ecologist verified the results. Animals were found in 47 photos: 38 with sheep, 8 with birds and 1 with an unidentified animal. AI made the search practical. However, expert verification was needed before the results could be accepted.</p>
-    <div class="meta"><span>Marcelo Rezende, PhD · Forest engineer</span><span>December 2026</span><span>5 min read</span></div>
+    <p class="lead"><strong>Summary.</strong> Wildlife cameras can produce more photos than one person can review. This article explains how artificial intelligence (AI) was used to search 68,446 photos from the TerraFirme field station in central Portugal, and how an ecologist verified the results. Animals were found in 47 photos: 38 with sheep, 8 with birds and 1 with an unidentified animal. In a separate test on 41 videos in which the animals were already known, the model detected the animal in 40. AI made the search practical. However, expert verification was needed before the results could be accepted.</p>
+    <div class="meta"><span>Marcelo Rezende, PhD · Forest engineer</span><span>December 2026</span><span>7 min read</span></div>
     <nav class="toc" aria-label="Contents">
       <ol>
         <li><a href="#intro">Introduction</a></li>
@@ -97,6 +97,7 @@ th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#4F6355;fo
       <ul>
         <li>AI can make large photo archives practical to search. In this case, it reduced 68,446 photos to 1,201 candidates for closer review.</li>
         <li>More than 96% of these candidates were false detections. The output of a detection model should therefore be verified before it is reported.</li>
+        <li>In a test on 41 videos of animals that had already been identified, the model detected the animal in 40 and missed one Egyptian mongoose.</li>
         <li>A camera that takes photos at fixed intervals records animals by chance. Its photos can show that a species is present, but they do not provide an estimate of abundance.</li>
       </ul>
     </div>
@@ -119,6 +120,7 @@ th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#4F6355;fo
       <li><b>Filtering and first review</b>Claude, an AI assistant, removed about 4,100 detections that recurred in the same places, where fixed objects had been mistaken for animals. It then examined the remaining 1,201 candidates. In addition, it checked photos taken shortly before and after confirmed sightings.</li>
       <li><b>Expert verification</b>The author, a forester and ecologist, checked the 47 photos with animals. The species of the birds were not identified, and one animal photographed at night could not be identified.</li>
     </ol>
+    <p>In addition, the model was tested on videos from another wildlife camera, placed at a different location. The test used 41 ten-second videos that also appear in the film <a href="under-the-oak.html">Under the Oak</a>, in which the author had already identified the animals. About one frame per second was scanned, and the detections were compared with these identifications. The videos are a separate data set and are not included in the photo counts.</p>
 
     <h2 id="results">Results</h2>
     <p>Animals were found in 47 photos, or about 1 in every 1,450 photos taken. Sheep appeared in most of them.</p>
@@ -145,6 +147,37 @@ th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#4F6355;fo
       <figcaption>Unidentified animal.</figcaption>
     </figure>
 
+    <h3>Test on videos with known animals</h3>
+    <p>The model detected the animal in 40 of the 41 videos. It missed one of the two videos of Egyptian mongoose, in which the animal is visible for less than one second. The detected animals ranged from wild boar to small birds such as robin.</p>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Animal</th><th>Videos</th><th>Detected</th></tr></thead>
+      <tbody>
+        <tr><td>Wild boar <em>(Sus scrofa)</em></td><td>12</td><td>12</td></tr>
+        <tr><td>Red fox <em>(Vulpes vulpes)</em></td><td>11</td><td>11</td></tr>
+        <tr><td>Common blackbird <em>(Turdus merula)</em></td><td>6</td><td>6</td></tr>
+        <tr><td>European robin <em>(Erithacus rubecula)</em></td><td>5</td><td>5</td></tr>
+        <tr><td>Domestic dog <em>(Canis familiaris)</em></td><td>2</td><td>2</td></tr>
+        <tr><td>Egyptian mongoose <em>(Herpestes ichneumon)</em></td><td>2</td><td>1</td></tr>
+        <tr><td>Ferret <em>(Mustela sp.)</em></td><td>1</td><td>1</td></tr>
+        <tr><td>Song thrush <em>(Turdus philomelos)</em></td><td>1</td><td>1</td></tr>
+        <tr><td>Roe deer <em>(Capreolus capreolus)</em></td><td>1</td><td>1</td></tr>
+        <tr><td><strong>Total</strong></td><td><strong>41</strong></td><td><strong>40</strong></td></tr>
+      </tbody>
+    </table></div>
+    <p>Identification was less reliable than detection. Claude proposed a species for each video, and its proposals agreed with those of the author in 38 of the 41 videos. The errors concerned the ferret, the song thrush and the roe deer, which was taken for a probable fox.</p>
+    <figure>
+      <img src="../images/grove-gallery/detection-video-boar.jpg" alt="Wild boar walking through oak woodland in daylight, inside a red box" width="1600" height="1200" loading="lazy">
+      <figcaption>Wild boar in the test videos. The red box marks the detection of the model.</figcaption>
+    </figure>
+    <figure>
+      <img src="../images/grove-gallery/detection-video-fox.jpg" alt="Red fox facing the camera at night, inside a red box" width="1600" height="1200" loading="lazy">
+      <figcaption>Red fox at night.</figcaption>
+    </figure>
+    <figure>
+      <img src="../images/grove-gallery/detection-video-mongoose.jpg" alt="Egyptian mongoose, small and partly hidden by grass, inside a red box" width="1600" height="1200" loading="lazy">
+      <figcaption>Egyptian mongoose in low light. The model detected it in this video, but missed it in another.</figcaption>
+    </figure>
+
     <h2 id="discussion">Discussion</h2>
     <h3>AI reduced the review to a manageable size</h3>
     <p>After detection and filtering, 1,201 candidates remained, which is equivalent to less than 2% of the photos taken. Similar benefits have been reported elsewhere. In a study in British Columbia, Canada, the use of MegaDetector reduced the time needed for manual classification by a factor of about eight <a href="#r3">[3]</a>.</p>
@@ -159,13 +192,14 @@ th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#4F6355;fo
     <p>In addition, the low number of wild animals does not mean that they are absent. In 2022 and 2024, <a href="under-the-oak.html">a wildlife camera at the field station recorded 12 species in 120 videos</a>, including wild boar and red fox. However, the two sets of records were collected in different ways, and their counts should not be compared directly.</p>
 
     <h2 id="limits">Limitations</h2>
-    <p>The results should be interpreted with caution, for five reasons.</p>
+    <p>The results should be interpreted with caution, for six reasons.</p>
     <ul>
       <li><strong>Chance sightings.</strong> With one photo every 10 minutes, many animals may pass without being recorded. In addition, the counts refer to photos and not to individuals, and the same flock may appear many times.</li>
       <li><strong>Missed animals.</strong> Photos in which the model detected nothing were not reviewed systematically. The number of missed animals is therefore unknown.</li>
       <li><strong>Filtered detections.</strong> The recurring detections, about 4,100 in total, were removed as a group and were not examined one by one. As a result, an animal in front of a fixed object could have been overlooked.</li>
       <li><strong>Scope of the verification.</strong> The expert verification covered the 47 photos in the table. It did not measure how many animals were overlooked in the other candidates.</li>
       <li><strong>Uncertain photos.</strong> Four night photos that show only a bright spot were excluded, since the spot could be an eye or an insect.</li>
+      <li><strong>Scope of the video test.</strong> The videos were selected for a film because they show animals, often close to the camera. The model is therefore likely to perform less well on the time-lapse photos, in which animals are smaller and further away.</li>
     </ul>
 
     <h2 id="conclusion">Conclusion</h2>
