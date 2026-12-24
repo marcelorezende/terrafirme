@@ -192,13 +192,29 @@ The results should be interpreted with caution, for six reasons.
 - **Uncertain photos.** Four night photos that show only a bright spot were excluded, since the spot could be an eye or an insect.
 - **Scope of the video test.** The videos were selected for a film because they show animals, often close to the camera. The model is therefore likely to perform less well on the time-lapse photos, in which animals are smaller and further away.
 
+## Recommendations and next steps
+
+### Recommendations for improvement
+
+The limitations above point to five improvements for projects that use wildlife cameras with AI.
+
+1. **Use a motion trigger alongside the timer.** A trigger records animals that pass between two scheduled photos, while the timer continues to document changes in the landscape.
+2. **Keep the camera fixed.** A stable position makes it easier to separate animals from objects that are always in the scene. Branches close to the lens should also be removed.
+3. **Measure omission errors.** An expert should review a random sample of the photos in which the model detected nothing, and of the detections that were filtered out.
+4. **Record the checks.** Projects should state which photos were verified, by whom, and which were not checked.
+5. **Use several cameras in a planned layout.** Estimates of abundance and diversity require a suitable survey design, and cannot be obtained from one camera on a timer.
+
+### Next steps at the field station
+
+At the TerraFirme field station, the results add to monitoring and protection measures that are already in place.
+
+- Fixed routes are walked twice a year, in October and March, and wildlife cameras are used to record mammals and ground birds. The records are uploaded to iNaturalist, where the community confirms each identification, as described in the [monitoring protocol](https://github.com/marcelorezende/terrafirme/blob/claude/ai-assisted-detection/pages/biodiversity-monitoring.html).
+- Young trees are protected from browsing with [guards, stakes and mulch](https://github.com/marcelorezende/terrafirme/blob/claude/ai-assisted-detection/pages/wocat-tree-protectors.html). The sheep recorded in this series confirm that this protection is needed.
+- We are exploring ways to improve the monitoring system, so that it can track change over time and provide accurate estimates of abundance and diversity.
+
 ## Conclusion
 
-AI can help small restoration projects to use large photo archives that they would not have time to review by hand. However, it does not replace the ecologist, who must verify and interpret the results. We recommend that projects using these tools:
-
-- verify detections before reporting them;
-- review a sample of the photos in which the model detected nothing, to estimate how many animals were missed; and
-- state clearly which photos were not checked.
+AI can help small restoration projects to use large photo archives that they would not have time to review by hand. However, it does not replace the ecologist, who must verify and interpret the results. With clear quality control and a better camera setup, the same approach can provide more complete records of the animals that use a site.
 
 Question for readers
 
