@@ -91,7 +91,9 @@ Part of the camera view on 21 November 2025. Fixed objects, such as a pale bould
 
 ## Introduction
 
-Monitoring is needed to understand how animals use a site under restoration. Wildlife cameras can support this work, because they operate when nobody is present. However, they also produce large numbers of photos, many of which show no animal. Reviewing these photos by hand takes time that small restoration projects often do not have.
+Biodiversity monitoring is essential to understand how plants and animals interact at a site under restoration interventions. Ecological restoration, such as the work taking place at the TerraFirme field station, aims to bring back natural capital, including the dynamics between all the elements of the landscape: plants, animals and the land itself.
+
+Wildlife cameras can support biodiversity monitoring, because they operate when nobody is present. However, they also produce large numbers of photos, many of which show no animal. Reviewing these photos by hand takes time that small restoration projects often do not have.
 
 AI models can now carry out the first search. However, their results cannot be accepted without review. For example, models trained to classify species in one region often perform poorly in another [1]. For this reason, we describe our approach as AI-assisted: AI identifies the photos that may show an animal, and an ecologist verifies the results.
 
