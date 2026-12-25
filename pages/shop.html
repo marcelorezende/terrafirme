@@ -58,10 +58,10 @@
     <div class="tier-grid">
 
       <!-- TIER 1 -->
-      <label class="tier-card" data-tier="deck" data-price="20" data-name="Single Deck">
+      <label class="tier-card" data-tier="deck" data-price="19.90" data-name="Single Deck">
         <input type="radio" name="tier" value="deck" checked>
         <h3>Single Deck</h3>
-        <div class="tier-price"><span class="tier-currency">&euro;</span><span class="tier-amt">20</span></div>
+        <div class="tier-price"><span class="tier-currency">&euro;</span><span class="tier-amt">19.90</span></div>
         <div class="tier-save">Launch price</div>
         <ul class="tier-feat">
           <li>60 game cards</li>
@@ -98,8 +98,8 @@
             <button type="button" onclick="changeQty(1)" aria-label="Increase">+</button>
           </div>
         </div>
-        <div class="sum-row"><span>Unit price</span><span id="sum-unit">&euro;20</span></div>
-        <div class="sum-row sum-total"><span>Reserve total</span><span id="sum-total">&euro;20</span></div>
+        <div class="sum-row"><span>Unit price</span><span id="sum-unit">&euro;19.90</span></div>
+        <div class="sum-row sum-total"><span>Reserve total</span><span id="sum-total">&euro;19.90</span></div>
         <div class="sum-note">
           <span class="dot"></span>
           <span>Charged only when sales open. Cancel anytime.</span>
@@ -226,7 +226,7 @@
 
 <script>
 const TIERS = {
-  deck:   {name:'Single Deck', price:20, trees:1}
+  deck:   {name:'Single Deck', price:19.90, trees:1}
 };
 let currentTier = 'deck';
 let currentQty = 1;
@@ -244,8 +244,8 @@ function updateSummary(){
   const t = TIERS[currentTier];
   document.getElementById('sum-name').textContent = t.name;
   document.getElementById('sum-qty').textContent = currentQty;
-  document.getElementById('sum-unit').textContent = '\u20AC' + t.price;
-  document.getElementById('sum-total').textContent = '\u20AC' + (t.price * currentQty);
+  document.getElementById('sum-unit').textContent = '\u20AC' + t.price.toFixed(2);
+  document.getElementById('sum-total').textContent = '\u20AC' + (t.price * currentQty).toFixed(2);
   const trees = t.trees * currentQty;
   document.getElementById('sum-trees').textContent = trees + (trees === 1 ? ' tree' : ' trees');
 }
@@ -257,7 +257,7 @@ function submitPreOrder(e){
   const country = document.getElementById('po-country').value;
   const tier = TIERS[currentTier];
   // Placeholder: wire to Mailchimp / Buttondown / Formspree endpoint
-  alert('Thank you, ' + name + '!\n\nYour reservation is in:\n' + currentQty + 'x ' + tier.name + ' (\u20AC' + (tier.price * currentQty) + ')\nShipping to: ' + country + '\n\nWe\u2019ll email ' + email + ' the moment sales open.');
+  alert('Thank you, ' + name + '!\n\nYour reservation is in:\n' + currentQty + 'x ' + tier.name + ' (\u20AC' + (tier.price * currentQty).toFixed(2) + ')\nShipping to: ' + country + '\n\nWe\u2019ll email ' + email + ' the moment sales open.');
   // In production: POST to form endpoint (e.g. formspree.io/f/xxx)
 }
 </script>
