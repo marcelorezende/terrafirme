@@ -1,10 +1,10 @@
-/* TerraFirme — shared styles for the inner pages in /pages
-   Follows the TerraFirme visual identity used on index.html and the
+/* Shared styles for the inner pages in /pages
+   Follows the visual identity used on index.html and the
    field-notes pages: white ground, ink #14231A, forest green #1F5C3A,
    lime accent #C6F25A, terracotta #C2553A, Inter + Source Serif 4. */
 
 :root{
-  /* TerraFirme palette (old variable names kept so page styles keep working) */
+  /* Site palette (old variable names kept so page styles keep working) */
   --fg:#1F5C3A;      /* forest green: primary */
   --fg2:#16452B;     /* green, hover */
   --fl:#C6F25A;      /* lime accent */

@@ -1,7 +1,7 @@
-# TerraFirme
+# Marcelo Rezende: forest restoration website
 
-Visual identity, website, and the **Network Channels** interaction-graph for
-**TerraFirme** — a restoration-science initiative mapping and restoring the
+Website and the **Network Channels** interaction-graph for
+the restoration-science work of **Marcelo Rezende**, mapping and restoring the
 ecosystem networks of the Cantabrian Mixed Forests, and home of *The Future
 Farmer*.
 
@@ -29,9 +29,9 @@ open the site root — `index.html` redirects to the homepage.
 ## Structure
 
 ```
-terrafirme-website/
+terrafirme/
 ├── index.html                          → redirects to the homepage
-├── TerraFirme Website.dc.html          Homepage (hero, projects, station, tiers)
+├── overview.dc.html                    Homepage (hero, projects, station, tiers)
 ├── about.dc.html                       Vision & objectives
 ├── methodology.dc.html                 Priority-node methodology
 ├── contact.dc.html                     Contact
@@ -39,8 +39,6 @@ terrafirme-website/
 ├── librarian.dc.html                   The AI-Librarian (agent profile + skill tree)
 ├── The Grove - Network Channels.dc.html  Interactive species-interaction graph
 ├── base_code.html                      Self-contained build of the graph (offline)
-├── TerraFirme - Living Network.dc.html Brand guideline (chosen direction)
-├── TerraFirme Identity.dc.html         Identity board (two directions explored)
 ├── grove-network.js                    Network dataset (species + channels)
 ├── support.js                          Component runtime
 ├── image-slot.js · browser-window.jsx · ios-frame.jsx   UI components
@@ -71,7 +69,7 @@ records are licensed **CC-BY-NC** by their authors. See
 ## License
 
 Content, design and code in this repository: **CC-BY-NC 4.0**.
-Attribution: *TerraFirme · The Future Farmer (2026)*.
+Attribution: *Marcelo Rezende · The Future Farmer (2026)*.
 See `LICENSE`.
 
 <!-- Last published: 2026-12-14 -->

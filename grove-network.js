@@ -4,7 +4,7 @@
    taxa are real observations; channels are ecological interactions, each with
    evidence and a community-validation state mirroring iNaturalist grades. */
 window.GROVE = (function () {
-  // taxon palette (bridges the DSL-IP constellation + TerraFirme Living Network)
+  // taxon palette (bridges the DSL-IP constellation + the site palette)
   const TAXON = {
     Plantae:   { c: '#2E7D4F', label: 'Plant' },
     Insecta:   { c: '#E0A23C', label: 'Insect' },
