@@ -1,4 +1,4 @@
-/* TerraFirme site header and footer, shared by every page (homepage included).
+/* Site header and footer, shared by every page (homepage included).
    Self-contained: does not rely on css/shared.css. */
 .tf-header,.tf-footer{--tf-ink:#14231A;--tf-muted:#4F6355;--tf-green:#1F5C3A;--tf-green2:#16452B;
   --tf-line:#E1E7DF;--tf-soft:#F4F6F2;--tf-lime:#C6F25A;font-family:Inter,system-ui,-apple-system,sans-serif}
@@ -11,7 +11,9 @@
 .tf-nav{max-width:1160px;margin:0 auto;padding:12px 24px;display:flex;flex-wrap:wrap;
   gap:10px 32px;justify-content:space-between;align-items:center}
 .tf-logo{display:flex;align-items:center;gap:10px;color:var(--tf-ink);text-decoration:none}
-.tf-logo span{font-family:'Space Grotesk',Inter,sans-serif;font-weight:600;font-size:21px;letter-spacing:-.03em}
+.tf-logo span{font-family:'Space Grotesk',Inter,sans-serif;font-weight:600;font-size:21px;letter-spacing:-.03em;line-height:1.15}
+.tf-logo small{display:block;font-family:Inter,sans-serif;font-size:12.5px;font-weight:500;letter-spacing:0;color:#4F6355}
+.tf-footer .tf-logo small{color:#C9D4CC}
 .tf-links{display:flex;flex-wrap:wrap;gap:4px 26px;align-items:center;font-size:15px;font-weight:500;color:var(--tf-muted)}
 .tf-links a{color:inherit;text-decoration:none;padding:12px 0;display:inline-block}
 .tf-links a:hover,.tf-links a[aria-current="page"]{color:var(--tf-green)}
